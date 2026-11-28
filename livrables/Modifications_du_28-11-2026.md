@@ -1,6 +1,6 @@
 # Sales Playbook Planet Aura : modifications du 28 novembre 2026 (version 2.9)
 
-Toutes les retouches demandées le 28/11 sont appliquées, sauf une, en attente d'arbitrage : le mot « guichet unique » (voir plus bas).
+Toutes les retouches demandées le 28/11 sont appliquées, « guichet unique » compris.
 
 ## Avant-propos, sommaire, résumé
 
@@ -40,9 +40,9 @@ Toutes les retouches demandées le 28/11 sont appliquées, sauf une, en attente 
 
 Chapitres sur 68 pages, glossaire en page 71, annexes en page 77, PDF de 168 pages.
 
-## En attente de votre décision : « guichet unique »
+## « Guichet unique » retiré
 
-Le résumé exécutif dit « Guichet unique, un seul responsable de bout en bout ». Ce mot vient du texte d'origine du résumé, remis en place lors du rétablissement des coupes. Or la charte des faits (fiche Y.10) l'interdit comme promesse, parce qu'il laisse entendre un interlocuteur unique alors que l'engagement réel est « un seul responsable, de bout en bout ». Recommandation : le retirer et ne garder que « Un seul responsable, de bout en bout ». Rien n'a été changé en attendant votre réponse.
+Validé le 28/11 : le résumé exécutif dit désormais « Un seul responsable, de bout en bout » ; la seule mention restante de « guichet unique » est celle de la liste des interdits (annexe Y, fiche 10).
 
 ## Perte des fichiers de travail
 
