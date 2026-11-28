@@ -62,7 +62,7 @@ const UNITS = [
   { id: 'I', file: 'I.md' }, { id: 'J', file: 'J.md' }, { id: 'K', file: 'K.md' }, { id: 'L', file: 'L.md' },
   { id: 'M', file: 'M.md' }, { id: 'N', file: 'N.md' }, { id: 'O', file: 'O.md' }, { id: 'P', file: 'P.md' },
   { id: 'Q', file: 'Q.md' }, { id: 'R', file: 'R.md' }, { id: 'S', file: 'S.md' }, { id: 'T', file: 'T.md' },
-  { id: 'U', file: 'U.md' }, { id: 'V', file: 'V.md' }, { id: 'W', file: 'W.md' }, { id: 'X', file: 'X.md' }, { id: 'Y', file: 'Y.md' },
+  { id: 'U', file: 'U.md' }, { id: 'V', file: 'V.md' }, { id: 'W', file: 'W.md' }, { id: 'X', file: 'X.md' }, { id: 'Y', file: 'Y.md' }, { id: 'Z', file: 'Z.md' },
 ];
 
 const PARTS = {
@@ -70,7 +70,7 @@ const PARTS = {
   '06': { big: '2', col: PBORDEAUX, tab: 'PARTIE 2 · CIBLER', rom: 'II', num: 'PARTIE 2', title: 'Définir les cibles et les solutions adaptées', sub: 'Les bons comptes, les bonnes réponses', chapters: ['06 · Profils de clients idéaux (ICP)', '07 · Personas et acteurs de la décision', '08 · Correspondance entre enjeux et solutions'] },
   '09': { big: '3', col: POCRE, tab: 'PARTIE 3 · VENDRE', rom: 'III', num: 'PARTIE 3', title: 'Formaliser la prospection et la vente', sub: 'Du premier contact à la signature', chapters: ['09 · Processus d’acquisition et pipeline', '10 · Séquences de prospection et scripts', '11 · Qualification et processus de vente', '12 · Conduite des entretiens (méthode SPIN)', '13 · Argumentaires et objections'] },
   '14': { big: '4', col: NAVY, tab: 'PARTIE 4 · PILOTER', rom: 'IV', num: 'PARTIE 4', title: 'Fournir les outils et organiser le pilotage', sub: 'Outiller, mesurer, faire vivre', chapters: ['14 · Ressources d’aide à la vente', '15 · Organisation et outils', '16 · Activation, fidélisation et SAV', '17 · Indicateurs et méthode de suivi', '18 · Mise à jour et appropriation'] },
-  'A': { big: 'A', col: PBLEU, tab: 'ANNEXES', rom: 'V', num: 'ANNEXES', title: 'Annexes', sub: 'Documents complémentaires', chapters: ['A · Fiches ICP & personas', 'B · Fiche réflexe et modèles', 'C · Chiffres officiels et sources', 'D · Banque des 26 objections', 'E · Scripts et banque SPIN', 'F · Grille tarifaire shipping 2026', 'G · Grille stockage & picking 2026', 'H · Order Form 2026', 'I · Mandat SEPA', 'J · CGS 2026 : essentiel et texte', 'K · Conformité et fiches pays', 'L · Cartes de zones USA, Norvège', 'M · POA Canada : formulaire vierge', 'N · Certificat de Champagne', 'O · Mode d\u2019emploi Planet\u2019Connect', 'P · Manuel & procédure Suède', 'Q · Formulaire de shipping email', 'R · Planet\u2019Stock en images', 'S · Flyer de prospection', 'T · Organigramme et documents', 'U · Onboarding 0-90 jours', 'V · Liens utiles', 'W · Transparence IA', 'X · Sources de la recherche', 'Y · Fiches de référence'] },
+  'A': { big: 'A', col: PBLEU, tab: 'ANNEXES', rom: 'V', num: 'ANNEXES', title: 'Annexes', sub: 'Documents complémentaires', chapters: ['A · Fiches ICP & personas', 'B · Fiche réflexe et modèles', 'C · Chiffres officiels et sources', 'D · Banque des 26 objections', 'E · Scripts et banque SPIN', 'F · Grille tarifaire shipping 2026', 'G · Grille stockage & picking 2026', 'H · Order Form 2026', 'I · Mandat SEPA', 'J · CGS 2026 : essentiel et texte', 'K · Conformité et fiches pays', 'L · Cartes de zones USA, Norvège', 'M · POA Canada : formulaire vierge', 'N · Certificat de Champagne', 'O · Mode d\u2019emploi Planet\u2019Connect', 'P · Manuel & procédure Suède', 'Q · Formulaire de shipping email', 'R · Planet\u2019Stock en images', 'S · Flyer de prospection', 'T · Organigramme et documents', 'U · Onboarding 0-90 jours', 'V · Liens utiles', 'W · Transparence IA', 'X · Sources de la recherche', 'Y · Fiches de référence', 'Z · PESTEL développé'] },
 };
 
 // ---- Sommaire interactif
@@ -283,7 +283,7 @@ function pushText(runs, text, style) {
 }
 
 function inlineRuns(text, base = {}) {
-  text = text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1').replace(/\\\*/g, '*');
+  text = annexPages(text).replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1').replace(/\\\*/g, '*');
   const { glo: _g, gloAcc: _ga, ...safe } = base;
   const runs = [];
   const re = /(\*\*([^*]+)\*\*|\*([^*]+)\*|`([^`]+)`)/g;
@@ -594,7 +594,7 @@ function convertBody(md, unit, opts = {}) {
       if (lvl === 1) {
         // Tête de chapitre : kicker partie, numéro · titre serif, sous-titre, filet, mini-sommaire
         h1Seen = true;
-        const hm = txt.match(/^(Annexe\s+)?([0-9A-Y]{1,2})\s*[—–·-]\s*(.*)$/) || [null, '', '', txt];
+        const hm = txt.match(/^(Annexe\s+)?([0-9A-Z]{1,2})\s*[—–·-]\s*(.*)$/) || [null, '', '', txt];
         const isAnnex = !!hm[1];
         const num = hm[2]; const title = hm[3] || txt;
         const part = PARTS[unit.id];
@@ -880,7 +880,7 @@ function partOpener(p) {
   const folioOf = (id) => { const k = PREV_KEY[id]; return k && tocPages[k] !== undefined ? String(tocPages[k]) : ''; };
   const tabPos = Math.floor((CONTENT_W - 1360) / 2) - 380;
   const mkLine = (c) => {
-    const m = c.match(/^([0-9A-Y]{1,2})\s*\u00b7\s*(.*)$/);
+    const m = c.match(/^([0-9A-Z]{1,2})\s*\u00b7\s*(.*)$/);
     const runs = m ? [
       new TextRun({ text: m[1], bold: true, size: twoCol ? 20 : 23, color: cMain, font: SERIF }),
       new TextRun({ text: '    ' + m[2], size: twoCol ? 18 : 22, color: cSub }),
@@ -1010,6 +1010,18 @@ function coverChildren() {
 // ---------- sommaire ----------
 let tocPages = {};
 try { tocPages = JSON.parse(fs.readFileSync(path.join(__dirname, 'toc-pages-emma.json'), 'utf8')); } catch (e) {}
+// Numéros de page des annexes (registre de la passe précédente) : « annexe K » devient « annexe K, p. 118 ».
+let ANNEX_PAGE = {};
+try {
+  const prevReg = JSON.parse(fs.readFileSync(path.join(__dirname, 'toc-map-emma.json'), 'utf8'));
+  for (const h of prevReg) if (h.level === 1 && /^[A-Z]$/.test(h.id) && tocPages[h.key] !== undefined) ANNEX_PAGE[h.id] = String(tocPages[h.key]);
+} catch (e) {}
+function annexPages(text) {
+  if (!Object.keys(ANNEX_PAGE).length || !/annexe/.test(text)) return text;
+  text = text.replace(/\bannexes ((?:[A-Z](?:, | et | ou | à ))+[A-Z])(?![\w])/g, (m, list) => /\bà\b/.test(list) ? m : 'annexes ' + list.replace(/\b([A-Z])\b/g, (l) => ANNEX_PAGE[l] ? `${l} (p. ${ANNEX_PAGE[l]})` : l));
+  text = text.replace(/\bannexe ([A-Z])(?![\w.])(?!, p\.)(?! \(p\.)/g, (m, l) => ANNEX_PAGE[l] ? `annexe ${l}, p. ${ANNEX_PAGE[l]}` : m);
+  return text;
+}
 // folio de reprise par partie : l'ouverture de partie ne compte pas dans la numérotation
 // clé de sommaire de chaque unité, d'après le registre de la passe précédente (folios du sous-sommaire des annexes)
 const PREV_KEY = {};
@@ -1046,7 +1058,7 @@ function tocChildren() {
   };
   const entry = (h, labelColor) => {
     const page = tocPages[h.key] !== undefined ? String(tocPages[h.key]) : '0';
-    const m = h.text.match(/^(Annexe\s+)?([0-9A-Y]{1,2})\s*[—–·-]\s*(.*)$/);
+    const m = h.text.match(/^(Annexe\s+)?([0-9A-Z]{1,2})\s*[—–·-]\s*(.*)$/);
     if (m && TOC_SHORT[m[3]]) m[3] = TOC_SHORT[m[3]];
     const kids = [];
     if (m) {
@@ -1117,10 +1129,9 @@ function tocChildren() {
     sw(NAVY), new TextRun({ text: 'Piloter   ', size: 16, color: INK }),
     sw(PBLEU), new TextRun({ text: 'Annexes', size: 16, color: INK }),
   ]));
-  paras.push(lgLine([new TextRun({ text: 'L’onglet de bordure, les titres, les tableaux et les encadrés de repère de chaque chapitre suivent la couleur de sa partie.', size: 15, color: GRAY })]));
   paras.push(lgLine([new TextRun({ text: '\u25cf  ', bold: true, size: 15, color: DEEP_OF[TEAL] }), new TextRun({ text: 'Le socle : six chapitres et la fiche r\u00e9flexe (annexe B) \u00e0 ma\u00eetriser avant J+30 (certification en annexe U) ; le reste se consulte quand le cas se pr\u00e9sente.', size: 15, color: GRAY })]));
   paras.push(lgTitle('LES ENCADRÉS'));
-  paras.push(lgLine([sw(TEAL), new TextRun({ text: 'REPÈRE', bold: true, size: 15, color: DEEP_OF[TEAL] }), new TextRun({ text: ' · contexte et points d’appui (teinte de la partie)', size: 15, color: GRAY })]));
+  paras.push(lgLine([sw(TEAL), new TextRun({ text: 'REPÈRE', bold: true, size: 15, color: DEEP_OF[TEAL] }), new TextRun({ text: ' · contexte et points d’appui', size: 15, color: GRAY })]));
   paras.push(lgLine([sw(ORANGE), new TextRun({ text: 'LE CONSEIL / LE POINT DE VIGILANCE', bold: true, size: 15, color: ORANGE }), new TextRun({ text: ' · bonnes pratiques et pièges', size: 15, color: GRAY })]));
   paras.push(lgLine([sw(RED), new TextRun({ text: 'INTERDIT', bold: true, size: 15, color: RED }), new TextRun({ text: ' · règles bloquantes, sans exception', size: 15, color: GRAY })]));
   paras.push(lgLine([sw(GREEN), new TextRun({ text: 'CE QUI FONCTIONNE', bold: true, size: 15, color: GREEN }), new TextRun({ text: ' · pratiques éprouvées sur le terrain', size: 15, color: GRAY })]));

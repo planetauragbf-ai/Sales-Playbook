@@ -12,6 +12,7 @@ module.exports = {
     { after: '^Carte d’identité|^Carte d.identité', img: 'pics/site_castres.png', w: 400, caption: 'Le site Planet Aura à Castres (Tarn) : bureaux et entrepôt en propre' },
     { after: '^La filiale américaine', img: 'pics/ny_site.png', w: 282, caption: 'Planet Aura Inc., 95 Inip Dr, Inwood (New York)' },
     { after: '^Chiffres clés et trajectoire', img: 'pics/dash_histo_ca.png', w: 406, caption: 'Historique du CA mensuel 2021-2026, d’après le dashboard gestion Planet’Connect (31/10/2026)' },
+    { after: '^Le triangle', img: 'diagrams/d01_triangle.png', w: 420, caption: 'Le triangle : le point de vente vend, Planet Aura expédie, le client final reçoit' },
     { after: '^Analyse SWOT', img: 'diagrams/d01_swot.png', w: 520, caption: 'La matrice SWOT Planet Aura 2026' },
   ],
   '03': [

@@ -39,7 +39,7 @@ ul,ol{padding-left:1.2em}
 `;
 
 (async () => {
-  const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
   const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
   for (const id of ids) {
     let html = fs.readFileSync(path.join(slidesDir, `${id}.html`), 'utf8');

@@ -1,5 +1,4 @@
 # Avant de commencer
-*Ce qu'il faut lire, savoir et respecter avant d'ouvrir le premier chapitre : remerciements, cadre de confidentialité, mot de la fondatrice et de l'équipe. Le mode d'emploi, les règles d'or et le planning de vos premiers mois suivent le sommaire.*
 
 ## Remerciements
 
@@ -22,8 +21,6 @@ Son accompagnement a joué un rôle essentiel dans mon évolution professionnell
 ### À l’équipe Planet Aura
 
 En second, je suis très reconnaissante envers l’ensemble de l’équipe de Planet Aura : Brice, Adam, Vincent, Alessandro, Robin, Sofian, Sarah, Swan, Juliana, Frantz et Teddy.
-
-Je tiens également à remercier mes anciens collègues, Paloma, Albane et Yassine, avec qui j’ai eu le plaisir de travailler et de partager une partie de mon parcours.
 
 Chacun, à sa manière, a participé à mon apprentissage et à mon intégration dans la société. À leur contact, j’ai pu comprendre la réalité du terrain, les contraintes opérationnelles, les enjeux liés au transport international, à la réglementation douanière, au stockage, à la préparation des commandes et à la relation client...
 
@@ -51,9 +48,7 @@ Pour finir, mes pensées vont à ma famille pour son soutien constant tout au lo
 
 Ce Sales Playbook est un document de diffusion interne à Planet Aura, réservé à l'équipe commerciale, au marketing et à la direction. Une seule exception est autorisée : sa communication aux évaluateurs d'Euridis Business School, dans le strict cadre de l'évaluation du diplôme et avec l'accord de la direction ; ces évaluateurs s'engagent alors à ne pas le reproduire, l'utiliser ou le communiquer à une autre fin.
 
-Il contient des chiffres d'activité, des grilles et conditions tarifaires, des procédures internes et des références nominatives : il ne doit jamais être transféré, reproduit ou communiqué, en totalité ou en partie, à un prospect, un client ou un partenaire. Seuls sortent de l'entreprise les supports approuvés par la direction : les six documents officiels 2026 (annexe T), les devis et simulations Planet'Connect, et tout support validé par la direction (flyer à jour, cas client avec accord écrit). En cas de doute sur ce qui peut être montré, la question se pose avant l'envoi, jamais après.
-
-> 🚫 **INTERDIT :** Transférer ce document ou en montrer des extraits (captures d'écran comprises) à quiconque hors de l'entreprise et des évaluateurs Euridis habilités : les chiffres internes, les références nominatives et les marges de manœuvre commerciales qu'il contient sont à usage strictement interne.
+Il contient des chiffres d'activité, des grilles et conditions tarifaires, des procédures internes et des références nominatives : il ne doit jamais être transféré, reproduit ou communiqué, en totalité ou en partie, à un prospect, un client ou un partenaire. Seuls sortent de l'entreprise les supports approuvés par la direction : les six documents officiels 2026 (annexe T), les devis et simulations Planet'Connect, et tout support validé par la direction (flyer à jour, cas client avec accord écrit).
 
 \page
 
