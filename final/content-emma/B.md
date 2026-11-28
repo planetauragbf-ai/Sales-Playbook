@@ -38,7 +38,7 @@
 
 ## Les objections en format court : une phrase + une question de retour
 
-Quand le temps manque (salon, appel entrant, relance) : une réponse courte, puis une question qui rend la parole au prospect et fait émerger l'objection réelle, souvent différente de celle exprimée. Le traitement développé des 26 objections est en annexe D, la méthode en quatre temps et le top 5 (une preuve par objection) au chap. 13. Ces douze situations courantes ne reprennent pas une à une les 26 objections numérotées.
+Quand le temps manque (salon, appel entrant, relance) : une réponse courte, puis une question qui rend la parole au prospect et fait émerger l'objection réelle, souvent différente de celle exprimée. Le traitement développé des 26 objections est en annexe F, la méthode en quatre temps et le top 5 (une preuve par objection) au chap. 13. Ces douze situations courantes ne reprennent pas une à une les 26 objections numérotées.
 
 | Objection | Réponse courte | Question de retour |
 |---|---|---|
@@ -61,24 +61,24 @@ Quand le temps manque (salon, appel entrant, relance) : une réponse courte, pui
 - Matériel : tablette (simulateur), grilles FR + EN imprimées, carton démo, order form, manuel utilisateur.
 - Questions CAVE posées (Clientèle, Autorité, Volume, Échéance).
 - Démo simulateur faite **sur leurs vins, vers la destination de leur dernier client étranger**.
-- ROI calculé avec leurs chiffres (méthode : annexe Y, fiche 9).
+- ROI calculé avec leurs chiffres (méthode : annexe A, fiche 9).
 - Objections traitées et verrouillées.
 - Next step daté (signature/formation) + compte rendu CRM (modèle ci-dessous).
 
 ## Checklist signature → activation
 
 - Documentation 2026 signée électroniquement (CGS + grilles).
-- Mode de paiement défini : point de vente payeur par défaut, client final en alternative (étape 3 de la fiche réflexe ; mandat vierge en annexe I ; règles : annexe Y, fiche 8).
+- Mode de paiement défini : point de vente payeur par défaut, client final en alternative (étape 3 de la fiche réflexe ; mandat vierge en annexe K ; règles : annexe A, fiche 8).
 - 1er lot de cartons commandé (110 € HT) + formats 1 et 3 bouteilles (gratuits).
 - Fiche adhérent transmise à l'exploitation (adresse d'enlèvement, contacts, horaires, particularités).
 - Formation caveau planifiée (30 min, contenu minuté au chap. 16) et réalisée.
 - PLV/affichette remise (« We ship worldwide »).
-- Premier envoi réalisé en moins de 30 jours et débriefé à livraison (annexe Y, fiche 16).
+- Premier envoi réalisé en moins de 30 jours et débriefé à livraison (annexe A, fiche 16).
 - Demande de recommandation faite.
 
 ## Modèle de compte-rendu de RDV (CRM)
 
-À saisir sous 24 h après le rendez-vous (SLA : annexe Y, fiche 15), champ par champ :
+À saisir sous 24 h après le rendez-vous (SLA : annexe A, fiche 15), champ par champ :
 
 | Champ | À renseigner |
 |---|---|
@@ -92,7 +92,7 @@ Quand le temps manque (salon, appel entrant, relance) : une réponse courte, pui
 
 ## Documents officiels à envoyer (pack adhérent 2026)
 
-Le pack de bienvenue réunit les six documents officiels 2026 de l'annexe T (usage, emplacement Drive, moment d'envoi et règles de diffusion), les CGS 2026 signées électroniquement (synthèse et texte en annexe J) et le manuel utilisateur adhérent (annexe P).
+Le pack de bienvenue réunit les six documents officiels 2026 de l'annexe M (usage, emplacement Drive, moment d'envoi et règles de diffusion), les CGS 2026 signées électroniquement (synthèse et texte en annexe L) et le manuel utilisateur adhérent (annexe T).
 
 ### Zoom sur trois documents clés du kit
 
@@ -104,15 +104,15 @@ Le pack de bienvenue réunit les six documents officiels 2026 de l'annexe T (usa
 - Cases à cocher d'acceptation des conditions (le client déclare avoir lu et accepté les termes, la responsabilité hors périmètre transport, le droit de refuser une expédition).
 - Bloc paiement CB : numéro, expiration, code de sécurité, type de carte ; mention en rouge **« No American Express please »**.
 
-**Manuel utilisateur adhérent 2026**, 9 sections, dans l'ordre : interlocuteurs, fonctionnement, cartonnage, procédure d'envoi, assurances & litiges, certificat Champagne, destinations spécifiques, spiritueux, stockage. C'est le document de référence de la formation caveau (chap. 16) : le commercial doit savoir y renvoyer l'adhérent section par section (annexe P).
+**Manuel utilisateur adhérent 2026**, 9 sections, dans l'ordre : interlocuteurs, fonctionnement, cartonnage, procédure d'envoi, assurances & litiges, certificat Champagne, destinations spécifiques, spiritueux, stockage. C'est le document de référence de la formation caveau (chap. 16) : le commercial doit savoir y renvoyer l'adhérent section par section (annexe T).
 
-**Mode d'emploi Planet'Connect** : le manuel complet de la plateforme (37 pages, annexe O), à joindre systématiquement au pack de bienvenue.
+**Mode d'emploi Planet'Connect** : le manuel complet de la plateforme (37 pages, annexe S), à joindre systématiquement au pack de bienvenue.
 
 ## L'exemple complet : une cadence de nurturing déroulée (J1 à J18)
 
 *L'exemple qui suit est entièrement fictif : le Domaine des Trois Cyprès, sa gérante Claire et tous les détails du compte ont été inventés pour les besoins de la démonstration.*
 
-Cette page déroule la cadence ABM 1:1 du chapitre 10 (8 touches sur 18 jours) sur un seul compte (un domaine avec caveau scoré P1 : c'est la priorité PA-FIT, pas le segment, qui ouvre cette cadence, chap. 10), du repérage au break-up. Les textes ne sont pas recopiés : emails, invitation LinkedIn et break-up sont les modèles de l'annexe E, instanciés ici avec le signal, les variables et les créneaux de Claire ; si une donnée n'existe pas, la phrase saute. La règle absolue reste la même : toute réponse arrête l'automatisation et crée une tâche humaine traitée en moins de 4 heures.
+Cette page déroule la cadence ABM 1:1 du chapitre 10 (8 touches sur 18 jours) sur un seul compte (un domaine avec caveau scoré P1 : c'est la priorité PA-FIT, pas le segment, qui ouvre cette cadence, chap. 10), du repérage au break-up. Les textes ne sont pas recopiés : emails, invitation LinkedIn et break-up sont les modèles de l'annexe G, instanciés ici avec le signal, les variables et les créneaux de Claire ; si une donnée n'existe pas, la phrase saute. La règle absolue reste la même : toute réponse arrête l'automatisation et crée une tâche humaine traitée en moins de 4 heures.
 
 ### Le compte fictif et son signal
 
@@ -129,12 +129,12 @@ Cette page déroule la cadence ABM 1:1 du chapitre 10 (8 touches sur 18 jours) s
 | Jour | Canal | Ce qui est propre à Claire | Texte à utiliser |
 |---|---|---|---|
 | J1 | Recherche compte + vue LinkedIn (sans invitation) | Signal vérifié : site et e-shop sans livraison internationale, avis Google en anglais, annonce des Restanques, liste des exposants du salon ; Claire identifiée comme décideuse ; loggé dans HubSpot le jour même | Aucun message |
-| J2 | Email 1 | Objet « Domaine des Trois Cyprès, vos visiteurs américains repartent les mains vides ? » ; variables : la cuvée, le salon ; CTA 25 minutes, mardi matin ou jeudi après-midi | Email 1 · Domaine (annexe E) |
-| J4 | Appel 1 | Déclinaison caveau de l'appel permission en 45 secondes : ci-dessous | Squelette : annexe E |
-| J6 | Invitation LinkedIn contextualisée | Moins de 300 caractères, jamais générique : bravo pour Les Restanques, domaines de Provence accompagnés, « ici ou au salon des Vignerons Indépendants » | Connexion LinkedIn (annexe E) |
-| J8 | Email 2 | Objet « Domaine des Trois Cyprès : comment ça marche, concrètement » : le flux du comptoir au salon de son client (les 4 données, paiement au comptoir, enlèvement-emballage-douane en DDP, suivi, assurance en option), le chiffre du panier de référence, « avant votre saison » | Relance « un chiffre » (annexe E) ; panier : annexe Y, fiche 9 |
-| J11 | Appel 2 (+ message vocal) | Objection et timing : ci-dessous | Squelette : annexe E |
-| J14 | Email 3 « de décision » | Objet « Domaine des Trois Cyprès : 1, 2 ou 3 ? » ; « 2 · plus tard » = après le salon ; signature « Belle saison avec Les Restanques » | Break-up 1 / 2 / 3 (annexe E) |
+| J2 | Email 1 | Objet « Domaine des Trois Cyprès, vos visiteurs américains repartent les mains vides ? » ; variables : la cuvée, le salon ; CTA 25 minutes, mardi matin ou jeudi après-midi | Email 1 · Domaine (annexe G) |
+| J4 | Appel 1 | Déclinaison caveau de l'appel permission en 45 secondes : ci-dessous | Squelette : annexe G |
+| J6 | Invitation LinkedIn contextualisée | Moins de 300 caractères, jamais générique : bravo pour Les Restanques, domaines de Provence accompagnés, « ici ou au salon des Vignerons Indépendants » | Connexion LinkedIn (annexe G) |
+| J8 | Email 2 | Objet « Domaine des Trois Cyprès : comment ça marche, concrètement » : le flux du comptoir au salon de son client (les 4 données, paiement au comptoir, enlèvement-emballage-douane en DDP, suivi, assurance en option), le chiffre du panier de référence, « avant votre saison » | Relance « un chiffre » (annexe G) ; panier : annexe A, fiche 9 |
+| J11 | Appel 2 (+ message vocal) | Objection et timing : ci-dessous | Squelette : annexe G |
+| J14 | Email 3 « de décision » | Objet « Domaine des Trois Cyprès : 1, 2 ou 3 ? » ; « 2 · plus tard » = après le salon ; signature « Belle saison avec Les Restanques » | Break-up 1 / 2 / 3 (annexe G) |
 | J18 | Sortie de cadence | Protéger la relation : ci-dessous | Aucun message |
 
 ### J4 · Appel 1 : permission et diagnostic en 45 secondes
@@ -161,7 +161,7 @@ Cette page déroule la cadence ABM 1:1 du chapitre 10 (8 touches sur 18 jours) s
 
 **Si « ce n'est pas le moment » :** « Je comprends, la saison approche. C'est précisément le moment où les visiteurs étrangers affluent : un créneau avant le salon, même tôt le matin ? »
 
-**Message vocal (si répondeur) :** le signal (Les Restanques, le salon), l'objectif (vérifier si le cas des visiteurs étrangers qui repartent les mains vides existe chez elle) et l'annonce d'un email avec deux créneaux (consignes en annexe E).
+**Message vocal (si répondeur) :** le signal (Les Restanques, le salon), l'objectif (vérifier si le cas des visiteurs étrangers qui repartent les mains vides existe chez elle) et l'annonce d'un email avec deux créneaux (consignes en annexe G).
 
 ### J18 · Sortie de cadence (aucun message)
 
@@ -171,4 +171,4 @@ Si Claire n'a réagi à aucune touche, la cadence s'arrête d'elle-même : pas d
 
 Les embranchements sont ceux du chap. 10 ; pour Claire : un rendez-vous obtenu (réponse « 1 » ou créneau accepté) stoppe la cadence et ouvre une opportunité en étape 3, préparée avec la checklist ci-dessus (chap. 11-12) ; un refus (« 3 » ou refus poli) reçoit une réponse personnelle sous 4 h et un motif qualifié dans le CRM ; « 2 · plus tard » crée un rappel daté (après le salon), puis une nouvelle cadence à cette date ; le silence est traité ci-dessus.
 
-> 📌 **À RETENIR :** Au comptoir, tout part de quatre données (# / kg / € / →) et de six gestes : la fiche réflexe se plastifie. Pour le commercial, deux checklists, un compte rendu CRM champ par champ et le pack adhérent 2026 (annexe T) encadrent le rendez-vous et l'activation. L'exemple Claire se rejoue et ne se récite pas : même squelette ABM, un signal réel, des variables vérifiées, les textes de l'annexe E.
+> 📌 **À RETENIR :** Au comptoir, tout part de quatre données (# / kg / € / →) et de six gestes : la fiche réflexe se plastifie. Pour le commercial, deux checklists, un compte rendu CRM champ par champ et le pack adhérent 2026 (annexe M) encadrent le rendez-vous et l'activation. L'exemple Claire se rejoue et ne se récite pas : même squelette ABM, un signal réel, des variables vérifiées, les textes de l'annexe G.

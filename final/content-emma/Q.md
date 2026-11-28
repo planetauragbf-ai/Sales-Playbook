@@ -1,20 +1,11 @@
-# Annexe Q · Formulaire de shipping par email
+# Annexe Q · POA Canada : le formulaire vierge
 
-*L'alternative normalisée, au format Excel, à la saisie sur la plateforme, pour les adhérents qui préfèrent l'email, à retourner à contact@planet-aura.com.*
+*Le Power of Attorney (mandat de dédouanement) requis pour expédier au Canada : la page à compléter du formulaire officiel FedEx, fournie par l'exploitation et à faire signer par le destinataire avant le départ de son premier envoi.*
 
-Original (tableur) : drive.google.com/file/d/1qseseA4vCgayD5FIv9_gtVXsOy-CBLZR
+Le Canada exige un POA (General Agency Agreement) : le document mandate le courtier en douane auprès de la CBSA (douane canadienne) pour dédouaner au nom du destinataire. Sans POA signé, le colis reste immobilisé à l'arrivée. La fiche pays complète (quotas 45 L / 90 jours, liquor boards, DAP) est en annexe O, le cadre de vente au chap. 04.
 
-## Le modèle officiel 2026
+> 🚫 **INTERDIT :** Un POA rempli est nominatif (identité et coordonnées du destinataire ; SSN sur le POA américain, annexe O) : seul le formulaire vierge circule, jamais de copie dans un support de vente ni par messagerie non sécurisée.
 
-## La checklist avant envoi
+## La page à compléter (General Agency Agreement)
 
-Les champs qui bloquent un dossier s'ils manquent, à vérifier avant de transmettre le formulaire d'un adhérent :
-
-- [ ] Donneur d'ordre complet (entreprise, contact, email, téléphone)
-- [ ] Lieu d'enlèvement avec adresse complète
-- [ ] Adresse de livraison **physique** (jamais de PO Box) avec email et téléphone du destinataire
-- [ ] Nombre de bouteilles (0,75 L) et autres marchandises
-- [ ] Valeur d'achat HT (base des taxes et de l'indemnisation)
-- [ ] Souscription d'assurance : oui / non
-- [ ] Pays tiers : incoterm choisi (DDP / DAP)
-- [ ] Documents joints : facture commerciale détaillée, certificat d'origine si champagne hors UE, DAE
+Le dossier FedEx complet (6 pages, avec les instructions) est fourni par l'exploitation avant le premier envoi vers un destinataire ; seule la page de mandat ci-dessous est à compléter et signer par lui.

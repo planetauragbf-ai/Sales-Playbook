@@ -4,7 +4,7 @@ from kit import *
 PG_PERSONA = '/_blob/84a2951d653fd7045bcb9b701fba9569'   # p. 104 : persona A, le vigneron-propriétaire
 PG_OBJ = '/_blob/1a1249ec783f083e93f39c9e6ce07821'       # p. 110 : objections en format court, checklists
 PG_SCRIPTS = '/_blob/ae61ce0322e73dc18d6f021d00343874'   # p. 54 : script cold call caveau
-PG_ONB = '/_blob/733e333b40678a6a91b5f36643e93151'       # p. 169 : annexe U, onboarding jour par jour
+PG_ONB = '/_blob/733e333b40678a6a91b5f36643e93151'       # p. 169 : annexe W, onboarding jour par jour
 PG_ROAD = '/_blob/254d126c9282167d65058c0e3ff94597'      # p. 171 : feuille de route budgétée
 DASH_NEW = '/_blob/f846171a795701438cd5d846e2171c83'
 LOGO_MARK_W = '/_blob/8b40700e136fb4e2e66480f214bc3ee5'
@@ -178,7 +178,7 @@ def onboarding():
     # signé et activé, « ligne d'arrivée », même code orange que la diapo 15) est planté sur la marche J+60 : S8 tombe au mois 2.
     # Coin haut gauche : statut OBJECTIF + « parcours livré, pas encore testé » (limite dite dans la note).
     # Bandeau : la règle pédagogique. Hors écran : contenus détaillés des paliers, S1-S4 et socle (dossier, chap. 15,
-    # annexe U, avant-propos) ; qui forme qui (ajouté à la note) ; page de l'annexe U (secours B15 la cite).
+    # annexe W, avant-propos) ; qui forme qui (ajouté à la note) ; page de l'annexe W (secours B15 la cite).
     gapc = 16
     s1 = _onboarding_step('J+30', 'CERTIFIÉ', 'Certification signée', SARCF)
     s2 = _onboarding_step('J+60', 'AUTONOME', '1 RDV obtenu seul', PETROLE)

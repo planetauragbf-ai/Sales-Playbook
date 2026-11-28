@@ -132,7 +132,7 @@ TYPO = sorted(set(TYPO))
 J = open(os.path.join(ORAL, 'jury.md')).read()
 J = re.sub(r'content-emma/(\d\d)\.md', r'chap. \1', J)
 J = re.sub(r'content-emma/([A-Z])\.md', r'annexe \1', J)
-J = J.replace('content-emma/avant.md', 'avant-propos').replace('fiches-emma.js', 'annexe A')
+J = J.replace('content-emma/avant.md', 'avant-propos').replace('fiches-emma.js', 'annexe E')
 
 
 def parse_qs(block):
@@ -278,7 +278,7 @@ GESTES = [('1 · Qualifier un prospect', '8', 'cinq critères et score PA-FIT 45
           ('10 · Suivre les résultats', '19', 'l’étiquette « Domaine activé », KPI, point zéro, revue mensuelle ; la prochaine action datée dans HubSpot, dite')]
 CASE = [('1 · Qualifier', '8 (+ B16)', 'Domaine provençal avec caveau, 20+ étrangers / semaine en saison, panier ~300 €, e-shop, clientèle US majoritaire, tiers B (60-100 envois/an). À l’écran : caveau, clientèle US, 60-100 envois/an ; étrangers par semaine, panier et tiers : secours B16', 'Sourcé (chap. 11)'),
         ('', '', 'Score PA-FIT : 45 au départ (nurture), 60 avec l’échéance (P2 : cadence), 85 avec le décideur et la douleur (P1)', 'Illustratif (barème réel, B2)'),
-        ('2 · Prospecter', '12', 'Préparer ; viser le décideur et l’utilisatrice ; cadence J1, J+4, J+10, visite ; script d’appel et e-mail 1 de l’annexe E', 'Règle (chap. 10, 11, annexe E)'),
+        ('2 · Prospecter', '12', 'Préparer ; viser le décideur et l’utilisatrice ; cadence J1, J+4, J+10, visite ; script d’appel et e-mail 1 de l’annexe G', 'Règle (chap. 10, 11, annexe G)'),
         ('3 · Découvrir', '13', 'Rendez-vous de 45 min : découverte SPIN des minutes 5 à 20, démo 20-30 (dits ; trame unique au chap. 11) ; tunnel 1 du vigneron, une question par famille ; reformulation à trous ; phrase de bénéfice notée mot pour mot (dite)', 'Règle ; réaction du vigneron illustrative'),
         ('4 · Proposer', '14', 'Grille officielle 2026 (document réel) ; 24 bouteilles = 360 € de transport, 15 €/btl ; objection « c’est cher » en 4 temps ; simulation : 40 000 € de ventes potentiellement perdues', 'Grille 2026 ; simulation'),
         ('5 · Activer', '15 (+ B16)', 'Signature en ligne, SEPA, cartons ; formation J+5 ; premier envoi ; point J+30 ; premier lot de cartons, dit ; score de santé : seulement si on le demande, secours B16', 'Règle (chap. 16)'),
@@ -456,7 +456,7 @@ LIM = [('Rien n’est encore mesuré', 'Le CRM n’historise que depuis 2025 : l
        ('Un cas type, pas une vente', 'Situations et points du score illustratifs ; prix et règles sourcés.'),
        ('Des durées de cycle à mesurer', 'Une à trois semaines pour un dossier standard (objectif, 7 à 21 j en B6) ; quatre à huit semaines à froid, six à douze en champagne (repères de terrain) : médiane réelle après 90 jours.'),
        ('Un saut de CA non expliqué', 'Le +224 % de 2022 n’est pas documenté : « à confirmer avec la direction ».'),
-       ('Une formulation à corriger', 'L’annexe F décrit l’assurance comme incluse dans les frais administratifs ; la pratique est une option à 3 % : à remonter pour la grille 2027.'),
+       ('Une formulation à corriger', 'L’annexe H décrit l’assurance comme incluse dans les frais administratifs ; la pratique est une option à 3 % : à remonter pour la grille 2027.'),
        ('Une dépendance sans cible', 'Part USA 64,3 %, suivie chaque trimestre, sans objectif chiffré de diversification.'),
        ('Des droits US incertains', 'Le dossier indique 10 % depuis février 2026 ; des sources externes récentes divergent (10 % ou 15 %) : ne jamais citer un taux de mémoire, renvoyer au simulateur.')]
 H.append('<section><p class="ey">9 · LIMITES ET RÉSERVES</p><h2>Les dire avant qu’on me les oppose</h2><p class="lead">Une limite annoncée avec son plan devient une preuve de lucidité ; découverte par le jury, elle devient une faiblesse.</p>'
@@ -474,8 +474,8 @@ H.append('''<section><p class="ey">12 · LES CHECK-LISTS</p><h2>Préparer, véri
 <li>Répéter sur les diapos v5 : ce qui a quitté l’écran doit être dit sans le chercher ; savoir ouvrir chaque secours renvoyée par le script, B17 comprise.</li>
 <li>Une répétition des questions avec quelqu’un qui joue le jury, pièges et questions sur le cas compris.</li>
 <li>Savoir refaire à voix haute : le score 45 → 60 → 85, la simulation des ventes potentiellement perdues (20 × 1/3 × 300 € × 20 = 40 000 €, jamais un gain), 24 bouteilles = 360 €.</li>
-<li>Faire valider par la direction la réponse sur l’assurance (annexe F) et le statut des rituels.</li>
-<li>Lire l’annexe W une dernière fois : le discours sur l’IA doit lui correspondre.</li>
+<li>Faire valider par la direction la réponse sur l’assurance (annexe H) et le statut des rituels.</li>
+<li>Lire l’annexe Y une dernière fois : le discours sur l’IA doit lui correspondre.</li>
 <li>Télécharger le deck en PDF et en PPTX ; tester le mode présentateur.</li>
 </ul></div>
 <div class="ck"><p class="ckl">LA VEILLE</p><ul>

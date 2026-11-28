@@ -1,17 +1,44 @@
-# Annexe S · Flyer de prospection
+# Annexe S · Mode d'emploi Planet'Connect
 
-*Le support remis en prospection terrain et salon ; face extérieure reproduite ci-dessous, à commander auprès d'Emma.*
+*Le manuel complet de la plateforme (37 pages, 16 modules), qui couvre tout de la connexion aux factures, envoyé systématiquement dans le pack de bienvenue.*
 
-## La face extérieure
+Couverture et sommaire reproduits ci-dessous. Le document complet : drive.google.com/file/d/1EZhHDdzdbYrLIBJaDj_mLAG9wwJpTjb6, également dans Planet'Connect, rubrique Actualités (chap. 15).
 
-## Les chiffres clés affichés
+## Couverture et sommaire
 
-Le flyer remis en prospection (et la PLV « We ship worldwide ») met en avant trois chiffres :
+\page
 
-```stats
-500|adhérents
-130|pays desservis
-90 %|de l'activité à l'export
-```
+## Le déroulé opérationnel en 10 étapes pour un groupage USA
 
-> ⚠️ **LE POINT DE VIGILANCE :** Cohérence des discours : la grille tarifaire couvre ~50 destinations, le flyer annonce 130 pays (recherche de solution possible au-delà de la grille). En RDV, présentez toujours les deux niveaux : « ~50 destinations tarifées immédiatement, jusqu'à 130 pays sur étude ».
+Le parcours de référence du produit phare (chap. 04), de l'achat au caveau au justificatif d'export :
+
+1. Achat au domaine / chez le caviste.
+2. Commande intégrée à l'interface, préparation du ou des colis.
+3. Traitement et enlèvement par Planet Aura.
+4. Réception des colis à l'entrepôt de Castres.
+5. Colis placés sur une palette d'un groupage (consolidation).
+6. Transit vers l'aéroport de Paris-Orly.
+7. Vol à destination de New York.
+8. Dédouanement à New York.
+9. Livraison au destinataire (last mile).
+10. Réception de la commande, puis envoi du justificatif d'export.
+
+## Le parcours d'un shipping en 6 étapes
+
+1. **Enregistrement** : simuler puis enregistrer l'expédition sur Planet'Connect.
+2. **Documents & suivi** : Planet Aura envoie les documents de transport et les détails de suivi.
+3. **Enlèvement** : un transporteur vient chercher les colis à la date convenue.
+4. **Formalités & suivi** : Planet Aura gère les formalités, l'adhérent est informé à chaque étape.
+5. **Livraison & SAV** : livraison à l'adresse choisie, assistance par mail et téléphone.
+6. **Justificatifs d'export** : reçus par mail.
+
+## Les statuts de suivi
+
+Visibles par l'adhérent sur Planet'Connect, avec notification par e-mail à chaque étape :
+
+| Flux | Enchaînement des statuts |
+|---|---|
+| Groupage USA | Pick-up → First miles → Liste de prod → Transit → End miles → Livré |
+| Autres flux | Pick-up → Transit → Livré |
+
+Statuts particuliers à savoir lire : NON SPÉCIFIÉ (non traité), ATT INFO (information manquante), DIFFÉRÉ (départ reporté, ex. canicule), SINISTRE, RÉEXPÉ, ANNULÉ.

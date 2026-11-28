@@ -1,7 +1,7 @@
 # Diapos 8 à 15 : cibler (ICP + qualification du cas, personas), vendre (solutions, processus, prospection, SPIN, proposition), activer
 from kit import *
 
-GRID = '/_blob/9d99493db14f73e1949e42e9c9bcbe4a'  # grille officielle 2026, USA groupage (annexe F, p. 132 du dossier), sans la colonne des délais
+GRID = '/_blob/9d99493db14f73e1949e42e9c9bcbe4a'  # grille officielle 2026, USA groupage (annexe H, p. 132 du dossier), sans la colonne des délais
 
 SECT_CIBLER = 'Cibler et vendre : le cas fil rouge, de la qualification à la signature'
 SECT_ACTIVER = 'Activer : la vente finit au premier envoi'
@@ -286,7 +286,7 @@ def prospecter():
     # Point focal : la question clé du script d'appel, en grand, dans la carte du cas.
     # En appui à gauche : les trois gestes (préparer, viser, cadencer) ; sous la question : l'e-mail 1, réduit à sa phrase.
     # Hors écran : accroche et créneaux du script (dits : « une accroche, une question, deux créneaux ») ; objet et appel à l'action de l'e-mail
-    # (annexe E du dossier) ; bloc 10 h-12 h et « avant les pics » : secours B4 ; sortie en nurture 45 j : secours B12 ; basse saison : dite.
+    # (annexe G du dossier) ; bloc 10 h-12 h et « avant les pics » : secours B4 ; sortie en nurture 45 j : secours B12 ; basse saison : dite.
     chip = lambda who, role, c: (f'<p style="font-size:26px;color:{c};background:#FFFFFF;border:2px solid {c};border-radius:999px;'
                                  f'padding:4px 18px;white-space:nowrap"><b>{who}</b> · {role}</p>')
     prep = f'<p style="font-size:26px;line-height:1.3;color:{GRIS}">site · e-shop · avis · prix · saisonnalité</p>'
@@ -343,7 +343,7 @@ def _spin_cut(color):
 
 def spin():
     # Message : découvrir, c'est faire chiffrer sa perte par le prospect lui-même.
-    # Point focal : l'entonnoir S → P → I → N (questions du tunnel 1, vigneron avec caveau, annexe E), qui se resserre
+    # Point focal : l'entonnoir S → P → I → N (questions du tunnel 1, vigneron avec caveau, annexe G), qui se resserre
     # jusqu'à la reformulation à trous ; la bande I, le chiffrage, ressort.
     # Hors écran : rôles des familles, trame (45 min, dont 35 de découverte et 12 de SPIN), réaction du vigneron et
     # validation par le prospect (« C'est bien ça… », chap. 12) : dits dans la note ; tunnel 2 (maison de champagne) et banque des 8 profils : secours B4.

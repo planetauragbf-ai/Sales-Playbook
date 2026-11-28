@@ -42,13 +42,13 @@ Enfin, je n’oublie pas mes camarades du Mastère Marketing & Digital Business 
 
 Pour finir, mes pensées vont à ma famille pour son soutien constant tout au long de mon parcours. Une pensée toute particulière pour mes grands-parents et ma mère, qui m’ont toujours encouragée, accompagnée et poussée à croire en mes projets et, également à Hugo, mon compagnon, pour sa patience dans mes périodes de doute.
 
-**Méthode et outils.** La mise en page de ce document a été assistée par une IA (Claude, Anthropic), créditée conformément au cahier des charges : maquette, pagination, sommaire et renvois cliquables, schémas dans la charte graphique, contrôles de mise en forme. Le fond (analyses, argumentaires, chiffres et procédures) est issu de la documentation 2026, des dashboards Planet'Connect, des enquêtes (annexe X) et du travail de l'équipe, vérifié et validé humainement. Le périmètre détaillé et les principaux prompts sont présentés en annexe W.
+**Méthode et outils.** La mise en page de ce document a été assistée par une IA (Claude, Anthropic), créditée conformément au cahier des charges : maquette, pagination, sommaire et renvois cliquables, schémas dans la charte graphique, contrôles de mise en forme. Le fond (analyses, argumentaires, chiffres et procédures) est issu de la documentation 2026, des dashboards Planet'Connect, des enquêtes (annexe Z) et du travail de l'équipe, vérifié et validé humainement. Le périmètre détaillé et les principaux prompts sont présentés en annexe Y.
 
 ## Confidentialité
 
 Ce Sales Playbook est un document de diffusion interne à Planet Aura, réservé à l'équipe commerciale, au marketing et à la direction. Une seule exception est autorisée : sa communication aux évaluateurs d'Euridis Business School, dans le strict cadre de l'évaluation du diplôme et avec l'accord de la direction ; ces évaluateurs s'engagent alors à ne pas le reproduire, l'utiliser ou le communiquer à une autre fin.
 
-Il contient des chiffres d'activité, des grilles et conditions tarifaires, des procédures internes et des références nominatives : il ne doit jamais être transféré, reproduit ou communiqué, en totalité ou en partie, à un prospect, un client ou un partenaire. Seuls sortent de l'entreprise les supports approuvés par la direction : les six documents officiels 2026 (annexe T), les devis et simulations Planet'Connect, et tout support validé par la direction (flyer à jour, cas client avec accord écrit).
+Il contient des chiffres d'activité, des grilles et conditions tarifaires, des procédures internes et des références nominatives : il ne doit jamais être transféré, reproduit ou communiqué, en totalité ou en partie, à un prospect, un client ou un partenaire. Seuls sortent de l'entreprise les supports approuvés par la direction : les six documents officiels 2026 (annexe M), les devis et simulations Planet'Connect, et tout support validé par la direction (flyer à jour, cas client avec accord écrit).
 
 \page
 
@@ -101,7 +101,7 @@ Chez Planet Aura, cette question a une réponse : 6 967 expéditions en douze mo
 
 Ce document est le référentiel opérationnel de vente de Planet Aura, commissionnaire de transport spécialisé dans l'expédition internationale B2B2C de vins, champagnes et spiritueux. Il rassemble, en dix-huit chapitres compacts (les annexes regroupant les documents et outils réutilisables), ce qu'un commercial doit connaître, dire et faire pour recruter, activer et fidéliser des adhérents : domaines, maisons de champagne, cavistes, acteurs de l'œnotourisme et distilleries.
 
-Il est construit à partir de la documentation officielle 2026 (CGS, grilles, formulaires, manuel utilisateur et mode d'emploi Planet'Connect : annexes T et P), des procédures internes 2026 (sinistres, cotations, USA), des dashboards de gestion Planet'Connect (extraction du 31/10/2026) et de sources de marché vérifiées (FEVS, OIV, Atout France, XERFI, Winalist : annexe C et bibliographie).
+Il est construit à partir de la documentation officielle 2026 (CGS, grilles, formulaires, manuel utilisateur et mode d'emploi Planet'Connect : annexes M et T), des procédures internes 2026 (sinistres, cotations, USA), des dashboards de gestion Planet'Connect (extraction du 31/10/2026) et de sources de marché vérifiées (FEVS, OIV, Atout France, XERFI, Winalist : annexe C et bibliographie).
 
 | Terme clé | Définition retenue dans ce document |
 |---|---|
@@ -111,7 +111,7 @@ Il est construit à partir de la documentation officielle 2026 (CGS, grilles, fo
 | Adhérent | Point de vente ayant signé électroniquement la documentation annuelle de Planet Aura, sans frais d'adhésion, sans abonnement ni minimum |
 | DDP / DAP | Incoterms : droits et taxes payés d'avance par le client (DDP) ou à l'arrivée par le destinataire (DAP) |
 
-**Le plan.** Le document suit le cycle de travail du commercial en quatre parties. La première analyse l'entreprise et son offre : marché, diagnostic, organisation, catalogue et tarifs, concurrence. La deuxième définit les cibles : profils de clients idéaux, personas et comité d'achat, correspondance entre enjeux et solutions. La troisième formalise la prospection et la vente : pipeline, séquences et scripts, qualification, méthode SPIN, argumentaires et objections. La quatrième fournit les outils et organise le pilotage : ressources, Sales Operations, fidélisation et SAV, indicateurs, mise à jour. Glossaire et bibliographie précèdent les annexes, qui regroupent ce qui se réemploie séparément : grilles tarifaires, conditions générales, fiche réflexe et checklists, conformité par pays, chiffres et documents officiels, sources de la recherche (annexe X), fiches de référence (annexe Y).
+**Le plan.** Le document suit le cycle de travail du commercial en quatre parties. La première analyse l'entreprise et son offre : marché, diagnostic, organisation, catalogue et tarifs, concurrence. La deuxième définit les cibles : profils de clients idéaux, personas et comité d'achat, correspondance entre enjeux et solutions. La troisième formalise la prospection et la vente : pipeline, séquences et scripts, qualification, méthode SPIN, argumentaires et objections. La quatrième fournit les outils et organise le pilotage : ressources, Sales Operations, fidélisation et SAV, indicateurs, mise à jour. Glossaire et bibliographie précèdent les annexes, qui regroupent ce qui se réemploie séparément : grilles tarifaires, conditions générales, fiche réflexe et checklists, conformité par pays, chiffres et documents officiels, sources de la recherche (annexe Z), fiches de référence (annexe A).
 
 > 📌 **À RETENIR :** Un fil conducteur traverse l'ensemble : le prospect n'achète pas un transport, il cherche à réduire son risque. Chaque chapitre sert à démontrer, cible par cible et preuve par preuve, que confier ses expéditions à Planet Aura est la décision la moins risquée pour lui et pour ses clients.
 
@@ -125,7 +125,7 @@ Il est construit à partir de la documentation officielle 2026 (CGS, grilles, fo
 | En charge du suivi adhérents | Chap. 16, 17 |
 | Manager commercial | Chap. 09, 15, 17, 18 |
 
-**Maîtriser ou consulter.** Tout n'est pas à apprendre par cœur. Le **socle** (chap. 00, 02, 04, 06, 08 et 13, les six règles d'or ci-dessous et la fiche réflexe de l'annexe B) se maîtrise avant J+30 et fait l'objet de la certification (annexe U) : il est marqué d'un ● au sommaire. Tout le reste est de la **référence**, à consulter quand le cas se présente : conformité par pays, procédures SAV, scripts complets, annexes documentaires.
+**Maîtriser ou consulter.** Tout n'est pas à apprendre par cœur. Le **socle** (chap. 00, 02, 04, 06, 08 et 13, les six règles d'or ci-dessous et la fiche réflexe de l'annexe B) se maîtrise avant J+30 et fait l'objet de la certification (annexe W) : il est marqué d'un ● au sommaire. Tout le reste est de la **référence**, à consulter quand le cas se présente : conformité par pays, procédures SAV, scripts complets, annexes documentaires.
 
 **Les termes reliés au glossaire.** À leur première apparition dans un chapitre, les termes définis au glossaire (après le chap. 18) sont soulignés de pointillés : en version numérique, un clic renvoie à leur définition.
 
@@ -140,7 +140,7 @@ Il est construit à partir de la documentation officielle 2026 (CGS, grilles, fo
 
 ## Vos 90 premiers jours : trois paliers
 
-La montée en puissance est balisée sur trois mois, avec une règle : **on observe avant de faire, on fait accompagné avant de faire seul.** Le planning détaillé, jour par jour pour le premier mois puis semaine par semaine jusqu'à J+90, avec les rituels d'équipe, est en **annexe U** : c'est le document de travail remis le jour 1.
+La montée en puissance est balisée sur trois mois, avec une règle : **on observe avant de faire, on fait accompagné avant de faire seul.** Le planning détaillé, jour par jour pour le premier mois puis semaine par semaine jusqu'à J+90, avec les rituels d'équipe, est en **annexe W** : c'est le document de travail remis le jour 1.
 
 | Jalon | Palier | Preuves attendues |
 |---|---|---|
@@ -148,4 +148,4 @@ La montée en puissance est balisée sur trois mois, avec une règle : **on obse
 | **J+60** | Autonome | 5 diagnostics observés, 3 propositions sans écart, 1 RDV obtenu seul |
 | **J+90** | Pilote son activité | Pipeline propre, analyse win/loss, 1 proposition d'amélioration du playbook |
 
-> 📌 **À RETENIR :** Trois mois, trois paliers : certifié à J+30, autonome à J+60, pilote à J+90. Un bloc téléphone 10 h-12 h sanctuarisé, un CRM à jour chaque soir et un premier envoi réel pour chaque adhérent signé : le contrat minimal d'activité. Le parcours détaillé est en annexe U.
+> 📌 **À RETENIR :** Trois mois, trois paliers : certifié à J+30, autonome à J+60, pilote à J+90. Un bloc téléphone 10 h-12 h sanctuarisé, un CRM à jour chaque soir et un premier envoi réel pour chaque adhérent signé : le contrat minimal d'activité. Le parcours détaillé est en annexe W.

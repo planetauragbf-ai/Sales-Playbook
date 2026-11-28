@@ -1,5 +1,17 @@
-# Annexe N · Certificat de Champagne : un exemplaire réel
+# Annexe N · Flyer de prospection
 
-*Le certificat CIVC tel qu'il accompagne chaque expédition de champagne hors UE ; ici un exemplaire réel émis pour un envoi vers la Corée du Sud (usage strictement interne : références réelles d'un adhérent et de son destinataire).*
+*Le support remis en prospection terrain et salon ; face extérieure reproduite ci-dessous, à commander auprès d'Emma.*
 
-Émis par le Comité Interprofessionnel du Vin de Champagne, obligatoire hors UE et exigé pour le Canada : deux pages originales voyagent dans la pochette documents du colis, un certificat couvre 12 bouteilles maximum. Planet Aura fait la demande au CIVC à la place de l'adhérent (15 € HT par expédition ; cadre au chap. 04, procédure en annexe K).
+## La face extérieure
+
+## Les chiffres clés affichés
+
+Le flyer remis en prospection (et la PLV « We ship worldwide ») met en avant trois chiffres :
+
+```stats
+500|adhérents
+130|pays desservis
+90 %|de l'activité à l'export
+```
+
+> ⚠️ **LE POINT DE VIGILANCE :** Cohérence des discours : la grille tarifaire couvre ~50 destinations, le flyer annonce 130 pays (recherche de solution possible au-delà de la grille). En RDV, présentez toujours les deux niveaux : « ~50 destinations tarifées immédiatement, jusqu'à 130 pays sur étude ».

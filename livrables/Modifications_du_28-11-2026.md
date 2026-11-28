@@ -40,6 +40,20 @@ Toutes les retouches demandées le 28/11 sont appliquées, « guichet unique » 
 
 Chapitres sur 68 pages, glossaire en page 71, annexes en page 77, PDF de 168 pages.
 
+## Annexes réorganisées (28/11, second message)
+
+Nouvel ordre, par usage, du plus consulté au plus documentaire ; toutes les lettres ont été remises à jour dans le dossier (renvois, numéros de page, sommaire, page de partie) et dans l'oral (diapos, notes, questions du jury, guide) :
+
+| Groupe | Annexes |
+|---|---|
+| Référence rapide | A · Fiches de référence (ex-Y) · B · Fiche réflexe comptoir, checklists et modèles · C · Chiffres officiels, hiérarchie de preuve et sources · D · PESTEL développé (ex-Z) |
+| Vendre | E · Fiches ICP & personas (ex-A) · F · Banque des 26 objections (ex-D) · G · Scripts multicanaux et banque SPIN (ex-E) |
+| Offre et contrat | H · Grille shipping (ex-F) · I · Grille stockage & picking (ex-G) · J · Order Form (ex-H) · K · Mandat SEPA (ex-I) · L · CGS 2026 (ex-J) · M · Organigramme et documents officiels (ex-T) · N · Flyer (ex-S) |
+| Conformité et opérations | O · Conformité et fiches pays (ex-K) · P · Cartes de zones (ex-L) · Q · POA Canada (ex-M) · R · Certificat de Champagne (ex-N) · S · Mode d'emploi Planet'Connect (ex-O) · T · Manuel utilisateur et procédure Suède (ex-P) · U · Formulaire de shipping par email (ex-Q) · V · Planet'Stock en images (ex-R) |
+| Équipe et méthode | W · Parcours d'onboarding 0-90 jours (ex-U) · X · Liens utiles (ex-V) · Y · Transparence IA (ex-W) · Z · Sources de la recherche (ex-X) |
+
+Les renvois « annexe Y, fiche n » deviennent « annexe A, p. 78, fiche n ». Pagination inchangée.
+
 ## « Guichet unique » retiré
 
 Validé le 28/11 : le résumé exécutif dit désormais « Un seul responsable, de bout en bout » ; la seule mention restante de « guichet unique » est celle de la liste des interdits (annexe Y, fiche 10).

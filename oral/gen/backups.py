@@ -293,7 +293,7 @@ def _b5_panel(word, sub, c, items):
 def b5():
     # Message (titre) : l'IA a aidé la forme ; le fond reste sourcé et vérifié.
     # Point focal : deux colonnes face à face, « La forme » (avec Claude) / « Le fond » (les sources), puis le test, en bas.
-    # Hors écran (note, indication non dite) : la liste des huit chantiers (annexe W), le détail des règles harmonisées,
+    # Hors écran (note, indication non dite) : la liste des huit chantiers (annexe Y), le détail des règles harmonisées,
     # les noms des références externes (OIV, FEVS, Atout France…), « aucun identifiant ».
     forme = _b5_panel('La forme', 'avec Claude (Anthropic),<br>crédité dès l’avant\u2011propos', SARCF,
                       ['<b>8 chantiers de forme</b>, prompts en annexe\u00a0W',
@@ -787,12 +787,12 @@ def _b14_row(code, quote, proof, detail, c, st=''):
 def b14():
     # Message (titre) : le top 5, une objection → une seule preuve.
     # Point focal : les cinq lignes, citation du prospect (italique) → preuve unique (gras), statut du chiffre à droite.
-    # En bas : le bandeau des quatre temps et la banque de 26 objections (annexe D).
+    # En bas : le bandeau des quatre temps et la banque de 26 objections (annexe F).
     # Chaleur (charte, point 5) : « non couverte par notre assurance (transport non réfrigéré) », l'exclusion thermique
     # n'est pas dans les CGS (qui excluent l'altération naturelle) : plus de « (CGS) » sur cette ligne.
     # Hors écran : « classement terrain, hiérarchisé sur les motifs de perte CRM en novembre » (note, dit) ;
     # « Je ne vous demande pas de changer » (note) ; signalement sous 48 h avec photos (secours B11) ;
-    # codes O-1 à O-14 (annexe D) ;
+    # codes O-1 à O-14 (annexe F) ;
     # « une fois » après « Prouver » (déjà dit par le titre : une seule preuve).
     rows = ''.join([
         _b14_row('Prix', f'« C’est cher <span style="color:{GRISD}">[…]</span> »', '15 € par bouteille, payés par le client final',
@@ -809,7 +809,7 @@ def b14():
     steps = ar.join(f'<p style="font-family:{L};font-size:26px;font-weight:600;color:#FFFFFF;white-space:nowrap">{s}</p>'
                     for s in ['Accueillir', 'Clarifier', 'Prouver', 'Vérifier'])
     band = (f'<div style="background:{NUIT};border-radius:16px;padding:14px 28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">'
-            f'{steps}<p style="flex:1;font-size:24px;line-height:1.3;color:{BRUME};text-align:right">réponse notée mot pour mot · 26 objections, annexe D</p></div>')
+            f'{steps}<p style="flex:1;font-size:24px;line-height:1.3;color:{BRUME};text-align:right">réponse notée mot pour mot · 26 objections, annexe F</p></div>')
     # marge basse : padding 64 + cale fixe de 72 px + écart 24 = les 160 px habituels (bas du corps à 920 px)
     inner = f'''{bhead(14, 'Objections', 'Le top 5 : une objection, une seule preuve')}
 <div style="flex:1;display:flex;flex-direction:column;gap:10px">{rows}</div>
@@ -850,7 +850,7 @@ def b15():
         _b15_row('7 étapes, vente finie au 1er envoi', 'Un signé jamais activé ne vaut rien', pill('OBJECTIF', 'align-self:center'), '≥ 70 % à J+30'),
         _b15_row('SPIN, 26 objections, ROI, négociation', 'Le prix est notre point faible', LIV),
         _b15_row('Dictionnaire CRM, RACI, rituels', 'Une donnée, un propriétaire, une décision', pill('PROPOSÉ', 'align-self:center'), 'à ratifier'),
-        _b15_row('Plan 30-60-90, annexe U', 'Rendre la vente transmissible', LIV, 'non testé'),
+        _b15_row('Plan 30-60-90, annexe W', 'Rendre la vente transmissible', LIV, 'non testé'),
     ])
     head = (f'<div style="display:flex;align-items:center;gap:40px">'
             f'<div style="flex:1;display:flex">{ctag("MA CONTRIBUTION")}</div>'
@@ -909,7 +909,7 @@ def b16():
     rows = ''.join([
         _b16_row(1, 'Lead', 'Domaine provençal avec caveau, 20+ étrangers / sem. en saison, panier ~300 €', 'CHAP', first=True),
         _b16_row(2, 'Qualifié', 'Points PA-FIT : 45 → 60 → 85', 'ILLU'),
-        _b16_row(3, 'RDV', 'Questions SPIN de l’annexe E ; réponses du prospect illustratives', 'RÈGLE'),
+        _b16_row(3, 'RDV', 'Questions SPIN de l’annexe G ; réponses du prospect illustratives', 'RÈGLE'),
         _b16_row(4, 'Proposition', 'Grille 2026 : 24 btl = 360 € de transport, 15 €/btl', 'GRILLE'),
         _b16_row(5, 'Adhésion', 'Signature en ligne, SEPA, 1er lot de cartons (110 € HT)', 'RÈGLE'),
         _b16_row(6, 'Activé', 'Formation caveau J+5, 1er envoi suivi, point J+30', 'RÈGLE'),

@@ -1,13 +1,5 @@
-# Annexe R · Planet'Stock en images
+# Annexe R · Certificat de Champagne : un exemplaire réel
 
-*Le logiciel de stockage et de picking de Planet Aura, en service à l'entrepôt de Castres : références, emplacements, entrées et sorties, taux d'occupation ; deux écrans pour comprendre l'outil, et une vidéo de démonstration (lien en annexe V).*
+*Le certificat CIVC tel qu'il accompagne chaque expédition de champagne hors UE ; ici un exemplaire réel émis pour un envoi vers la Corée du Sud (usage strictement interne : références réelles d'un adhérent et de son destinataire).*
 
-Planet'Stock est en service : trois adhérents stockent aujourd'hui à Castres. Il outille le service de stockage vendu aux adhérents (grille officielle en annexe G) : chaque référence porte un QR code et un emplacement précis (cave, allée, niveau, position), chaque sortie se prépare par un picking scanné qui réserve le stock ; l'outil suit le taux d'occupation de l'entrepôt et intègre une brique d'intelligence artificielle. Côté vente, c'est un argument de sérieux : l'adhérent qui confie son stock voit des mouvements tracés à la bouteille près. L'offre de stockage se vend au chap. 04.
-
-## Le picking par scan groupé
-
-L'opérateur saisit la quantité, scanne le QR de la référence une seule fois, et la quantité ne peut jamais dépasser celle prévue dans la sortie : le contrôle est fait par l'outil, pas par la mémoire. La validation réserve le stock correspondant.
-
-## La connexion
-
-Un compte par utilisateur, accessible depuis l'entrepôt, sur mobile ou avec une douchette de scan.
+Émis par le Comité Interprofessionnel du Vin de Champagne, obligatoire hors UE et exigé pour le Canada : deux pages originales voyagent dans la pochette documents du colis, un certificat couvre 12 bouteilles maximum. Planet Aura fait la demande au CIVC à la place de l'adhérent (15 € HT par expédition ; cadre au chap. 04, procédure en annexe O).

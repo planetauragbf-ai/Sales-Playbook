@@ -4,7 +4,7 @@
 
 - CHRISTENSEN Clayton M., HALL Taddy, DILLON Karen, DUNCAN David S. (2016). *Competing Against Luck: The Story of Innovation and Customer Choice* [ouvrage]. Harper Business, New York, 2016. Approche Jobs-to-be-Done des personas (chap. 07).
 - PORTER Michael E. (1980). *Competitive Strategy: Techniques for Analyzing Industries and Competitors* [ouvrage]. Free Press, New York, 1980. Les cinq forces concurrentielles (chap. 05).
-- RACKHAM Neil (1988). *SPIN Selling* [ouvrage]. McGraw-Hill, New York, 1988. Méthode de découverte SPIN (chap. 12, annexe E).
+- RACKHAM Neil (1988). *SPIN Selling* [ouvrage]. McGraw-Hill, New York, 1988. Méthode de découverte SPIN (chap. 12, annexe G).
 - SINEK Simon (2009). *Start with Why: How Great Leaders Inspire Everyone to Take Action* [ouvrage]. Portfolio (Penguin), New York, 2009. Le Golden Circle du pitch (chap. 13).
 
 ## Rapports et études institutionnels
@@ -45,7 +45,7 @@
 - CNIL (2026). *Communications par voie électronique aux prospects et clients : quelles règles respecter ?* [fiche pratique]. Commission nationale de l'informatique et des libertés, Paris, 10/06/2026. https://www.cnil.fr/fr/communication-electronique-quelles-regles. Consulté le 24/10/2026. [S21]
 - CNIL (2026). *Recommandation relative aux pixels de suivi dans les courriers électroniques* [recommandation, version adoptée le 12/03/2026]. CNIL, Paris, publiée le 14/04/2026. https://www.cnil.fr/sites/default/files/2026-04/recommandation-pixels_de_suivi.pdf. Consulté le 24/10/2026. [S22]
 - DGDDI (s. d.). *Exporter du vin et des produits viti-vinicoles* [fiche démarche]. Direction générale des douanes et droits indirects, Montreuil. https://www.douane.gouv.fr/demarche/exporter-du-vin-et-des-produits-viti-vinicoles. Consulté le 24/10/2026. [S11]
-- FEDERAL EXPRESS CANADA CORPORATION (2017). *General Agency Agreement and Power of Attorney with Power to Appoint a Sub-Agent* [formulaire de mandat de dédouanement (POA) Canada, 6 p. avec instructions]. FedEx, Mississauga (Ontario), 02/2017. Document fourni par l'exploitation Planet Aura ; page de mandat reproduite en annexe M.
+- FEDERAL EXPRESS CANADA CORPORATION (2017). *General Agency Agreement and Power of Attorney with Power to Appoint a Sub-Agent* [formulaire de mandat de dédouanement (POA) Canada, 6 p. avec instructions]. FedEx, Mississauga (Ontario), 02/2017. Document fourni par l'exploitation Planet Aura ; page de mandat reproduite en annexe Q.
 - GOOGLE (2026). *Planet Aura : fiche d'établissement et avis clients* [avis publics en ligne, relevés de septembre 2026], repris par le widget d'avis du site Planet Aura. https://planet-aura.com. Consulté le 24/10/2026. [S13]
 - ISTA (2018). *Procedure 3A: Packaged-Products for Parcel Delivery System Shipment 70 kg (150 lb) or Less* [norme d'essai d'emballage, présentation]. International Safe Transit Association, East Lansing (Michigan), 03/2018. https://ista.org/docs/3Aoverview.pdf. Consulté le 24/10/2026. [S24]
 - LA POSTE (s. d.). *Comment expédier du vin aux États-Unis ?* [page conseil aux professionnels]. La Poste, Paris. https://www.laposte.fr/professionnel/expedier/expedier-vin-etats-unis. Consulté le 24/10/2026. [S12]
@@ -55,10 +55,10 @@
 
 ## Sources internes Planet Aura
 
-- PLANET AURA (2025). *Questionnaire de satisfaction 2024* [enquête Google Forms auprès des adhérents, 23 répondants, du 22/01 au 14/02/2025]. Document interne, Castres. Questionnaire et résultats agrégés en annexe X.1.
-- PLANET AURA (2025). *Évolution vers un transport écologique avec Planet Aura* [enquête Google Forms auprès des clients, 20 répondants, du 26/03 au 03/06/2025]. Document interne, Castres. Annexe X.2.
+- PLANET AURA (2025). *Questionnaire de satisfaction 2024* [enquête Google Forms auprès des adhérents, 23 répondants, du 22/01 au 14/02/2025]. Document interne, Castres. Questionnaire et résultats agrégés en annexe Z.1.
+- PLANET AURA (2025). *Évolution vers un transport écologique avec Planet Aura* [enquête Google Forms auprès des clients, 20 répondants, du 26/03 au 03/06/2025]. Document interne, Castres. Annexe Z.2.
 - PLANET AURA (2025). *Étude sur l'intérêt pour le transport écologique par voilier cargo* [enquête Google Forms auprès des prospects, 4 répondants, mars-juin 2025, échantillon indicatif]. Document interne, Castres.
 - PLANET AURA (2026). *Dashboards d'administration Planet'Connect (Gestion, Commercial, Logistique)* [extraction de données internes du 31/10/2026]. Planet'Connect, Castres, accès interne. Table officielle en annexe C. [S14]
-- PLANET AURA (2026). *Documentation officielle 2026* : conditions générales de services, grilles tarifaires shipping et stockage & picking, Order Form, mode d'emploi Planet'Connect et manuel utilisateur [documents contractuels et commerciaux]. Planet Aura, Castres. Annexes F à J et O à Q.
+- PLANET AURA (2026). *Documentation officielle 2026* : conditions générales de services, grilles tarifaires shipping et stockage & picking, Order Form, mode d'emploi Planet'Connect et manuel utilisateur [documents contractuels et commerciaux]. Planet Aura, Castres. Annexes H à J et O à Q.
 - PLANET AURA (2026). *Procédures internes 2026* : gestion des sinistres transport, process cotation, process UE & pays tiers, process USA, matrice « Missions Planet Aura » [procédures écrites]. Drive interne, dossier « Nouveaux process 2026 », Castres. [S15]
-- SOARES BRITSCHGY Emma (2025). *Élaboration de la stratégie commerciale et marketing, partie 1 : étude de marché et intelligence économique* [livrable individuel, Bloc 1, document confidentiel, dont 10 entretiens semi-directifs VELA]. Euridis Business School, 2025. Guide d'entretien et synthèse repris en annexe X.3.
+- SOARES BRITSCHGY Emma (2025). *Élaboration de la stratégie commerciale et marketing, partie 1 : étude de marché et intelligence économique* [livrable individuel, Bloc 1, document confidentiel, dont 10 entretiens semi-directifs VELA]. Euridis Business School, 2025. Guide d'entretien et synthèse repris en annexe Z.3.

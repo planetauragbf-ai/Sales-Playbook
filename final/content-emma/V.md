@@ -1,24 +1,13 @@
-# Annexe V · Liens utiles
+# Annexe V · Planet'Stock en images
 
-*L'index de tous les documents et ressources du playbook : chaque document officiel a son annexe, chaque lien est permanent. Ne jamais envoyer un document non listé ici sans validation.*
+*Le logiciel de stockage et de picking de Planet Aura, en service à l'entrepôt de Castres : références, emplacements, entrées et sorties, taux d'occupation ; deux écrans pour comprendre l'outil, et une vidéo de démonstration (lien en annexe X).*
 
-| Ressource | Où la trouver |
-|---|---|
-| Planet'Connect (plateforme adhérents & admin) | app.planet-aura.com |
-| Site public & avis Google | planet-aura.com |
-| Pack adhérent 2026 complet (dossier officiel) | drive.google.com/drive/folders/1NvrGALc4EUiJn_UAGs5pAc2XlSsGO78C |
-| Conditions Générales de Services 2026 (annexe J) | drive.google.com/file/d/1udHs7oESvTWcF7LOY9Ra9vwpnDoykchT |
-| Grille tarifaire shipping 2026 (annexe F) | drive.google.com/file/d/19LkZlRSpZX0iz0kbDwBXIe08KyQufqob |
-| Grille stockage & picking 2026 (annexe G) | drive.google.com/file/d/1xFTEfOtT9wgRahi2azwqoLtnTuAurzXa |
-| Order Form 2026 (annexe H) | drive.google.com/file/d/1Lx_P4hkVv7ydqC7kD9EkdLQ57Xt_u1dc |
-| Mandat de prélèvement SEPA (annexe I) | drive.google.com/file/d/1ofdzYYs_NLZYnLLfVKxhi5J-x6xY-T3T |
-| Mode d'emploi Planet'Connect, 37 pages (annexe O) | drive.google.com/file/d/1EZhHDdzdbYrLIBJaDj_mLAG9wwJpTjb6 |
-| Vidéo de démonstration Planet'Stock (annexe R) | canva.com/design/DAHZI7tHQ3g/xozDtKghg1pVSv3hlOsMuA/watch |
-| Manuel utilisateur 2026 (annexe P) | drive.google.com/file/d/1LDVgBTtuW9ZPWJ-c35HWxNaPyEMxPbUY |
-| Formulaire de shipping par email, tableur (annexe Q) | drive.google.com/file/d/1qseseA4vCgayD5FIv9_gtVXsOy-CBLZR |
-| Codes postaux desservis par État : RI, OK, NJ, IL, DE (annexe L) | Liens directs en annexe L |
-| Procédures internes (sinistres, cotations, UE & pays tiers, USA, first/last miles) | Drive interne → Nouveaux process 2026 |
-| Matrice de compétences « Missions Planet Aura » | Drive interne → Nouveaux process 2026 → Informations internes |
-| Boutiques adhérentes connectées à l'API (démonstrations en rendez-vous) | terre-mistral.com · shop.beaupre.fr · domaine-pieracci.com/wine-shipping · dynamiccellars.com · domainenais.fr/boutique |
-| Suivi des sinistres & dashboards admin | Planet'Connect → Administration (accès direction/exploitation) |
-| Retours et corrections sur ce playbook | emma@planet-aura.com |
+Planet'Stock est en service : trois adhérents stockent aujourd'hui à Castres. Il outille le service de stockage vendu aux adhérents (grille officielle en annexe I) : chaque référence porte un QR code et un emplacement précis (cave, allée, niveau, position), chaque sortie se prépare par un picking scanné qui réserve le stock ; l'outil suit le taux d'occupation de l'entrepôt et intègre une brique d'intelligence artificielle. Côté vente, c'est un argument de sérieux : l'adhérent qui confie son stock voit des mouvements tracés à la bouteille près. L'offre de stockage se vend au chap. 04.
+
+## Le picking par scan groupé
+
+L'opérateur saisit la quantité, scanne le QR de la référence une seule fois, et la quantité ne peut jamais dépasser celle prévue dans la sortie : le contrôle est fait par l'outil, pas par la mémoire. La validation réserve le stock correspondant.
+
+## La connexion
+
+Un compte par utilisateur, accessible depuis l'entrepôt, sur mobile ou avec une douchette de scan.

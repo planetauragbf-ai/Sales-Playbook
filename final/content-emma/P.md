@@ -1,9 +1,19 @@
-# Annexe P · Manuel utilisateur 2026 & procédure Suède
+# Annexe P · Cartes de zones USA & Norvège
 
-*Deux documents complémentaires de formation et de conformité, accessibles par lien permanent.*
+*Les cartes de référence à vérifier avant d'annoncer une faisabilité : l'État, puis le code postal (chap. 04 et annexe O).*
 
-## Couverture et sommaire
+> ⚠️ **LE POINT DE VIGILANCE :** Pour la Norvège, annoncer la zone en disant **Sud ou Nord** et vérifier le **comté** : sur la carte 2026 ci-dessous, la Zone 1 est le Nord (Finnmark, Troms, Nordland, Trøndelag) et la Zone 2 le Sud. Avant de chiffrer, contrôler la correspondance avec la grille tarifaire (annexe H) ; en cas d'écart, la grille et Planet'Connect font foi.
 
-**Manuel utilisateur 2026** : le parcours complet d'un shipping en 6 étapes, référence de la formation Planet'Connect (chap. 15) : drive.google.com/file/d/1LDVgBTtuW9ZPWJ-c35HWxNaPyEMxPbUY
+En rendez-vous : vérifier l'État sur la carte, puis le code postal dans les listes ci-dessous avant tout engagement. Au moindre doute, Planet'Connect ou l'exploitation tranche.
 
-**Procédure « Expéditions vers la Suède »** : notre représentant fiscal en Suède (Vinoflow), spécificités accises et étiquetage (annexe K) : Drive interne → Nouveaux process 2026.
+## Les cartes officielles
+
+## Codes postaux desservis (listes officielles)
+
+| État | Liste des codes postaux |
+|---|---|
+| Rhode Island | drive.google.com/file/d/1Y0XfV42Wp5C5vwWmB0y18Amnq7vjjMHh |
+| Oklahoma | drive.google.com/file/d/1JWUn3POkq9RR7VCNeTWn_HflXIRs65cu |
+| New Jersey | drive.google.com/file/d/1gjIsF-aIIYSMlGD-RwDrJAySUU_Uvqn6 |
+| Illinois | drive.google.com/file/d/1M817jRQaDZJrIBaUPSaVkJIVFel5J7Fa |
+| Delaware | drive.google.com/file/d/1wQfu4rHIFLhS_ArUdxylAPnAGZHVHXNq |

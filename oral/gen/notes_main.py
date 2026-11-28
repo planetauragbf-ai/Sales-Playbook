@@ -36,7 +36,7 @@ Nos clients, ce sont nos 277 adhérents, qui expédient pour leurs propres clien
 
 (Montrer le bloc sombre « On se débrouille ».) Face à nous, le premier concurrent n'est pas une entreprise : c'est « on se débrouille ». (Montrer la ligne surlignée, puis « Notre place ».) Notre place : spécialiste du vin et intégré de bout en bout. Et je le dis avant vous : sur le prix, l'avis de nos clients est partagé. C'est pourquoi nous ne vendons pas du transport, mais de la sécurité.
 
-(Assurance : option à 3 %, souscrite sur 88,9 % des envois, jamais « incluse ». Si on cite l'annexe F : la grille décrit la couverture, facturée en option à 3 %, cochée à la commande ; réponse validée par la direction. Jamais « seuls », « uniques » ni « premiers ».)
+(Assurance : option à 3 %, souscrite sur 88,9 % des envois, jamais « incluse ». Si on cite l'annexe H : la grille décrit la couverture, facturée en option à 3 %, cochée à la commande ; réponse validée par la direction. Jamais « seuls », « uniques » ni « premiers ».)
 
 (En réserve, si on demande. Grille 2026, transport HT : 105 € pour 1 à 3 bouteilles, 140 € pour 6, 210 € pour 12, 360 € pour 24, 510 € pour 36 ; ~21 jours ouvrables estimés hors douane, environ un mois, secours B7. Expressistes : puissants, mais l'alcool B2C est leur angle mort. Généralistes : les gros volumes. Spécialistes du vin : fiches en secours B3. Voile-cargo : VELA, TOWT, Grain de Sail, partenaires potentiels. Notre place : obligation de résultat, filiale licenciée, plateforme. Prix : 10 répondants sur 23 « moyennement compétitif », autant « compétitif » ou « très compétitif », enquête 2024.)""",
 
@@ -72,7 +72,7 @@ La même logique vaut pour une maison de champagne, dont nous gérons à chaque 
 
 (Montrer le bandeau « Nous refusons ».) Et un playbook, c'est aussi savoir dire non : pas de délai garanti, nos conditions générales l'excluent. Promettre ce qu'on ne peut pas tenir, c'est perdre le client au premier incident.
 
-(Si on me demande : face aux concurrents, secours B3 ; l'assurance, en option à 3 %, secours B11 ; le caviste, 2 bouteilles au lieu de 12 : à dire, question d'implication de la banque SPIN, annexe E, reprise dans la note de B4 mais plus à son écran ; les autres refus, dont les produits de plus de 21° hors offre spiritueux USA : dossier, chap. 08.)""",
+(Si on me demande : face aux concurrents, secours B3 ; l'assurance, en option à 3 %, secours B11 ; le caviste, 2 bouteilles au lieu de 12 : à dire, question d'implication de la banque SPIN, annexe G, reprise dans la note de B4 mais plus à son écran ; les autres refus, dont les produits de plus de 21° hors offre spiritueux USA : dossier, chap. 08.)""",
 
 'processus': """Pour aller du premier contact au premier envoi, sept étapes. Le lead entre par six portes, des salons aux prescripteurs ; un lead entrant est rappelé sous vingt-quatre heures. Pour qualifier, la preuve s'appelle CAVE : clientèle, autorité, volume, échéance.
 
@@ -100,7 +100,7 @@ L'appel dure moins de trois minutes, pour un seul but : trente minutes de démon
 
 (Montrer le bloc « Simulation ».) Enfin, une simulation sur le profil de notre domaine, à refaire avec ses réponses : vingt visiteurs étrangers par semaine, un sur trois qui repart sans sa caisse, trois cents euros de panier, vingt semaines : quarante mille euros de ventes potentiellement perdues. (Pause.) Ce n'est pas une promesse : s'il en récupérait un quart, ce serait dix mille euros, pour cent dix euros de cartons. La proposition part sous vingt-quatre heures, avec deux créneaux de formation et une décision datée.
 
-(Grille officielle : annexe F du dossier. Simulation : lecture par saison du chap. 13 et de l'annexe Y, fiche 9. Délai estimé ~21 jours ouvrables et assurance à 3 % : secours B7 ; les cinq objections : secours B14 ; répliques des quatre temps : chap. 13. Ne jamais montrer la capture USA du dossier : elle date de la grille 2025. Si on demande la procuration : elle dépend de la valeur déclarée, pas du nombre de bouteilles ; à partir de 2 100 $, le destinataire la remplit, et on ne cherche jamais à l'éviter.)""",
+(Grille officielle : annexe H du dossier. Simulation : lecture par saison du chap. 13 et de l'annexe A, fiche 9. Délai estimé ~21 jours ouvrables et assurance à 3 % : secours B7 ; les cinq objections : secours B14 ; répliques des quatre temps : chap. 13. Ne jamais montrer la capture USA du dossier : elle date de la grille 2025. Si on demande la procuration : elle dépend de la valeur déclarée, pas du nombre de bouteilles ; à partir de 2 100 $, le destinataire la remplit, et on ne cherche jamais à l'éviter.)""",
 
 'activer': """Quatrième étape : activer, car la vente finit au premier envoi, pas à la signature. (Suivre la frise, de J0 jusqu'au drapeau « ligne d'arrivée ».) Dès la signature, le premier lot de cartons est commandé ; cinq jours après, l'équipe du caveau est formée, parce que c'est elle qui vendra au comptoir. Puis le premier envoi est suivi : notre couple texan recevrait ses vingt-quatre bouteilles, taxes estimées réglées d'avance. (Montrer le pointillé, après la ligne d'arrivée.) Ensuite, un point d'étape à trente jours.
 

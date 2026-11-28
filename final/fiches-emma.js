@@ -226,7 +226,7 @@ module.exports = {
         "text": "P1 systématique si export B2C hors UE ; motion ABM 1:1 (8 touches / 18 jours) ; preuve avant storytelling. Vigilance : décisions collectives, exigence d'image, aucune promesse de délai ferme."
       }
     ],
-    "aretenir": "Le segment Champagne n'est pas théorique : certificat CIVC + groupage USA sont rodés. On y gagne par la conformité vendue comme un service et par la rigueur documentaire, jamais par le prix. Chap. 04, 06, 13 ; annexe F."
+    "aretenir": "Le segment Champagne n'est pas théorique : certificat CIVC + groupage USA sont rodés. On y gagne par la conformité vendue comme un service et par la rigueur documentaire, jamais par le prix. Chap. 04, 06, 13 ; annexe H."
   },
   "ICP 3": {
     "badge": "ICP",
@@ -507,7 +507,7 @@ module.exports = {
       {
         "heading": "Preuves qui font mouche",
         "bullets": [
-          "Grille spiritueux 2026 (annexe F) et carte des États spiritueux",
+          "Grille spiritueux 2026 (annexe H) et carte des États spiritueux",
           "Exemple chiffré : 6 btls à 400 € ≈ 256 € tout compris",
           "Licences TTB importateur et grossiste de Planet Aura Inc."
         ]
@@ -540,14 +540,14 @@ module.exports = {
     "bottom": [
       {
         "heading": "Solution recommandée",
-        "text": "Spiritueux USA groupage DDP (annexe F) + cartons homologués + POA automatisé ; pour un domaine viticole : cross-sell naturel sur les marcs et fines."
+        "text": "Spiritueux USA groupage DDP (annexe H) + cartons homologués + POA automatisé ; pour un domaine viticole : cross-sell naturel sur les marcs et fines."
       },
       {
         "heading": "Adéquation et priorité",
         "text": "P1 si la distillerie reçoit déjà des demandes américaines ; P2 sinon (éducation). Red flag : attente d'une couverture mondiale immédiate pour les spiritueux."
       }
     ],
-    "aretenir": "Une offre quasi unique sur le marché, vendue avec son cadre exact dès la première phrase : c'est la transparence qui crée la confiance sur un produit sensible. Chap. 04, 06 ; annexes F et D."
+    "aretenir": "Une offre quasi unique sur le marché, vendue avec son cadre exact dès la première phrase : c'est la transparence qui crée la confiance sur un produit sensible. Chap. 04, 06 ; annexes H et F."
   },
   "Persona A": {
     "badge": "PERSONA A",

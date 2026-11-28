@@ -2,7 +2,7 @@
 import re, os, sys, glob
 D = sys.argv[1] if len(sys.argv) > 1 else 'content-emma'
 files = {os.path.basename(p)[:-3]: open(p, encoding='utf-8').read() for p in glob.glob(os.path.join(D, '*.md'))}
-nY = len(re.findall(r'^## Y\.\d+', files.get('Y', ''), re.M))
+nY = len(re.findall(r'^## A\.\d+', files.get('A', ''), re.M))
 bad = 0
 for k, s in sorted(files.items()):
     for a in set(re.findall(r'annexe ([A-Z])\b', s)):

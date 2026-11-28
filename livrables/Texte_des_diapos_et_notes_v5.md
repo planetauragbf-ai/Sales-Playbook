@@ -58,7 +58,7 @@ MON ANALYSE | EXISTANT | Comprendre · Offre et positionnement | Nous vendons de
 
 (Montrer le bloc sombre « On se débrouille ».) Face à nous, le premier concurrent n’est pas une entreprise : c’est « on se débrouille ». (Montrer la ligne surlignée, puis « Notre place ».) Notre place : spécialiste du vin et intégré de bout en bout. Et je le dis avant vous : sur le prix, l’avis de nos clients est partagé. C’est pourquoi nous ne vendons pas du transport, mais de la sécurité.
 
-(Assurance : option à 3 %, souscrite sur 88,9 % des envois, jamais « incluse ». Si on cite l’annexe F : la grille décrit la couverture, facturée en option à 3 %, cochée à la commande ; réponse validée par la direction. Jamais « seuls », « uniques » ni « premiers ».)
+(Assurance : option à 3 %, souscrite sur 88,9 % des envois, jamais « incluse ». Si on cite l’annexe H : la grille décrit la couverture, facturée en option à 3 %, cochée à la commande ; réponse validée par la direction. Jamais « seuls », « uniques » ni « premiers ».)
 
 (En réserve, si on demande. Grille 2026, transport HT : 105 € pour 1 à 3 bouteilles, 140 € pour 6, 210 € pour 12, 360 € pour 24, 510 € pour 36 ; ~21 jours ouvrables estimés hors douane, environ un mois, secours B7. Expressistes : puissants, mais l’alcool B2C est leur angle mort. Généralistes : les gros volumes. Spécialistes du vin : fiches en secours B3. Voile-cargo : VELA, TOWT, Grain de Sail, partenaires potentiels. Notre place : obligation de résultat, filiale licenciée, plateforme. Prix : 10 répondants sur 23 « moyennement compétitif », autant « compétitif » ou « très compétitif », enquête 2024.)
 
@@ -110,7 +110,7 @@ La même logique vaut pour une maison de champagne, dont nous gérons à chaque 
 
 (Montrer le bandeau « Nous refusons ».) Et un playbook, c’est aussi savoir dire non : pas de délai garanti, nos conditions générales l’excluent. Promettre ce qu’on ne peut pas tenir, c’est perdre le client au premier incident.
 
-(Si on me demande : face aux concurrents, secours B3 ; l’assurance, en option à 3 %, secours B11 ; le caviste, 2 bouteilles au lieu de 12 : à dire, question d’implication de la banque SPIN, annexe E, reprise dans la note de B4 mais plus à son écran ; les autres refus, dont les produits de plus de 21° hors offre spiritueux USA : dossier, chap. 08.)
+(Si on me demande : face aux concurrents, secours B3 ; l’assurance, en option à 3 %, secours B11 ; le caviste, 2 bouteilles au lieu de 12 : à dire, question d’implication de la banque SPIN, annexe G, reprise dans la note de B4 mais plus à son écran ; les autres refus, dont les produits de plus de 21° hors offre spiritueux USA : dossier, chap. 08.)
 
 ## 11. processus
 ### Écran
@@ -154,7 +154,7 @@ MA CONTRIBUTION | EXISTANT | Vendre · Partie 11 · Proposition et objections | 
 
 (Montrer le bloc « Simulation ».) Enfin, une simulation sur le profil de notre domaine, à refaire avec ses réponses : vingt visiteurs étrangers par semaine, un sur trois qui repart sans sa caisse, trois cents euros de panier, vingt semaines : quarante mille euros de ventes potentiellement perdues. (Pause.) Ce n’est pas une promesse : s’il en récupérait un quart, ce serait dix mille euros, pour cent dix euros de cartons. La proposition part sous vingt-quatre heures, avec deux créneaux de formation et une décision datée.
 
-(Grille officielle : annexe F du dossier. Simulation : lecture par saison du chap. 13 et de l’annexe Y, fiche 9. Délai estimé ~21 jours ouvrables et assurance à 3 % : secours B7 ; les cinq objections : secours B14 ; répliques des quatre temps : chap. 13. Ne jamais montrer la capture USA du dossier : elle date de la grille 2025. Si on demande la procuration : elle dépend de la valeur déclarée, pas du nombre de bouteilles ; à partir de 2 100 $, le destinataire la remplit, et on ne cherche jamais à l’éviter.)
+(Grille officielle : annexe H du dossier. Simulation : lecture par saison du chap. 13 et de l’annexe A, fiche 9. Délai estimé ~21 jours ouvrables et assurance à 3 % : secours B7 ; les cinq objections : secours B14 ; répliques des quatre temps : chap. 13. Ne jamais montrer la capture USA du dossier : elle date de la grille 2025. Si on demande la procuration : elle dépend de la valeur déclarée, pas du nombre de bouteilles ; à partir de 2 100 $, le destinataire la remplit, et on ne cherche jamais à l’éviter.)
 
 ## 15. activer
 ### Écran
@@ -258,19 +258,19 @@ La banque de questions décline le tunnel par profil : huit profils, quatre per
 
 (Les pics : mai, juin, septembre, octobre. Les deux questions de permission : « Quelle destination ou quel flux concentre aujourd’hui le plus d’enjeux logistiques ? » et « Le principal risque est-il le délai, la douane, la traçabilité, le coût ou la cohérence RSE ? », puis deux créneaux au choix. Deux exemples de la banque, en implication : responsable caveau, « Quel effet a une réponse floue ou un refus sur la vente en cours et sur l’avis que laissera ce visiteur ? » ; caviste, « Sur un mois, combien de ventes de 2 bouteilles auraient pu être des ventes de 12 ? »)
 
-(Rendez-vous type de 45 min : découverte CAVE + SPIN des minutes 5 à 20, démo 20-30, trame unique au chap. 11. Huit profils de la banque SPIN, annexe E : les personas A à D et quatre rôles, ADV/logistique, importateur, RSE/marketing, distillerie.)
+(Rendez-vous type de 45 min : découverte CAVE + SPIN des minutes 5 à 20, démo 20-30, trame unique au chap. 11. Huit profils de la banque SPIN, annexe G : les personas A à D et quatre rôles, ADV/logistique, importateur, RSE/marketing, distillerie.)
 
 ## 25. b5
 ### Écran
 Secours · B5 · Transparence IA | L’IA a aidé la forme ; le fond reste sourcé et vérifié | La forme | avec Claude (Anthropic), | crédité dès l’avant‑propos | 8 chantiers de forme | , prompts en annexe W | Aussi, à déclarer | : des mises en cohérence, chaque correction vérifiée à sa source | Ce support oral | , travaillé avec Claude, puis relu | Le fond | chaque chiffre | vérifié à sa source (annexe C) | Documentation officielle 2026 | , tableaux de bord Planet’Connect au 31/10/2026 | 3 enquêtes | (47 réponses), | 24 références externes | vérifiées | Aucune image générée par IA | , aucune donnée personnelle de client final | Le meilleur contrôle, c’est vous | « Quel chiffre ou quelle procédure voulez-vous que je vous explique ? » | Diapositives de secours | B5
 ### Notes
-(Si on me demande ce que l’IA a fait.) (Montrer à gauche : « La forme ».) J’ai utilisé Claude, d’Anthropic, et je l’ai crédité dès l’avant-propos. L’annexe W détaille huit chantiers de forme, avec un prompt représentatif pour chacun.
+(Si on me demande ce que l’IA a fait.) (Montrer à gauche : « La forme ».) J’ai utilisé Claude, d’Anthropic, et je l’ai crédité dès l’avant-propos. L’annexe Y détaille huit chantiers de forme, avec un prompt représentatif pour chacun.
 
 Je le complète honnêtement : des passes de mise en cohérence ont aussi été faites avec l’IA, chiffres corrigés d’après les sources, règles harmonisées, bibliographie, renvois, chaque correction vérifiée à sa source. Et ce support oral, ses titres, ses visuels et la formulation de mes notes, a été travaillé avec Claude à partir de mon dossier, puis relu.
 
 (Montrer à droite : « Le fond ».) Le fond vient de sources que je peux citer : la documentation officielle 2026, nos tableaux de bord du 31 octobre, nos trois enquêtes, et vingt-quatre références externes, vérifiées en ligne. Aucune image n’a été générée par IA : les schémas sont codés à partir des données. (Montrer le bandeau sombre.) Et je retourne la question avec le sourire : quel chiffre ou quelle procédure voulez-vous que je vous explique ?
 
-(En réserve, si on demande le détail. Les huit chantiers de l’annexe W : maquette, identité visuelle, pagination et sommaire, ponts de navigation, schémas, calage des pages, ordre des annexes, relecture de forme. Règles harmonisées : assurance, feuille de route, seuils. Sources internes : documentation officielle et procédures 2026, tableaux de bord Planet’Connect. Références externes : OIV, FEVS, Atout France… Garde-fous : aucune donnée personnelle de client final, aucun identifiant ; chaque chiffre vérifié à sa source, annexe C.)
+(En réserve, si on demande le détail. Les huit chantiers de l’annexe Y : maquette, identité visuelle, pagination et sommaire, ponts de navigation, schémas, calage des pages, ordre des annexes, relecture de forme. Règles harmonisées : assurance, feuille de route, seuils. Sources internes : documentation officielle et procédures 2026, tableaux de bord Planet’Connect. Références externes : OIV, FEVS, Atout France… Garde-fous : aucune donnée personnelle de client final, aucun identifiant ; chaque chiffre vérifié à sa source, annexe C.)
 
 ## 26. b6
 ### Écran
@@ -322,7 +322,7 @@ Qui paie quand ça casse ? L’assurance est une option, 3 % de la valeur du v
 
 (Montrer l’arbre de haut en bas : le bandeau « Envoi assuré », le choix du client, puis la feuille sombre « La seconde vente » ; à droite, 3 % et 88,9 %.)
 
-(Si on m’oppose l’annexe F, qui dit les frais administratifs « incluant » l’assurance : la couverture est décrite dans la grille, mais facturée en option à 3 %, proposée à chaque commande, et choisie sur 88,9 % des envois. Formulation validée par la direction.)
+(Si on m’oppose l’annexe H, qui dit les frais administratifs « incluant » l’assurance : la couverture est décrite dans la grille, mais facturée en option à 3 %, proposée à chaque commande, et choisie sur 88,9 % des envois. Formulation validée par la direction.)
 
 ## 32. b12
 ### Écran
@@ -344,7 +344,7 @@ La feuille de route complète : trois mille euros de dépenses externes au tota
 
 ## 34. b14
 ### Écran
-Secours · B14 · Objections | Le top 5 : une objection, une seule preuve | Prix | « C’est cher | […] | » | 15 € par bouteille, payés par le client final | 360 € HT de transport pour 24 btl vers les USA | GRILLE 2026 | Casse | « Et si ça casse ? » | Assurance en option : 3 % (vin + transport) | jusqu’à 20 000 € par envoi · choisie sur 88,9 % des envois | CONSTATÉ | Chaleur | « Le vin va cuire dans le camion en été. » | Départ différé | l’altération thermique n’est pas couverte par notre assurance (transport non réfrigéré) | Statu quo | « On a déjà quelqu’un » | Comparer sur UN envoi | Temps | « Je n’ai pas le temps | […] | » | 3 min de saisie par envoi | saisonniers formés en 30 min | OBJECTIF | Accueillir | Clarifier | Prouver | Vérifier | réponse notée mot pour mot · 26 objections, annexe D | Diapositives de secours | B14
+Secours · B14 · Objections | Le top 5 : une objection, une seule preuve | Prix | « C’est cher | […] | » | 15 € par bouteille, payés par le client final | 360 € HT de transport pour 24 btl vers les USA | GRILLE 2026 | Casse | « Et si ça casse ? » | Assurance en option : 3 % (vin + transport) | jusqu’à 20 000 € par envoi · choisie sur 88,9 % des envois | CONSTATÉ | Chaleur | « Le vin va cuire dans le camion en été. » | Départ différé | l’altération thermique n’est pas couverte par notre assurance (transport non réfrigéré) | Statu quo | « On a déjà quelqu’un » | Comparer sur UN envoi | Temps | « Je n’ai pas le temps | […] | » | 3 min de saisie par envoi | saisonniers formés en 30 min | OBJECTIF | Accueillir | Clarifier | Prouver | Vérifier | réponse notée mot pour mot · 26 objections, annexe F | Diapositives de secours | B14
 ### Notes
 (Si on me demande les cinq objections à connaître par cœur.) Les voici. C’est un classement du terrain, qui sera hiérarchisé sur les motifs de perte du CRM en novembre. Pour chacune, une seule preuve, jamais trois. Le prix se ramène au coût par bouteille et à celui qui paie. La casse, à l’assurance en option, en disant ses limites. La chaleur, au départ différé, en reconnaissant qu’elle n’est pas couverte. Contre le statu quo, je ne demande pas de changer, seulement de comparer sur un envoi. Et le temps, c’est trois minutes de saisie.
 
@@ -352,7 +352,7 @@ Secours · B14 · Objections | Le top 5 : une objection, une seule preuve | Prix
 
 ## 35. b15
 ### Écran
-Secours · B15 · Contribution | Mon apport : la méthode qui relie l’existant | MA CONTRIBUTION | Pourquoi | Source unique, preuve en 3 statuts | Pas de chiffre sans source ni date | LIVRÉ | 5 ICP, PA‑FIT, tiers A/B/C | L’adéquation prime sur la taille | LIVRÉ | 5 personas confrontés au réel | Parler au bon interlocuteur | LIVRÉ | 7 étapes, vente finie au 1er envoi | Un signé jamais activé ne vaut rien | ≥ 70 % à J+30 | OBJECTIF | SPIN, 26 objections, ROI, négociation | Le prix est notre point faible | LIVRÉ | Dictionnaire CRM, RACI, rituels | Une donnée, un propriétaire, une décision | à ratifier | PROPOSÉ | Plan 30‑60‑90, annexe U | Rendre la vente transmissible | non testé | LIVRÉ | EXISTANT | CGS, grilles 2026, filiale | direction | Procédures 2026, ~150 signés | équipe | Planet’Connect | développé avec Halt Solutions, j’y ai contribué | Diapositives de secours | B15
+Secours · B15 · Contribution | Mon apport : la méthode qui relie l’existant | MA CONTRIBUTION | Pourquoi | Source unique, preuve en 3 statuts | Pas de chiffre sans source ni date | LIVRÉ | 5 ICP, PA‑FIT, tiers A/B/C | L’adéquation prime sur la taille | LIVRÉ | 5 personas confrontés au réel | Parler au bon interlocuteur | LIVRÉ | 7 étapes, vente finie au 1er envoi | Un signé jamais activé ne vaut rien | ≥ 70 % à J+30 | OBJECTIF | SPIN, 26 objections, ROI, négociation | Le prix est notre point faible | LIVRÉ | Dictionnaire CRM, RACI, rituels | Une donnée, un propriétaire, une décision | à ratifier | PROPOSÉ | Plan 30‑60‑90, annexe W | Rendre la vente transmissible | non testé | LIVRÉ | EXISTANT | CGS, grilles 2026, filiale | direction | Procédures 2026, ~150 signés | équipe | Planet’Connect | développé avec Halt Solutions, j’y ai contribué | Diapositives de secours | B15
 ### Notes
 (Si on me demande ce qui vient vraiment de moi.) Voici ce qui existait, ce que j’ai apporté, et pourquoi. Les outils, les conditions générales, les procédures et la filiale existaient avant le playbook ; Planet’Connect a été développé avec Halt Solutions, et j’y ai contribué. Ce qui manquait : des chiffres qui divergeaient, 449 prospects non qualifiés, des personas jamais formalisés, une activation jamais mesurée, des outils sans règles communes, un savoir dans quelques têtes. Mon apport, c’est la méthode qui relie l’existant ; chaque ligne porte son statut.
 
@@ -360,7 +360,7 @@ Secours · B15 · Contribution | Mon apport : la méthode qui relie l’existant
 
 ## 36. b16
 ### Écran
-Secours · B16 · Cas fil rouge | Un parcours type, pas une vente réalisée | 1 | Lead | Domaine provençal avec caveau, 20+ étrangers / sem. en saison, panier ~300 € | chap. 11 | 2 | Qualifié | Points PA‑FIT : 45 → 60 → 85 | ILLUSTRATIF | 3 | RDV | Questions SPIN de l’annexe E ; réponses du prospect illustratives | RÈGLE | 4 | Proposition | Grille 2026 : 24 btl = 360 € de transport, 15 €/btl | GRILLE 2026 | 5 | Adhésion | Signature en ligne, SEPA, 1er lot de cartons (110 € HT) | RÈGLE | 6 | Activé | Formation caveau J+5, 1er envoi suivi, point J+30 | RÈGLE | 7 | Récurrent | Score de santé ; potentiel 60 à 100 envois/an, tiers B | chap. 11 | SOURCES | Chap. 11 : le fil rouge · règles : chap. 09 à 16 · prix : grille 2026 | Diapositives de secours | B16
+Secours · B16 · Cas fil rouge | Un parcours type, pas une vente réalisée | 1 | Lead | Domaine provençal avec caveau, 20+ étrangers / sem. en saison, panier ~300 € | chap. 11 | 2 | Qualifié | Points PA‑FIT : 45 → 60 → 85 | ILLUSTRATIF | 3 | RDV | Questions SPIN de l’annexe G ; réponses du prospect illustratives | RÈGLE | 4 | Proposition | Grille 2026 : 24 btl = 360 € de transport, 15 €/btl | GRILLE 2026 | 5 | Adhésion | Signature en ligne, SEPA, 1er lot de cartons (110 € HT) | RÈGLE | 6 | Activé | Formation caveau J+5, 1er envoi suivi, point J+30 | RÈGLE | 7 | Récurrent | Score de santé ; potentiel 60 à 100 envois/an, tiers B | chap. 11 | SOURCES | Chap. 11 : le fil rouge · règles : chap. 09 à 16 · prix : grille 2026 | Diapositives de secours | B16
 ### Notes
 (Si on me demande si ce cas est réel.) C’est un parcours type, tiré du chapitre 11 du playbook. Les prix viennent de la grille 2026, les étapes des règles du playbook ; les réponses du prospect et les points du score sont illustratifs. Je n’ai pas voulu présenter une vente réelle : aucun domaine n’est nommé, aucun chiffre client n’est cité, parce que notre top 10 reste confidentiel.
 

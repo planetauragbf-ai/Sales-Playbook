@@ -57,12 +57,7 @@ const UNITS = [
   { id: '17', file: '17.md' }, { id: '18', file: '18.md' },
   { id: 'GLO', file: 'GLO.md', head: 'GLOSSAIRE' },
   { id: 'BIB', file: 'BIB.md', head: 'BIBLIOGRAPHIE' },
-  { id: 'A', file: 'A.md' }, { id: 'B', file: 'B.md' }, { id: 'C', file: 'C.md' }, { id: 'D', file: 'D.md' },
-  { id: 'E', file: 'E.md' }, { id: 'F', file: 'F.md' }, { id: 'G', file: 'G.md' }, { id: 'H', file: 'H.md' },
-  { id: 'I', file: 'I.md' }, { id: 'J', file: 'J.md' }, { id: 'K', file: 'K.md' }, { id: 'L', file: 'L.md' },
-  { id: 'M', file: 'M.md' }, { id: 'N', file: 'N.md' }, { id: 'O', file: 'O.md' }, { id: 'P', file: 'P.md' },
-  { id: 'Q', file: 'Q.md' }, { id: 'R', file: 'R.md' }, { id: 'S', file: 'S.md' }, { id: 'T', file: 'T.md' },
-  { id: 'U', file: 'U.md' }, { id: 'V', file: 'V.md' }, { id: 'W', file: 'W.md' }, { id: 'X', file: 'X.md' }, { id: 'Y', file: 'Y.md' }, { id: 'Z', file: 'Z.md' },
+  { id: 'A', file: 'A.md' }, { id: 'B', file: 'B.md' }, { id: 'C', file: 'C.md' }, { id: 'D', file: 'D.md' }, { id: 'E', file: 'E.md' }, { id: 'F', file: 'F.md' }, { id: 'G', file: 'G.md' }, { id: 'H', file: 'H.md' }, { id: 'I', file: 'I.md' }, { id: 'J', file: 'J.md' }, { id: 'K', file: 'K.md' }, { id: 'L', file: 'L.md' }, { id: 'M', file: 'M.md' }, { id: 'N', file: 'N.md' }, { id: 'O', file: 'O.md' }, { id: 'P', file: 'P.md' }, { id: 'Q', file: 'Q.md' }, { id: 'R', file: 'R.md' }, { id: 'S', file: 'S.md' }, { id: 'T', file: 'T.md' }, { id: 'U', file: 'U.md' }, { id: 'V', file: 'V.md' }, { id: 'W', file: 'W.md' }, { id: 'X', file: 'X.md' }, { id: 'Y', file: 'Y.md' }, { id: 'Z', file: 'Z.md' },
 ];
 
 const PARTS = {
@@ -70,7 +65,7 @@ const PARTS = {
   '06': { big: '2', col: PBORDEAUX, tab: 'PARTIE 2 · CIBLER', rom: 'II', num: 'PARTIE 2', title: 'Définir les cibles et les solutions adaptées', sub: 'Les bons comptes, les bonnes réponses', chapters: ['06 · Profils de clients idéaux (ICP)', '07 · Personas et acteurs de la décision', '08 · Correspondance entre enjeux et solutions'] },
   '09': { big: '3', col: POCRE, tab: 'PARTIE 3 · VENDRE', rom: 'III', num: 'PARTIE 3', title: 'Formaliser la prospection et la vente', sub: 'Du premier contact à la signature', chapters: ['09 · Processus d’acquisition et pipeline', '10 · Séquences de prospection et scripts', '11 · Qualification et processus de vente', '12 · Conduite des entretiens (méthode SPIN)', '13 · Argumentaires et objections'] },
   '14': { big: '4', col: NAVY, tab: 'PARTIE 4 · PILOTER', rom: 'IV', num: 'PARTIE 4', title: 'Fournir les outils et organiser le pilotage', sub: 'Outiller, mesurer, faire vivre', chapters: ['14 · Ressources d’aide à la vente', '15 · Organisation et outils', '16 · Activation, fidélisation et SAV', '17 · Indicateurs et méthode de suivi', '18 · Mise à jour et appropriation'] },
-  'A': { big: 'A', col: PBLEU, tab: 'ANNEXES', rom: 'V', num: 'ANNEXES', title: 'Annexes', sub: 'Documents complémentaires', chapters: ['A · Fiches ICP & personas', 'B · Fiche réflexe et modèles', 'C · Chiffres officiels et sources', 'D · Banque des 26 objections', 'E · Scripts et banque SPIN', 'F · Grille tarifaire shipping 2026', 'G · Grille stockage & picking 2026', 'H · Order Form 2026', 'I · Mandat SEPA', 'J · CGS 2026 : essentiel et texte', 'K · Conformité et fiches pays', 'L · Cartes de zones USA, Norvège', 'M · POA Canada : formulaire vierge', 'N · Certificat de Champagne', 'O · Mode d\u2019emploi Planet\u2019Connect', 'P · Manuel & procédure Suède', 'Q · Formulaire de shipping email', 'R · Planet\u2019Stock en images', 'S · Flyer de prospection', 'T · Organigramme et documents', 'U · Onboarding 0-90 jours', 'V · Liens utiles', 'W · Transparence IA', 'X · Sources de la recherche', 'Y · Fiches de référence', 'Z · PESTEL développé'] },
+  'A': { big: 'A', col: PBLEU, tab: 'ANNEXES', rom: 'V', num: 'ANNEXES', title: 'Annexes', sub: 'Documents complémentaires', chapters: ['A · Fiches de référence : les points clés, une fois pour toutes', 'B · Fiche réflexe comptoir, checklists et modèles', 'C · Chiffres officiels, hiérarchie de preuve et sources', 'D · PESTEL développé', 'E · Fiches ICP & personas', 'F · La banque des 26 objections, réponses développées', 'G · Scripts multicanaux et banque SPIN', 'H · Grille tarifaire shipping 2026', 'I · Grille tarifaire stockage & picking 2026', 'J · Order Form 2026', 'K · Mandat de prélèvement SEPA', 'L · Conditions Générales de Services 2026 : l\'essentiel et le texte intégral', 'M · Organigramme et documents officiels', 'N · Flyer de prospection', 'O · Conformité et fiches pays', 'P · Cartes de zones USA & Norvège', 'Q · POA Canada : le formulaire vierge', 'R · Certificat de Champagne : un exemplaire réel', 'S · Mode d\'emploi Planet\'Connect', 'T · Manuel utilisateur 2026 & procédure Suède', 'U · Formulaire de shipping par email', 'V · Planet\'Stock en images', 'W · Parcours d\'onboarding 0-90 jours', 'X · Liens utiles', 'Y · Transparence IA : méthode et principaux prompts', 'Z · Sources de la recherche : enquêtes, entretiens et données'] },
 };
 
 // ---- Sommaire interactif
@@ -159,7 +154,7 @@ function pushTextEmoji(runs, text, style) {
 }
 
 // ---------- glossaire lié au contenu ----------
-// Les termes définis à l'annexe E sont détectés dans le corps : la première occurrence
+// Les termes définis à l'annexe G sont détectés dans le corps : la première occurrence
 // de chaque terme dans un chapitre est colorée (accent de la partie), soulignée de
 // pointillés et cliquable vers sa définition.
 const GLO_VARIANT_OVERRIDES = {
@@ -244,7 +239,7 @@ function pushTextLinks(runs, text, style) {
   if (last < text.length) pushTextRefs(runs, text.slice(last), style);
 }
 
-// renvois internes cliquables : « annexe X » vers la tête d'annexe, « chap. NN » vers la tête de chapitre
+// renvois internes cliquables : « annexe Z » vers la tête d'annexe, « chap. NN » vers la tête de chapitre
 const REF_RE = /([Aa]nnexes?\s+([A-Y])|[Cc]hap(?:itres?)?\.?\s*(0\d|1[0-8]))(?![A-Za-z0-9\u00c0-\u017f])/g;
 function pushTextRefs(runs, text, style) {
   let last = 0, m;
@@ -332,14 +327,14 @@ function parseTableBlock(lines, accent = TEALD, gloAnchors = false, tblOpts = {}
     cantSplit: true,
     children: Array.from({ length: nCols }, (_, i) => {
       const cellRuns = inlineRuns(cells[i] || '', isHeader ? { bold: true, color: 'FFFFFF', size: fontSize } : { size: fontSize });
-      // annexe E : chaque terme du glossaire porte une ancre, cible des liens du corps
+      // annexe G : chaque terme du glossaire porte une ancre, cible des liens du corps
       let kids = cellRuns;
       if (gloAnchors && !isHeader && i === 0) {
         const term = (cells[0] || '').replace(/\*\*/g, '').trim();
         const slug = TERM_SLUG[term];
         if (slug) kids = [new Bookmark({ id: 'glo' + slug, children: cellRuns })];
       }
-      // annexe E, dernière colonne : retour cliquable vers les chapitres qui citent le terme
+      // annexe G, dernière colonne : retour cliquable vers les chapitres qui citent le terme
       if (gloAnchors && !isHeader && i === nCols - 1) {
         const slug = TERM_SLUG[(cells[0] || '').replace(/\*\*/g, '').trim()];
         const refs = (slug && typeof GLO_BACKREFS !== 'undefined' && GLO_BACKREFS[slug]) || [];
@@ -429,7 +424,7 @@ let orderedInstance = 1;
 // paragraphe d'espacement marqué : purgé en fin d'unité pour éviter une page blanche
 function spacerPara(after) { const p = new Paragraph({ spacing: { after }, children: [] }); p.__spacer = true; return p; }
 
-// ---- Fiches ICP & personas natives (annexe A) : composition directe, gabarit maquette
+// ---- Fiches ICP & personas natives (annexe E) : composition directe, gabarit maquette
 function ficheBody(f) {
   const FDEEP = DEEP_OF[PBLEU];
   const NOB = { style: BorderStyle.NONE };
@@ -739,7 +734,7 @@ function convertBody(md, unit, opts = {}) {
         }));
       }
       out.push(...tryPlace(txt));
-      if (unit.id === 'A' && lvl === 2) {
+      if (unit.id === 'E' && lvl === 2) {
         const fk = Object.keys(FICHES_NATIVE).find(k => txt.startsWith(k + ' '));
         if (fk) out.push(...ficheBody(FICHES_NATIVE[fk]));
       }
@@ -1010,7 +1005,7 @@ function coverChildren() {
 // ---------- sommaire ----------
 let tocPages = {};
 try { tocPages = JSON.parse(fs.readFileSync(path.join(__dirname, 'toc-pages-emma.json'), 'utf8')); } catch (e) {}
-// Numéros de page des annexes (registre de la passe précédente) : « annexe K » devient « annexe K, p. 118 ».
+// Numéros de page des annexes (registre de la passe précédente) : « annexe O » devient « annexe O, p. 118 ».
 let ANNEX_PAGE = {};
 try {
   const prevReg = JSON.parse(fs.readFileSync(path.join(__dirname, 'toc-map-emma.json'), 'utf8'));
@@ -1129,7 +1124,7 @@ function tocChildren() {
     sw(NAVY), new TextRun({ text: 'Piloter   ', size: 16, color: INK }),
     sw(PBLEU), new TextRun({ text: 'Annexes', size: 16, color: INK }),
   ]));
-  paras.push(lgLine([new TextRun({ text: '\u25cf  ', bold: true, size: 15, color: DEEP_OF[TEAL] }), new TextRun({ text: 'Le socle : six chapitres et la fiche r\u00e9flexe (annexe B) \u00e0 ma\u00eetriser avant J+30 (certification en annexe U) ; le reste se consulte quand le cas se pr\u00e9sente.', size: 15, color: GRAY })]));
+  paras.push(lgLine([new TextRun({ text: '\u25cf  ', bold: true, size: 15, color: DEEP_OF[TEAL] }), new TextRun({ text: 'Le socle : six chapitres et la fiche r\u00e9flexe (annexe B) \u00e0 ma\u00eetriser avant J+30 (certification en annexe W) ; le reste se consulte quand le cas se pr\u00e9sente.', size: 15, color: GRAY })]));
   paras.push(lgTitle('LES ENCADRÉS'));
   paras.push(lgLine([sw(TEAL), new TextRun({ text: 'REPÈRE', bold: true, size: 15, color: DEEP_OF[TEAL] }), new TextRun({ text: ' · contexte et points d’appui', size: 15, color: GRAY })]));
   paras.push(lgLine([sw(ORANGE), new TextRun({ text: 'LE CONSEIL / LE POINT DE VIGILANCE', bold: true, size: 15, color: ORANGE }), new TextRun({ text: ' · bonnes pratiques et pièges', size: 15, color: GRAY })]));

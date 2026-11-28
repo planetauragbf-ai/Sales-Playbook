@@ -1,9 +1,9 @@
-# Annexe Y · Fiches de référence : les points clés, une fois pour toutes
+# Annexe A · Fiches de référence : les points clés, une fois pour toutes
 *Seize notions que tout le playbook mobilise, développées ici une seule fois : le chiffre, son statut, sa source et les chapitres qui s'en servent.*
 
-Cette annexe est la « maison » des points répétés du dossier : chaque chapitre dit une notion une fois, brièvement, puis renvoie à sa fiche (« annexe Y, fiche 3 »). En cas d'écart, la fiche l'emporte sur le chapitre ; la documentation officielle (CGS, grille 2026, table de l'annexe C) l'emporte sur la fiche. Statuts : **constaté** (dashboards du 31/10/2026), **objectif**, **grille 2026**, **règle CGS**, **illustratif** (exemple du playbook, jamais une donnée).
+Cette annexe est la « maison » des points répétés du dossier : chaque chapitre dit une notion une fois, brièvement, puis renvoie à sa fiche (« annexe A, fiche 3 »). En cas d'écart, la fiche l'emporte sur le chapitre ; la documentation officielle (CGS, grille 2026, table de l'annexe C) l'emporte sur la fiche. Statuts : **constaté** (dashboards du 31/10/2026), **objectif**, **grille 2026**, **règle CGS**, **illustratif** (exemple du playbook, jamais une donnée).
 
-## Y.1 · Assurance casse/perte : une option à 3 %
+## A.1 · Assurance casse/perte : une option à 3 %
 
 L'assurance casse/perte, une option à 3 % de la valeur (vin + transport) cochée à la commande, couvre jusqu'à 20 000 € par envoi sous condition d'emballage homologué ; souscrite sur 88,9 % des expéditions. Forme courte : « assurance casse/perte en option, jusqu'à 20 000 € ».
 
@@ -17,9 +17,9 @@ L'assurance casse/perte, une option à 3 % de la valeur (vin + transport) coché
 
 > 🚫 **INTERDIT :** « Incluse », « tout est assuré quoi qu'il arrive », « souscrite à la commande » sans le mot option, « 9 envois sur 10 ».
 
-Où c'est utilisé : chap. 04, 13 (O-6), 16 ; annexes D, J, K.
+Où c'est utilisé : chap. 04, 13 (O-6), 16 ; annexes F, L, O.
 
-## Y.2 · Règle sinistre et seconde vente
+## A.2 · Règle sinistre et seconde vente
 
 Réserves précises à la livraison (ou refus du colis si la casse est visible), puis signalement à Planet Aura sous 48 h avec photos ; passé 48 h, réclamation irrecevable (règle CGS art. 9.2 et 10). Le client choisit la réexpédition (RXP à l'identique, ou substitution équivalente si la cuvée manque) ou le remboursement sur la valeur déclarée ; en cas de perte, réexpédition ou remboursement au choix du destinataire.
 
@@ -34,9 +34,9 @@ Le commercial rassure dans l'heure et ne gère pas le dossier (exploitation) : j
 
 > 🚫 **INTERDIT :** « Rachat des vins » (le domaine *refacture* les bouteilles), « aucune assurance du marché », « réserves sous 48 h » sans distinguer réserves à la livraison et signalement.
 
-Où c'est utilisé : chap. 03, 13 (O-6, O-9), 16 ; annexes B, D, J, GLO.
+Où c'est utilisé : chap. 03, 13 (O-6, O-9), 16 ; annexes B, F, L, GLO.
 
-## Y.3 · USA groupage DDP, règle des 36 bouteilles, délais, États, direct DAP
+## A.3 · USA groupage DDP, règle des 36 bouteilles, délais, États, direct DAP
 
 Le produit phare : consolidation des commandes des adhérents, lots aériens Castres → Orly → New York, dédouanement DDP, last-mile supervisé par Planet Aura Inc. Le groupage se vend sur la sérénité, le direct sur la vitesse.
 
@@ -44,31 +44,31 @@ Le produit phare : consolidation des commandes des adhérents, lots aériens Cas
 |---|---|---|
 | Délai | ~21 jours ouvrables estimés hors douane (environ un mois calendaire, jamais garanti) | ~5 j ouvrables (Alaska 7 j) |
 | Plafond | 36 bouteilles (0,75 L) max par personne et par envoi | Quotas par État |
-| Couverture vin | Non desservis : Alabama, Arkansas, Michigan (possible en direct), Mississippi, Dakota du Sud, Utah ; codes postaux limités DE, IL, NJ, OK, RI ; Vermont par prestataire interne | 18 États et DC (liste en annexe K ; Michigan en direct uniquement), quotas par État sur Planet'Connect |
+| Couverture vin | Non desservis : Alabama, Arkansas, Michigan (possible en direct), Mississippi, Dakota du Sud, Utah ; codes postaux limités DE, IL, NJ, OK, RI ; Vermont par prestataire interne | 18 États et DC (liste en annexe O ; Michigan en direct uniquement), quotas par État sur Planet'Connect |
 | Tarif 1-3 / 6 / 12 / 24 / 36 btl | 105 / 140 / 210 / 360 / 510 € HT | 130 / 180 / 260 / 410 / 570 € HT ; vente conclue en présence du client |
 
-Statut : grille 2026 (annexe F), carte officielle 2026 (annexe L). Au-delà de 36 bouteilles : plusieurs envois ou des destinataires distincts et réels, jamais d'artifice de déclaration. Avant toute promesse, vérifier l'État **et** le code postal sur la carte vin, distincte de la carte spiritueux (fiche Y.6).
+Statut : grille 2026 (annexe H), carte officielle 2026 (annexe P). Au-delà de 36 bouteilles : plusieurs envois ou des destinataires distincts et réels, jamais d'artifice de déclaration. Avant toute promesse, vérifier l'État **et** le code postal sur la carte vin, distincte de la carte spiritueux (fiche A.6).
 
 > 🚫 **INTERDIT :** « Trois semaines », « livré en X jours », « L'Utah ? Pas de problème. »
 
-Où c'est utilisé : chap. 00, 01, 04, 06, 11, 13 ; annexes A, D, F, K, L.
+Où c'est utilisé : chap. 00, 01, 04, 06, 11, 13 ; annexes E, F, H, O, P.
 
-## Y.4 · POA : États-Unis et Canada
+## A.4 · POA : États-Unis et Canada
 
 Le Power of Attorney est une formalité normale : on y prépare le client en amont, on ne cherche jamais à l'« éviter ». Périmètre général : POA géré par nous.
 
 | Pays | Règle | Statut |
 |---|---|---|
 | USA | POA obligatoire dès 2 100 $ de valeur déclarée (seuil en valeur, quel que soit le nombre de bouteilles), avec SSN du destinataire ; email automatique ; sans retour, départ en attente | Procédure USA 2026 ; seuil à confirmer par Floriane |
-| Canada | Formulaire FedEx (General Agency Agreement) fourni par l'exploitation, à compléter et signer par le destinataire avant le départ ; sans retour, départ en attente ; page vierge en annexe M. S'y ajoutent le ticket de caisse et le certificat d'origine pour les champagnes | Annexe M ; mode de remise à confirmer |
+| Canada | Formulaire FedEx (General Agency Agreement) fourni par l'exploitation, à compléter et signer par le destinataire avant le départ ; sans retour, départ en attente ; page vierge en annexe Q. S'y ajoutent le ticket de caisse et le certificat d'origine pour les champagnes | Annexe Q ; mode de remise à confirmer |
 
 Cadre Canada : DAP uniquement, quatre provinces (AB, BC, ON, QC), 45 L par personne sur 90 jours, accises perçues à l'arrivée via le liquor board.
 
 > 🚫 **INTERDIT :** « POA automatisé », « rempli en ligne », toute équivalence en bouteilles ; un POA rempli est nominatif : seul le formulaire vierge circule.
 
-Où c'est utilisé : chap. 04, 13, 16 ; annexes B, D, K, M, T.
+Où c'est utilisé : chap. 04, 13, 16 ; annexes B, F, O, Q, M.
 
-## Y.5 · Incoterms DDP / DAP et frais de dossier
+## A.5 · Incoterms DDP / DAP et frais de dossier
 
 | Incoterm | Ce que paie le client, et quand | Où il s'impose |
 |---|---|---|
@@ -79,9 +79,9 @@ Règles associées : UE = TTC, hors UE = HT, bouteilles de 0,75 L, délais en jo
 
 > 🚫 **INTERDIT :** « Les taxes seront exactement de X », « tarifs tout compris », « tout prépayé » : dire « taxes estimées, réglées à la commande ».
 
-Où c'est utilisé : chap. 04, 13 ; annexes J, K, GLO.
+Où c'est utilisé : chap. 04, 13 ; annexes L, O, GLO.
 
-## Y.6 · Spiritueux USA (2026)
+## A.6 · Spiritueux USA (2026)
 
 Export B2C de spiritueux en groupage DDP, rare sur le marché : distilleries (whisky, gin, armagnac, cognac, calvados), cavistes premium, domaines produisant marc ou fine.
 
@@ -90,27 +90,27 @@ Export B2C de spiritueux en groupage DDP, rare sur le marché : distilleries (wh
 | Mode | Groupage DDP uniquement, ~21 j ouvrables estimés hors douane | Grille 2026 |
 | Plafond | 6 L max par personne et par envoi | Grille 2026 |
 | Taxes | 10,3 % + 3 €/bouteille, estimées sur le barème du jour | Grille 2026 |
-| POA | Dès 2 100 $ de valeur déclarée (fiche Y.4) | À confirmer |
-| Carte | Distincte de la carte vin : exclus AL, AR, MA, MI, SD, UT ; codes postaux limités LA, ME, MS, MT, WV, WY | Carte 2026, annexe L |
+| POA | Dès 2 100 $ de valeur déclarée (fiche A.4) | À confirmer |
+| Carte | Distincte de la carte vin : exclus AL, AR, MA, MI, SD, UT ; codes postaux limités LA, ME, MS, MT, WV, WY | Carte 2026, annexe P |
 | Tarif 1-3 / 6 / 12 / 24 / 36 btl | 105-120 / 180 / 330 / 650 / 980 € HT | Grille 2026 |
 
 Argument : « Très peu d'acteurs savent expédier des spiritueux en B2C aux USA. Nous, oui, depuis 2026. »
 
 > 🚫 **INTERDIT :** « On peut expédier votre gin partout » : spiritueux = USA uniquement ; produits > 21° hors de cette solution = red flag (chap. 06).
 
-Où c'est utilisé : chap. 00, 04, 06, 08, 16 ; annexes A, D, F, K, L.
+Où c'est utilisé : chap. 00, 04, 06, 08, 16 ; annexes E, F, H, O, P.
 
-## Y.7 · Certificat CIVC (Champagne)
+## A.7 · Certificat CIVC (Champagne)
 
-Obligatoire pour toute exportation de champagne hors UE (États-Unis, Royaume-Uni, Suisse…) et exigé aussi pour le Canada. Les deux originaux voyagent dans la pochette documents extérieure du colis ; un certificat couvre 12 bouteilles maximum ; sans les originaux, immobilisation en douane. Planet Aura fait la demande au CIVC à la place de l'adhérent : **15 € HT par demande d'expédition, dont 10 € HT de certificat** reversés au CIVC (grille 2026). L'adhérent peut aussi demander lui-même (coordonnées en annexe K). Exemplaire réel en annexe N.
+Obligatoire pour toute exportation de champagne hors UE (États-Unis, Royaume-Uni, Suisse…) et exigé aussi pour le Canada. Les deux originaux voyagent dans la pochette documents extérieure du colis ; un certificat couvre 12 bouteilles maximum ; sans les originaux, immobilisation en douane. Planet Aura fait la demande au CIVC à la place de l'adhérent : **15 € HT par demande d'expédition, dont 10 € HT de certificat** reversés au CIVC (grille 2026). L'adhérent peut aussi demander lui-même (coordonnées en annexe O). Exemplaire réel en annexe R.
 
 Discours : « Un seul certificat manquant, c'est un colis bloqué en douane et un client mécontent. Pour 15 €, on s'occupe du CIVC pour vous, à chaque envoi. »
 
-Où c'est utilisé : chap. 01, 04, 13, 16 ; annexes K, N, GLO.
+Où c'est utilisé : chap. 01, 04, 13, 16 ; annexes O, R, GLO.
 
-## Y.8 · Cartonnage ISTA 3A et adhésion sans risque
+## A.8 · Cartonnage ISTA 3A et adhésion sans risque
 
-Sans abonnement ni minimum (forme longue : « sans frais d'adhésion, sans abonnement ni minimum ») : l'adhésion consiste à signer électroniquement la documentation 2026 (CGS + grilles) sur Planet'Connect (formule d'approbation en annexe J), mandat SEPA si le point de vente est payeur.
+Sans abonnement ni minimum (forme longue : « sans frais d'adhésion, sans abonnement ni minimum ») : l'adhésion consiste à signer électroniquement la documentation 2026 (CGS + grilles) sur Planet'Connect (formule d'approbation en annexe L), mandat SEPA si le point de vente est payeur.
 
 | Point | Règle | Statut |
 |---|---|---|
@@ -122,9 +122,9 @@ Forme courte : « cartons offerts après le 1er lot (110 € HT) ».
 
 > 🚫 **INTERDIT :** « Cartons offerts » seul, « à vie », « prix coûtant », « polystyrène », « le client paie par CB » comme règle.
 
-Où c'est utilisé : chap. 00, 04, 05, 09, 11, 13, 16 ; annexes B, D, E, I, T.
+Où c'est utilisé : chap. 00, 04, 05, 09, 11, 13, 16 ; annexes B, F, G, K, M.
 
-## Y.9 · Panier de référence, fil rouge, caveau type et méthode ROI
+## A.9 · Panier de référence, fil rouge, caveau type et méthode ROI
 
 Un seul exemple par usage :
 
@@ -139,9 +139,9 @@ Un seul exemple par usage :
 
 > 🚫 **INTERDIT :** « Tout compris », « tout prépayé », « ~17 € par bouteille livrée », un gain annoncé.
 
-Où c'est utilisé : chap. 00, 01, 04, 07, 11, 13 ; annexes B, D, E, GLO.
+Où c'est utilisé : chap. 00, 01, 04, 07, 11, 13 ; annexes B, F, G, GLO.
 
-## Y.10 · Commissionnaire, obligation de résultat, filiale Planet Aura Inc. et promesse officielle
+## A.10 · Commissionnaire, obligation de résultat, filiale Planet Aura Inc. et promesse officielle
 
 Planet Aura est commissionnaire de transport (art. L.132-1 et suivants du Code de commerce) : libre du choix des moyens et des sous-traitants, elle répond du bon acheminement de bout en bout, avec une **obligation de résultat sauf force majeure, cas fortuit, faute du client ou du destinataire** (règle CGS art. 2). Responsabilité limitée aux plafonds CMR, Code de commerce et textes douaniers (art. 11) ; le contrat de l'adhérent est avec Planet Aura seul (art. 16). L'obligation de résultat est partagée par tout commissionnaire ; rare est son cumul avec la spécialisation vin B2B2C, une filiale américaine licenciée et une plateforme propriétaire.
 
@@ -154,18 +154,18 @@ Planet Aura est commissionnaire de transport (art. L.132-1 et suivants du Code d
 
 Où c'est utilisé : avant-propos, chap. 00, 02, 03, 05, 13 ; annexes C (S23), J, GLO.
 
-## Y.11 · Planet'Connect, API, Planet'Stock : « la grille publiée fait foi »
+## A.11 · Planet'Connect, API, Planet'Stock : « la grille publiée fait foi »
 
-Planet'Connect (app.planet-aura.com) est la plateforme et son API : l'adhérent simule un tarif, enregistre l'expédition, suit ses colis (Pick-up → First miles → Transit → End miles → Livré), récupère factures, DA amendé et justificatifs d'exportation, signe électroniquement la documentation annuelle. Un compte de démo sert en rendez-vous ; le manuel est en annexe O.
+Planet'Connect (app.planet-aura.com) est la plateforme et son API : l'adhérent simule un tarif, enregistre l'expédition, suit ses colis (Pick-up → First miles → Transit → End miles → Livré), récupère factures, DA amendé et justificatifs d'exportation, signe électroniquement la documentation annuelle. Un compte de démo sert en rendez-vous ; le manuel est en annexe S.
 
 - **La grille 2026 publiée sur Planet'Connect fait foi (règle CGS art. 7.1) et le simulateur l'applique** : taxes, dossier et assurance chiffrés en direct, jamais un prix de mémoire, toujours Planet'Connect devant le prospect, sur ses vins.
 - **API gratuite** (documentation et identifiants dans le compte adhérent) ; l'interfaçage reste à la charge de l'adhérent. Exemples en service au chap. 04.
-- **Planet'Stock**, logiciel de stockage et picking, est en service : trois adhérents stockent à Castres ; scan des bouteilles, picking par scan, suivi du taux d'occupation, intégration d'IA (annexe R). Il se présente au présent, comme Planet'Connect.
+- **Planet'Stock**, logiciel de stockage et picking, est en service : trois adhérents stockent à Castres ; scan des bouteilles, picking par scan, suivi du taux d'occupation, intégration d'IA (annexe V). Il se présente au présent, comme Planet'Connect.
 - Deux périmètres de source, pas deux vérités : chiffres d'activité = dashboards Planet'Connect (annexe C) ; donnée commerciale (comptes, opportunités, consentements, motifs, funnel) = HubSpot (chap. 15).
 
-Où c'est utilisé : chap. 00, 04, 10, 11, 12, 15 ; annexes O, R, T, V, GLO.
+Où c'est utilisé : chap. 00, 04, 10, 11, 12, 15 ; annexes S, V, M, X, GLO.
 
-## Y.12 · Chiffres d'activité officiels : la table de l'annexe C fait foi
+## A.12 · Chiffres d'activité officiels : la table de l'annexe C fait foi
 
 Source unique : dashboards admin Planet'Connect, extraction du 31/10/2026 ; la table complète est en annexe C et ne se recopie pas. Un chiffre ne sort pas sans source, millésime, périmètre et niveau de preuve.
 
@@ -178,13 +178,13 @@ Source unique : dashboards admin Planet'Connect, extraction du 31/10/2026 ; la t
 | ~150 nouveaux adhérents signés en 12 mois ; objectif 10 signés par mois (120/an) | Constaté / objectif à confirmer |
 | 88,9 % des expéditions assurées ad valorem ; cible ≥ 90 % | Constaté / objectif |
 | Avis Google 4,8/5, près de 300 avis (296, relevé sept. 2026) ; jamais le widget 5/5 du site | Constaté, à vérifier en direct |
-| Enquêtes internes : 4,65/5 et 4,87/5 (« 23 adhérents, janv.-févr. 2025 ») | Niveau 3, annexe X |
+| Enquêtes internes : 4,65/5 et 4,87/5 (« 23 adhérents, janv.-févr. 2025 ») | Niveau 3, annexe Z |
 
 > 🚫 **INTERDIT :** « 236 actifs » (réservé au KPI du chap. 17), « plus de 200 clients actifs », top 10 nominatif, CA par client, « ~150 » présenté comme actifs ou attribuable au playbook.
 
-Où c'est utilisé : avant-propos, chap. 00, 02, 06, 17, 18 ; annexes C, X.
+Où c'est utilisé : avant-propos, chap. 00, 02, 06, 17, 18 ; annexes C, Z.
 
-## Y.13 · Interdits de promesse et règles d'engagement
+## A.13 · Interdits de promesse et règles d'engagement
 
 | Sujet | Règle | Source |
 |---|---|---|
@@ -195,11 +195,11 @@ Où c'est utilisé : avant-propos, chap. 00, 02, 06, 17, 18 ; annexes C, X.
 | Exception | « Je valide et je reviens vers vous sous 24 h », jamais de oui à chaud ; un seul « A » par décision, toute exception tracée dans le deal | Chap. 03 |
 | Faisabilité | Validée par l'exploitation ou la direction avant tout engagement ; destination absente : « nous faisons une recherche spécifique », jamais un refus sec | Chap. 03, 04 |
 
-Huit phrases interdites de conformité en annexe K, six points non négociables au chap. 04, supports autorisés en diffusion externe listés en ouverture (« Confidentialité ») et en annexe T. Jamais de dénigrement nominatif d'un concurrent.
+Huit phrases interdites de conformité en annexe O, six points non négociables au chap. 04, supports autorisés en diffusion externe listés en ouverture (« Confidentialité ») et en annexe M. Jamais de dénigrement nominatif d'un concurrent.
 
-Où c'est utilisé : avant-propos, chap. 03, 04, 11, 13 ; annexes J, K.
+Où c'est utilisé : avant-propos, chap. 03, 04, 11, 13 ; annexes L, O.
 
-## Y.14 · Projets en développement et VELA : statut, mots autorisés et interdits
+## A.14 · Projets en développement et VELA : statut, mots autorisés et interdits
 
 Liste de référence unique (chap. 04, « Offres en développement ») : service Gant Blanc, logistique événementielle, offres USA « all-inclusive », ligne retour USA → France, option VELA ; projets d'entreprise : annexe en Champagne, entrepôt certifié / entrepositaire agréé, autonomie élargie de la filiale US. Tous se présentent **au conditionnel**, l'état d'avancement vérifié auprès de la direction avant d'en parler à un prospect ; tout engagement chiffré passe par la direction.
 
@@ -207,13 +207,13 @@ Liste de référence unique (chap. 04, « Offres en développement ») : service
 |---|---|
 | Statut | Projet d'option maritime à faibles émissions sur le transatlantique (mise en service annoncée par VELA pour 2027), conditionnelle, jamais exclusive, proposée après diagnostic, aucune date sans traversée confirmée, jamais mentionnée au prospect sans validation direction |
 | Allégation autorisée | « Jusqu'à −90 % de CO2 par rapport au fret maritime conteneurisé selon l'ACV Carbone 4 citée par VELA » (S09, annexe C) |
-| Données internes | Enquêtes 2025 (annexe X) : 12 adhérents sur 20 et les 4 prospects intéressés, surcoût ≤ +10 % accepté par 8 adhérents ; niveau 3 |
+| Données internes | Enquêtes 2025 (annexe Z) : 12 adhérents sur 20 et les 4 prospects intéressés, surcoût ≤ +10 % accepté par 8 adhérents ; niveau 3 |
 
 > 🚫 **INTERDIT :** « Décarbonée », « zéro carbone », « premier », « exclusif », « méthode VELA/ACV », VELA au catalogue ou comme différenciateur actuel.
 
-Où c'est utilisé : chap. 01, 02, 03, 04, 05, 13, 18 ; annexes C, R, X, GLO.
+Où c'est utilisé : chap. 01, 02, 03, 04, 05, 13, 18 ; annexes C, V, Z, GLO.
 
-## Y.15 · SLA et hygiène CRM
+## A.15 · SLA et hygiène CRM
 
 HubSpot est la source de vérité commerciale ; Brevo s'y synchronise, jamais l'inverse. Dictionnaire CRM et score d'hygiène sont des recommandations du playbook, à ratifier en revue d'équipe (chap. 15).
 
@@ -229,9 +229,9 @@ HubSpot est la source de vérité commerciale ; Brevo s'y synchronise, jamais l'
 
 > 🚫 **INTERDIT :** « < 4 h si chaud » pour l'inbound ; une probabilité saisie à la main (elle suit l'étape, chap. 17).
 
-Où c'est utilisé : chap. 09, 10, 11, 14, 15, 17 ; annexes B, U.
+Où c'est utilisé : chap. 09, 10, 11, 14, 15, 17 ; annexes B, W.
 
-## Y.16 · Activation : premier envoi sous 30 jours, formation caveau, cible ≥ 70 %
+## A.16 · Activation : premier envoi sous 30 jours, formation caveau, cible ≥ 70 %
 
 La vente n'est finie qu'au premier envoi réel : le commercial est responsable jusqu'à l'étape 6 du pipeline (chap. 09).
 
@@ -243,6 +243,6 @@ La vente n'est finie qu'au premier envoi réel : le commercial est responsable j
 
 Objectifs : taux d'activation (1er envoi < 30 j / signés) ≥ 70 %, alerte sous 50 % (à mesurer, point zéro au 31/10/2026) ; adhérents actifs (≥ 1 envoi sur 90 jours / parc signé) > 60 %, KPI distinct des 236 « récents ≤ 9 mois » ; dormant = sans commande depuis 9 mois. Parade « pas le temps », une seule preuve : « 3 minutes de saisie par envoi, équipes formées en 30 minutes une fois, tout le reste géré par Planet Aura ».
 
-Où c'est utilisé : chap. 00, 09, 11, 13 (O-14), 16, 17 ; annexes B, D, E, U.
+Où c'est utilisé : chap. 00, 09, 11, 13 (O-14), 16, 17 ; annexes B, F, G, W.
 
 > 📌 **À RETENIR :** Seize fiches, une par notion répétée : le chapitre dit la notion une fois et renvoie ici ; la fiche porte le chiffre, son statut, sa source et ses interdits. Quand un chiffre change, c'est la fiche que l'on corrige, puis les renvois suivent.

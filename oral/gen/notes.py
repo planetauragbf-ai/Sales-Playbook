@@ -30,15 +30,15 @@ La banque de questions décline le tunnel par profil : huit profils, quatre pers
 
 (Les pics : mai, juin, septembre, octobre. Les deux questions de permission : « Quelle destination ou quel flux concentre aujourd'hui le plus d'enjeux logistiques ? » et « Le principal risque est-il le délai, la douane, la traçabilité, le coût ou la cohérence RSE ? », puis deux créneaux au choix. Deux exemples de la banque, en implication : responsable caveau, « Quel effet a une réponse floue ou un refus sur la vente en cours et sur l'avis que laissera ce visiteur ? » ; caviste, « Sur un mois, combien de ventes de 2 bouteilles auraient pu être des ventes de 12 ? »)
 
-(Rendez-vous type de 45 min : découverte CAVE + SPIN des minutes 5 à 20, démo 20-30, trame unique au chap. 11. Huit profils de la banque SPIN, annexe E : les personas A à D et quatre rôles, ADV/logistique, importateur, RSE/marketing, distillerie.)""",
+(Rendez-vous type de 45 min : découverte CAVE + SPIN des minutes 5 à 20, démo 20-30, trame unique au chap. 11. Huit profils de la banque SPIN, annexe G : les personas A à D et quatre rôles, ADV/logistique, importateur, RSE/marketing, distillerie.)""",
 
-'b5': """(Si on me demande ce que l'IA a fait.) (Montrer à gauche : « La forme ».) J'ai utilisé Claude, d'Anthropic, et je l'ai crédité dès l'avant-propos. L'annexe W détaille huit chantiers de forme, avec un prompt représentatif pour chacun.
+'b5': """(Si on me demande ce que l'IA a fait.) (Montrer à gauche : « La forme ».) J'ai utilisé Claude, d'Anthropic, et je l'ai crédité dès l'avant-propos. L'annexe Y détaille huit chantiers de forme, avec un prompt représentatif pour chacun.
 
 Je le complète honnêtement : des passes de mise en cohérence ont aussi été faites avec l'IA, chiffres corrigés d'après les sources, règles harmonisées, bibliographie, renvois, chaque correction vérifiée à sa source. Et ce support oral, ses titres, ses visuels et la formulation de mes notes, a été travaillé avec Claude à partir de mon dossier, puis relu.
 
 (Montrer à droite : « Le fond ».) Le fond vient de sources que je peux citer : la documentation officielle 2026, nos tableaux de bord du 31 octobre, nos trois enquêtes, et vingt-quatre références externes, vérifiées en ligne. Aucune image n'a été générée par IA : les schémas sont codés à partir des données. (Montrer le bandeau sombre.) Et je retourne la question avec le sourire : quel chiffre ou quelle procédure voulez-vous que je vous explique ?
 
-(En réserve, si on demande le détail. Les huit chantiers de l'annexe W : maquette, identité visuelle, pagination et sommaire, ponts de navigation, schémas, calage des pages, ordre des annexes, relecture de forme. Règles harmonisées : assurance, feuille de route, seuils. Sources internes : documentation officielle et procédures 2026, tableaux de bord Planet'Connect. Références externes : OIV, FEVS, Atout France… Garde-fous : aucune donnée personnelle de client final, aucun identifiant ; chaque chiffre vérifié à sa source, annexe C.)""",
+(En réserve, si on demande le détail. Les huit chantiers de l'annexe Y : maquette, identité visuelle, pagination et sommaire, ponts de navigation, schémas, calage des pages, ordre des annexes, relecture de forme. Règles harmonisées : assurance, feuille de route, seuils. Sources internes : documentation officielle et procédures 2026, tableaux de bord Planet'Connect. Références externes : OIV, FEVS, Atout France… Garde-fous : aucune donnée personnelle de client final, aucun identifiant ; chaque chiffre vérifié à sa source, annexe C.)""",
 
 'b6': """(Si on me demande d'où viennent les cibles.) (Montrer la pastille « Objectif ».) Ce sont des objectifs de pilotage, étiquetés comme tels, parce que notre CRM n'historise que depuis 2025. (Montrer le tableau, groupe par groupe : mensuel, hebdomadaire, par dossier.) Chaque indicateur a une fréquence, une cible et une action si l'écart se creuse. Là où je n'ai pas de base, j'écris « baseline 90 jours » plutôt que d'inventer un chiffre.
 
@@ -66,7 +66,7 @@ Je le complète honnêtement : des passes de mise en cohérence ont aussi été 
 
 (Montrer l'arbre de haut en bas : le bandeau « Envoi assuré », le choix du client, puis la feuille sombre « La seconde vente » ; à droite, 3 % et 88,9 %.)
 
-(Si on m'oppose l'annexe F, qui dit les frais administratifs « incluant » l'assurance : la couverture est décrite dans la grille, mais facturée en option à 3 %, proposée à chaque commande, et choisie sur 88,9 % des envois. Formulation validée par la direction.)""",
+(Si on m'oppose l'annexe H, qui dit les frais administratifs « incluant » l'assurance : la couverture est décrite dans la grille, mais facturée en option à 3 %, proposée à chaque commande, et choisie sur 88,9 % des envois. Formulation validée par la direction.)""",
 
 'b12': """La cadence complète : huit touches en dix-huit jours, pour une vingtaine de comptes prioritaires en approche individualisée ; on entre en cadence dès 55 points de PA-FIT : cadence courte et terrain pour les P2, les huit touches pour les P1, à 75 et plus. La règle d'or : toute réponse arrête l'automatisation et crée une tâche humaine. Le câblage Brevo-HubSpot est prévu en novembre ; d'ici là, les mêmes étapes avec des tâches manuelles.
 

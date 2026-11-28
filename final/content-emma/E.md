@@ -1,175 +1,80 @@
-# Annexe E · Scripts multicanaux et banque SPIN
-*Les textes des chap. 06, 10 et 12 (séquences, appel de permission, emails, LinkedIn, salon, réveil des dormants, banque SPIN par profil), prêts à l'emploi, à adapter au ton de chacun, jamais à réciter.*
+# Annexe E · Fiches ICP & personas
 
-## Les trois séquences types (comptes structurés)
+*Les dix fiches de référence : cinq profils de clients idéaux (ICP) et cinq personas décideurs. À dégainer avant un rendez-vous : portrait, douleurs, objections favorites, solution recommandée et priorité.*
 
-Cadence ABM 1:1 de 8 touches en 18 jours (J1 → J18), déclencheur, diagramme Brevo + HubSpot, embranchements et règle absolue de personnalisation : chap. 10. Ici, les angles et les textes.
+Chaque fiche se lit en une page : qui est le compte (ou le décideur), ce qu'il veut entendre, les preuves qui font mouche, les canaux pour l'atteindre, et la solution type avec son niveau de priorité. Scripts au chap. 10, traitement complet des objections au chap. 13. Confrontées en octobre 2026 à une étude sur données réelles (ci-dessous), les fiches sont confirmées, avec trois ajustements intégrés ici et au chap. 07 ; chaque rendez-vous réel les enrichit à la révision trimestrielle.
 
-| Séquence | Angle J2 | Preuves J8 |
+## L'étude de validation : 70 contacts réels croisés avec les cinq personas
+
+Avant de figer ces fiches, j'ai voulu vérifier qu'elles ressemblaient aux personnes que je côtoie réellement depuis quatre ans chez Planet Aura, comme chargée de projets et développement. En octobre 2026, j'ai donc repris nos propres traces, sans entretien formel ni échantillon construit : ce que l'entreprise avait déjà sous la main.
+
+Ce que j'ai fait concrètement. J'ai relu nos échanges email de 2024 à 2026, fil par fil, et j'en ai extrait 40 contacts professionnels distincts, le rôle lu dans la signature chaque fois qu'il y figurait. J'ai croisé cette liste avec nos bases de données salons et le CRM, où 30 contacts supplémentaires portent une fonction explicite : 70 contacts réels au total, les fournisseurs, transporteurs, partenaires et contacts internes mis de côté. J'ai relu notre top 10 clients compte par compte, puis les 47 réponses aux trois enquêtes que nous avons menées auprès de clients et de prospects, et enfin les 15 avis Google publics retenus en annexe C. Je n'ai mené aucun entretien formel pour cette validation : des entretiens dédiés sont prévus au T1 2027 (chap. 18) ; la méthode par échanges écrits est décrite en annexe Z.3.
+
+Ce que les enquêtes m'ont confirmé (questionnaires et résultats agrégés en annexe Z ; preuve de niveau 3, règle de citation en annexe C), dans les mots des clients et des prospects eux-mêmes. Satisfaction 2024 (23 adhérents, janv.-févr. 2025) : note globale 4,65/5, aucune note sous 4, recommandation 4,87/5, 100 % jugent l'équipe professionnelle et courtoise, 21 utilisateurs du SAV sur 22 satisfaits ; le prix est perçu « moyennement compétitif » par 43 % (10 sur 23) et « compétitif » ou « très compétitif » par autant. Transport écologique (20 adhérents, mars-juin 2025) : qualité « excellente » pour 80 %, « bonne » pour 20 %, réactivité en première force citée (75 %), suivi et tarification à améliorer (35 % chacun). Voilier-cargo (4 prospects dont 1 client, mars-juin 2025) : un échantillon indicatif, rien de plus. L'intérêt pour l'option VELA (12 adhérents sur 20, 4 prospects sur 4) ne se cite qu'avec les règles de l'annexe A, fiche 14. J'assume aussi les limites : une casse non résolue signalée (relancée au SAV) et le prix perçu, traité à l'objection O-1 (chap. 13).
+
+Ce que cela a changé : trois ajustements, intégrés ici et au chap. 07. Le premier porte sur l'ICP 4 : le segment conciergerie et œnotourisme hors caveau est quasi absent de nos flux réels (un seul cas), alors que les organisateurs de salons et les prescripteurs génèrent du flux ; la pondération de la fiche s'appuie désormais sur eux. Le deuxième élargit le caviste : nos cavistes clients sont des caves touristiques, des bars à dégustation, un caviste en ligne et un réseau multi-boutiques, pas seulement des boutiques urbaines ; d'où l'intitulé de la fiche C et de l'ICP 3. Le troisième comble un angle mort : les assistants ADV, comptables et responsables logistique, une dizaine de contacts réels, utilisateurs quotidiens de la plateforme (saisies, SEPA, factures, suivis en masse). Ils ne justifient pas une sixième fiche : ils s'adressent par le **comité d'achat** (chap. 07), qui couvre déjà ces rôles ; mais toute formation caveau (chap. 16) doit inclure l'ADV. Pour le reste, les cinq personas tiennent, et chaque rendez-vous réel les enrichira à la révision trimestrielle.
+
+## Les cinq personas en bref
+
+Le rôle, l'angle d'attaque et la preuve attendue ; le détail est dans chaque fiche.
+
+- **A · Le vigneron-propriétaire** (14 contacts, confirmé) : décideur unique, qui négocie et suit lui-même ; angle : lui retirer la douane, le transport et la paperasse USA ; preuve attendue : la gestion des douanes et taxes US et la réactivité sur les casses.
+- **B · La responsable caveau / œnotourisme** (8 contacts, confirmé) : utilisatrice quotidienne et prescriptrice interne, poste à fort turnover ; angle : la saisie simple depuis la boutique et la formation du remplaçant ; preuve attendue : le simulateur au comptoir et les mails qui rassurent les visiteurs.
+- **C · Le caviste** (7 contacts, confirmé et élargi) : décideur au comptoir, en boutique, cave touristique, en ligne ou en réseau ; angle : l'export comme relais de croissance ; preuve attendue : un confrère caviste qui chiffre ses commandes en plus (+30 % par rapport à 2023, La Maison du Vouvray).
+- **D · Le directeur commercial / export** (15 contacts, confirmé) : arbitre économique, l'ADV opère au quotidien ; angle : un plan de flux qui tient les dates de salon, zéro surprise documentaire ; preuve attendue : marchés ouverts, intégration aux logiciels, groupage dégressif.
+- **E · Le client final étranger** (5 contacts et le flux, confirmé) : celui qu'il faut rassurer au comptoir, particulier standard ou collectionneur ; angle : où est mon colis et combien coûte-t-il, tout compris ; preuve attendue : le suivi à chaque étape et « aucune casse » dans les avis publics.
+
+Les dix fiches, dans l'ordre (chaque ICP précise son poids dans l'effort commercial, chaque persona son rôle dans la décision) :
+
+| Fiche | Profil | Rôle dans la vente |
 |---|---|---|
-| A · Maison premium / responsable export | Objet : « [MAISON] : Sécuriser l'export d'une cuvée premium ». L'arbitrage entre calendrier de lancement, formalités, visibilité, coût rendu et cohérence RSE, promesse : cartographier le flux en 25 minutes | Cas de flux réel, documents, option de mode |
-| B · Importateur / distributeur | Objet : « Vos fournisseurs vins disposent-ils du même cadre logistique ? ». Documents incomplets, responsabilités floues, données difficiles à consolider | RACI enlèvement → livraison, checklist données, coût complet comparé, format de reporting, wording environnemental soumis à validation |
-| C · Vigneron indépendant / petits volumes | Objet : « Exporter de petits volumes sans internaliser la logistique ». L'envoi ponctuel est chronophage quand prix, documents, emballage et suivi sont traités séparément | Email « Les quatre données nécessaires » : volume, poids, valeur, destination + date |
+| ICP 1 | Domaine ou château avec caveau | Cœur de cible |
+| ICP 2 | Maison ou vigneron de Champagne | Panier premium, certificat CIVC |
+| ICP 3 | Caviste et cave touristique | Boutiques, réseaux et prescription |
+| ICP 4 | Œnotourisme, prescripteurs et organisateurs de salons | Apporteurs d'affaires, ~15 % de l'effort |
+| ICP 5 | Distillerie et producteur de spiritueux | Nouveauté 2026 (USA) |
+| Persona A | Le vigneron-propriétaire | Décideur unique |
+| Persona B | La responsable caveau / œnotourisme | Utilisatrice quotidienne, prescriptrice interne |
+| Persona C | Le caviste (boutique, cave touristique, en ligne, réseau) | Décideur au comptoir |
+| Persona D | Le directeur commercial de maison de Champagne | Arbitre économique |
+| Persona E | Le client final étranger | Celui qu'il faut rassurer au comptoir |
 
-## Parades express du cold call caveau
+\page
 
-### Script · Cold call caveau (chap. 10)
+## ICP 1 · Domaine ou château avec caveau
 
-Objectif : obtenir 30 minutes de démo sur ses vins, pas vendre l'adhésion au téléphone ; moins de trois minutes : une accroche, une question, une réponse courte, deux créneaux.
+\page
 
-**Ouverture :** « Bonjour, [Prénom Nom] de Planet Aura. Je vous appelle car nous travaillons avec plusieurs domaines de [appellation/région] sur un sujet précis : les ventes perdues au caveau avec les visiteurs étrangers. Vous avez 30 secondes ? »
+## ICP 2 · Maison ou vigneron de Champagne
 
-**(Oui) :** « Quand un Américain ou un Belge visite votre caveau et voudrait repartir avec 12 bouteilles, qu'est-ce que vous lui proposez aujourd'hui ? »
+\page
 
-**(Réponses types : rien / La Poste / il se débrouille / on a un transporteur) :** « C'est exactement notre métier : nous sommes commissionnaire de transport spécialisé vin. Vos clients paient le transport au comptoir, nous gérons l'enlèvement chez vous, la douane, les taxes payées d'avance, l'assurance en option, et la livraison chez eux, jusqu'aux États-Unis en DDP. Sans abonnement ni minimum pour vous. »
+## ICP 3 · Caviste et cave touristique
 
-**Close :** « Le plus parlant, c'est 30 minutes au domaine [ou en visio] : je vous montre notre simulateur avec VOS vins et VOS destinations, et vous jugez sur pièce. Plutôt mardi matin ou jeudi après-midi ? »
+\page
 
-### Parades express
+## ICP 4 · Œnotourisme, prescripteurs et organisateurs de salons
 
-| Parade express | Réponse |
-|---|---|
-| « Pas le temps » | « Justement : notre service vous fait gagner du temps. Vos équipes sont formées en 30 minutes, une fois, et ensuite chaque envoi prend 3 minutes sur la plateforme. Quel est le meilleur moment dans votre semaine ? » |
-| « Envoyez une doc » | « Bien sûr, je vous envoie la grille 2026 aujourd'hui. Pour qu'elle vous serve vraiment : vos visiteurs étrangers, c'est plutôt quelles nationalités ? » (on requalifie, puis on propose de « lire la grille ensemble ») |
-| « On a déjà quelqu'un » | « Très bien. Par curiosité, sur les USA, vous êtes en DDP taxes prépayées ou votre client paie à l'arrivée ? » (ouvre la brèche du différenciateur) |
+\page
 
-## Script · Appel « permission en 45 secondes » (comptes structurés)
+## ICP 5 · Distillerie et producteur de spiritueux
 
-**Ouverture :** « Bonjour [Prénom], [Nom] de Planet Aura. Je vous appelle à froid, je serai bref. J'ai vu [signal]. Je ne sais pas encore si nous sommes pertinents pour vous. Puis-je vous poser deux questions en 45 secondes ? »
+\page
 
-**Q1 :** « Quelle destination ou quel flux concentre aujourd'hui le plus d'enjeux logistiques ? »
+## Persona A · Le vigneron-propriétaire
 
-**Q2 :** « Le principal risque est-il le délai, la douane, la traçabilité, le coût ou la cohérence RSE ? »
+\page
 
-**CTA :** proposer 25 minutes de cartographie du flux, avec 2 créneaux. Déclinaison caveau du même squelette (Q1 = le flux au comptoir, Q2 = le frein) : J4 de l'annexe B.
+## Persona B · La responsable caveau / œnotourisme
 
-**Message vocal (J11) :** citer le signal et le flux repérés, l'objectif est de vérifier un cas réel, pas de présenter Planet Aura à tout prix.
+\page
 
-**Break-up (J14) :** « Quel choix décrit le mieux votre situation : 1 · maintenant, 2 · à partir de [période], 3 · hors sujet ? Une réponse avec 1, 2 ou 3 suffit. »
+## Persona C · Le caviste
 
-## Emails à froid : domaine, Champagne, caviste
+\page
 
-Les faits prononcés ici (assurance en option, 36 bouteilles, CIVC, adhésion, panier de référence) ont leur fiche en annexe Y, fiches 1, 3, 7, 8 et 9 : on n'y change pas un chiffre sans elle.
+## Persona D · Le directeur commercial de maison de Champagne
 
-### Email 1 · Domaine / château
+\page
 
-**Objet : [Domaine X], vos visiteurs américains repartent les mains vides ?**
-
-Bonjour [Prénom],
-
-Chaque été, des visiteurs étrangers achètent 2 bouteilles dans votre caveau… alors qu'ils en voulaient 12. Le frein n'est pas le prix : c'est la valise.
-
-Planet Aura est commissionnaire de transport spécialisé vins & champagnes. Concrètement, pour [Domaine X] :
-
-- Votre client achète, paie le transport au comptoir, et repart les mains libres,
-- Nous gérons enlèvement, emballage homologué, douane, taxes payées d'avance (DDP), jusqu'aux États-Unis (36 bouteilles par envoi),
-- Assurance casse/perte jusqu'à 20 000 € par envoi (en option, souscrite sur 88,9 % des expéditions),
-- Sans abonnement ni minimum : des domaines de [région] l'utilisent déjà.
-
-30 minutes suffisent pour vous montrer le simulateur avec vos vins. Seriez-vous disponible [date 1] ou [date 2] ?
-
-### Relance J+4 · Objet : [Domaine X], un chiffre
-
-Bonjour [Prénom], en un chiffre : 12 bouteilles livrées au Texas = 210 € de transport, plus taxes estimées, 17 € de dossier et assurance en option (3 %), tout réglé à la commande. Vos clients américains le paient sans sourciller : c'est le prix de leur excédent bagage, sans le risque. On en parle 30 minutes cette semaine ?
-
-### Relance J+10 · Objet : [Domaine X], ce qu'un voisin a fait la saison dernière
-
-Bonjour [Prénom], [type d'établissement] en [région] a réalisé [X] envois la saison dernière avec nous, dont un client reparti sur 36 bouteilles vers la Floride, ce qu'il n'aurait jamais transporté en avion. Je serais ravi de vous montrer comment ça marcherait chez vous. Un créneau la semaine prochaine ?
-
-### Email · Maison / vigneron de Champagne
-
-**Objet : Certificat CIVC : et si vous n'aviez plus jamais à y penser ?**
-
-Bonjour [Prénom],
-
-Pour toute expédition de champagne hors UE, le certificat CIVC est obligatoire : un original manquant, c'est un colis immobilisé en douane et un client mécontent.
-
-Planet Aura expédie le champagne en B2C dans le monde entier, et nous faisons la demande de certificat au CIVC à votre place (15 € HT par expédition). Ajoutez le groupage USA en DDP (taxes prépayées), l'assurance en option et le suivi sur notre plateforme.
-
-Plusieurs maisons expédient déjà leurs cuvées avec nous vers les États-Unis. 30 minutes pour vous montrer le fonctionnement ?
-
-### Email · Wine shop / concept-store (EN)
-
-**Subject: Turn 2-bottle tourists into 12-bottle customers**
-
-Hi [First name],
-
-International visitors love your shop, then buy only what fits in a suitcase.
-
-Planet Aura ships wine & Champagne door-to-door worldwide for French wine shops: customer pays shipping by card at your counter, we handle pickup, certified packaging, customs and prepaid duties (DDP), including consolidated shipping to the USA (up to 36 bottles per shipment). Optional insurance up to €20,000 per shipment. No subscription, no minimum.
-
-30 minutes this week to show you the live simulator?
-
-> **REPÈRE :** Un email de prospection tient en 5 lignes lisibles sur téléphone : le problème, qui nous sommes, 3-4 puces concrètes, une demande de créneau. L'objet nomme toujours le domaine et pose une question.
-
-## LinkedIn, salon, emails de cycle et réveil des dormants
-
-### Séquence LinkedIn (maisons structurées, directeurs commerciaux)
-
-**Connexion :** « Bonjour [Prénom], nous accompagnons des [maisons de Champagne / châteaux de X] sur l'expédition B2C internationale (USA en DDP notamment). Au plaisir d'échanger. »
-
-**Message 2 (J+2 après acceptation) :** « Merci pour la connexion ! Question directe : aujourd'hui, quand un client américain veut se faire livrer vos cuvées chez lui, quel est votre circuit ? Nous opérons le groupage USA taxes prépayées avec notre filiale américaine, Planet Aura Inc. Je peux vous montrer ça en 25 minutes si le sujet est d'actualité. »
-
-### Emails de cycle (post-RDV)
-
-Délais : SLA du chap. 09 ; parcours d'activation J0 → J+30 : chap. 16 (annexe Y, fiches 15 et 16).
-
-**Proposition (J0, < 24 h)** : premier paragraphe personnalisé avec LE cas évoqué (« votre cliente de Toronto »), contenu au chap. 11.
-
-**Relance signature (J+3, téléphone puis email).** Objet : Votre accès Planet'Connect est prêt. « Bonjour [Prénom], votre accès Planet'Connect est prêt. Il reste 2 minutes de signature électronique pour que vous soyez opérationnels. Je vous appelle demain à [heure] pour la faire ensemble et répondre aux dernières questions ? »
-
-**Activation (post-signature).** Objet : Bienvenue dans le réseau Planet Aura ! « Prochaines étapes : 1) vos cartons partent [date], 2) formation de votre équipe [date], 3) dès votre premier client, saisissez la commande et appelez-nous au 09 79 11 45 07 au moindre doute : nous suivons ce premier envoi avec vous. »
-
-### Script salon (5 min max par contact)
-
-**Accroche stand (10 s) :** « Vous vendez à des particuliers étrangers sur le salon ou au domaine ? On livre chez eux, monde entier, taxes prépayées. »
-
-1. **Qualifier** : « Quelles nationalités voyez-vous le plus ? Vous faites déjà de l'expédition ? »
-2. **Démo flash** simulateur sur tablette : leur appellation → USA 12 bouteilles → prix affiché.
-3. **Cadre** : sans abonnement ni minimum, cartons offerts après le 1er lot (110 € HT), assurance jusqu'à 20 000 € en option.
-4. **Close** : « L'adhésion se fait en ligne en 10 minutes : on crée votre compte maintenant, et vous expédiez dès réception de votre premier lot de cartons. » Sinon : carte + créneau de rappel daté.
-
-**Après le salon** : email sous 48 h à tous les contacts, rappel téléphonique sous 7 jours. Un contact salon non rappelé en 7 jours est perdu.
-
-**Pitch organisateur** : « Vos exposants vendent plus quand leurs visiteurs peuvent se faire livrer. Nous prenons en charge la logistique de vos exposants (aller, ventes, retour) et nous équipons vos allées. »
-
-### Séquence « réveil » adhérent dormant (9 mois sans envoi)
-
-1. **Email bilan** : le modèle unique ci-dessous, court, sans culpabiliser.
-2. **Appel** : requalifier (équipe changée ? re-formation ? blocage caveau ?). Proposer une re-formation des saisonniers (formation caveau, chap. 16) : cause n° 1 de non-usage.
-3. **Incitation (sur validation direction)** : frais de dossier DDP offerts sur le premier envoi du mois.
-
-Relancer par motif enregistré, jamais en masse : prix (« Sur quel envoi le prix vous a-t-il semblé bloquant ? »), service (« Qu'est-ce qui devrait être différent ? »), saisonnalité (appeler avant la reprise), absence de besoin (« Quel événement pourrait relancer le besoin ? »), changement de contact (re-former le nouvel interlocuteur) ; cessation, doublon et opposition : clôture sans relance (libellés du dictionnaire CRM, chap. 15).
-
-### L'email de réactivation d'un compte dormant (chap. 06)
-
-> **Objet :** La saison repart : on réactive vos expéditions ?
->
-> Bonjour [Prénom],
->
-> La saison des visiteurs étrangers redémarre et je pensais à vous : votre compte Planet'Connect est toujours actif, vos tarifs 2026 sont chargés, et vos cartons sont prêts à repartir.
->
-> Est-ce que quelque chose nous a fait perdre le fil : un envoi qui s'est mal passé, un changement d'équipe au caveau, ou simplement moins de demandes ?
->
-> Dites-le-moi en une ligne, ou prenons 10 minutes cette semaine : je vous remets en selle avant le premier client qui demande « et comment je le ramène chez moi ? ».
->
-> Adam
-
-Sans réponse : un appel sous 7 jours, puis nurture 45 jours (chap. 10).
-
-## Banque de questions SPIN par offre et par persona (chap. 12)
-
-Support de préparation des rendez-vous et d'entraînement : choisir une question de situation, deux de problème, deux d'implication, une de bénéfice attendu, adaptées au profil en face : les personas A à D (annexe A), puis quatre rôles du comité d'achat (chap. 07) ou ICP (annexe A), soit ADV, importateur, RSE, distillerie.
-
-| Profil (persona ou rôle) / Offre | Situation | Problème | Implication | Bénéfice attendu |
-|---|---|---|---|---|
-| Vigneron-propriétaire · caveau (shipping UE/USA) | « Comment organisez-vous vos envois aujourd'hui quand un visiteur étranger veut plus que sa valise ? » | « Combien de fois par semaine un client repart en achetant moins que ce qu'il voulait ? » | « Sur une saison, combien de ventes de 12 bouteilles se réduisent à 2 ? Que représente ce manque en CA ? » | « Si vos visiteurs pouvaient se faire livrer chez eux en payant par carte au comptoir, qu'est-ce que ça changerait pour votre panier moyen ? » |
-| Responsable caveau / œnotourisme (simulateur, order form, formation) | « Qui, dans l'équipe, gère la demande d'expédition quand elle arrive pendant une dégustation ? » | « Qu'est-ce qui coince : le prix à annoncer, la saisie, l'emballage, l'anglais ? » | « Quel effet a une réponse floue ou un refus sur la vente en cours et sur l'avis que laissera ce visiteur ? » | « Que permettrait un prix affiché en 20 secondes et un SAV en anglais pris en charge pour vous ? » |
-| Directeur commercial de maison de Champagne (CIVC, groupage USA) | « Quels marchés, modes, fréquences et incoterms utilisez-vous pour vos particuliers hors UE ? » | « Où perdez-vous visibilité ou temps : certificat CIVC, douane américaine, suivi ? » | « Que coûte un colis immobilisé en douane à l'image de la maison ? Sur vos envois export de l'année, qu'est-ce qui vous a coûté le plus cher : un colis bloqué, un incident client ou une vente qui ne s'est pas faite ? » | « Que changerait un plan de flux documenté où le certificat et les taxes sont gérés à chaque envoi ? » |
-| Caviste (order form, UE/USA) | « Vos visiteurs étrangers, ils achètent quoi et combien aujourd'hui ? » | « Qu'est-ce qui limite la vente : la valise, le temps au comptoir, le cash à avancer ? » | « Sur un mois, combien de ventes de 2 bouteilles auraient pu être des ventes de 12 ? » | « Si le client payait lui-même le transport par carte en 3 minutes, que feriez-vous de ce temps et de ce panier ? » |
-| ADV / logistique (Planet'Connect, API, stockage) | « Qui saisit, contrôle et suit une expédition ? Avec quels outils ? » | « Quelles données ou étapes bloquent : ressaisie, documents, incidents ? » | « Quel impact sur les erreurs, les retards et la charge de l'équipe en pic de saison ? » | « Que permettrait une commande qui déclenche l'expédition sans double saisie ? » |
-| Importateur / distributeur (cadre de flux, cotation) | « Comment fonctionnent vos standards fournisseurs actuels ? Combien d'interlocuteurs entre vos fournisseurs et la réception ? » | « Où les standards sont-ils fragmentés d'un fournisseur à l'autre ? » | « Quel coût interne, quel risque d'audit, quelle rupture de responsabilité cela crée-t-il ? » | « Qu'apporterait un cadre unique de suivi et de documentation pour tous vos fournisseurs français ? » |
-| RSE / marketing (preuve carbone du transport ; option VELA au conditionnel, chap. 04) | « Quelles preuves d'impact avez-vous aujourd'hui sur le transport de vos vins ? » | « La preuve est-elle incomplète ou non comparable ? » | « Quel risque de greenwashing si un distributeur vous demande votre Scope 3 ? » | « Que feriez-vous d'une méthode attribuée et d'un contenu réutilisable ? » |
-| Distillerie (spiritueux USA) | « Comment répondez-vous aujourd'hui à un amateur américain qui veut vos bouteilles ? » | « Quels prestataires vous ont dit non, et pourquoi ? » | « Quel marché reste fermé faute de solution B2C ? » | « Si vous pouviez expédier 6 litres par personne en DDP aux USA, qui contacteriez-vous en premier ? » |
-
-> 📌 **À RETENIR :** Cette annexe est la référence des textes, pas des règles : cadence, nurture et règle absolue de personnalisation au chap. 10, SPIN en rendez-vous au chap. 12, faits et chiffres en annexe Y. Deux CTA seulement : 30 minutes de démo sur ses vins en terrain, 25 minutes de cartographie du flux en ABM.
+## Persona E · Le client final étranger

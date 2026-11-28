@@ -1,40 +1,42 @@
-# Annexe D · La banque des 26 objections, réponses développées
-*La référence complète pour rendez-vous, relances et jeux de rôle : chaque réponse suit la méthode du chap. 13, Accueillir → Clarifier → Prouver (une seule preuve) → Vérifier. Douze situations courantes en format court (une phrase + une question de retour) sont en annexe B, les avis Google à citer mot pour mot en annexe C, les chiffres et règles mobilisés ici en annexe Y.*
+# Annexe D · PESTEL développé
 
-## Prix, risque et confiance, statu quo (O-1 → O-14)
+*Le tableau PESTEL du chap. 01, développé point par point : un fait daté et sourcé (annexe C, S01 à S25), puis sa conséquence commerciale pour Planet Aura.*
 
-| # | Objection | Réponse (clarification puis preuve) |
-|---|---|---|
-| O-1 | « C'est cher, 210 € pour 12 bouteilles aux USA ! » | « Comparons : votre client paierait 50 à 100 € d'excédent bagage, sans assurance, avec un vrai risque de casse et une franchise douanière dépassée. Ici : porte-à-porte, dédouanement, taxes estimées réglées à la commande, assurance en option jusqu'à 20 000 €, soit 17,5 € de transport par bouteille livrée (≈ 22,5 € avec taxes estimées, dossier et assurance). » (annexe Y, fiche 9) |
-| O-2 | « Mes clients ne paieront jamais ça. » | « Ce n'est pas vous qui payez, c'est votre client, et pour lui, 210 € de transport (≈ 270 € tout réglé à la commande) sur 300 € de vin introuvable chez lui, c'est un non-sujet. Testez une saison : sans abonnement ni minimum. » |
-| O-3 | « La Poste / Colissimo est moins cher. » | « En France, nos 15-28 € sont comparables, enlèvement, carton homologué et assurance 3 % en option compris. À l'export : Colissimo transporte-t-il de l'alcool vers les USA, dédouané, taxes réglées à la commande ? Non. Et si un carton à 300 € casse, qui vous indemnise, sur quelle valeur ? » |
-| O-4 | « Et un compte UPS/FedEx en direct ? » | « Nous travaillons avec ces réseaux. En direct, il vous faut le contrat alcool, les emballages ISTA 3A, le DA/EMCS, le certificat CIVC, l'importateur et les taxes côté US, la gestion des claims : un métier à temps plein, le nôtre. Si vous l'avez déjà monté, comparons sur un envoi (O-12). » |
-| O-5 | « Les 110 € de cartons, c'est un ticket d'entrée déguisé. » | « Le seul investissement, et il est matériel : 20 cartons double cannelure ISTA 3A, soit 5,50 € pièce ; tous les lots suivants sont offerts. Votre première vente de 12 bouteilles le rembourse. » (annexe Y, fiche 8) |
-| O-6 | « Et si ça casse pendant le transport ? » | « L'assurance casse et perte, une option à 3 % cochée à la commande, couvre jusqu'à 20 000 € par envoi avec nos emballages homologués : 88,9 % de nos envois partent assurés. Réserves à la livraison ou signalement sous 48 h avec photos, puis réexpédition (vous nous refacturez les bouteilles : une seconde vente) ou remboursement sur la valeur déclarée. » (annexe Y, fiches 1 et 2) |
-| O-7 | « Et si le colis est bloqué en douane ? » | « Notre travail est de l'éviter : documents édités par nous, DDP avec taxes estimées réglées à la commande, certificat CIVC géré, POA géré par nous. Si une douane demande un document (formulaire FDA, par exemple), nous le traitons, pas vous, pas votre client. » |
-| O-8 | « J'ai eu une mauvaise expérience avec un transporteur. » | « Racontez-moi. *(Écouter.)* Un transporteur exécute ; quand ça se passe mal, vous êtes seul au guichet réclamations. Nous sommes commissionnaire : obligation de résultat écrite, un seul responsable de bout en bout, et c'est nous qui menons les recours. » (annexe Y, fiche 10) |
-| O-9 | « Le vin va cuire dans le camion en été. » | « Vrai sujet : le transport standard n'est pas réfrigéré et l'altération thermique n'est pas couverte par notre assurance. D'où le départ différé : vous vendez en août, le colis part quand les températures redeviennent sûres. Vos clients l'acceptent très bien ("summer storage"). » |
-| O-10 | « 21 jours pour les USA, c'est long. » | « C'est le délai du groupage (~21 jours ouvrables estimés hors douane, environ un mois), qui permet le DDP tout réglé à la commande et le meilleur tarif. Votre client rentre de vacances : environ un mois après son retour, c'est parfait. Pressé ? Le direct ~5 jours existe pour 18 États et DC. » (annexe Y, fiche 3) |
-| O-11 | « Qu'est-ce qui me garantit que vous existerez dans 2 ans ? » | « Commissionnaire immatriculé (CE 761901191), en activité depuis 2019, ×4,7 de CA en quatre ans, une filiale aux États-Unis, des partenariats contractuels avec les grands réseaux express. Et aucun risque financier pour vous : sans abonnement ni minimum, paiement à la commande, aucun encours. » |
-| O-12 | « On a déjà notre solution / notre transporteur. » | « Je ne vous demande pas de changer, mais de comparer sur UN envoi. Vos envois USA sont-ils en DDP, taxes réglées à la commande ? Votre assurance couvre-t-elle la valeur réelle ? Qui gère le certificat CIVC et les claims ? Si une réponse est floue, un essai n'engage à rien. » |
-| O-13 | « Mes clients emportent dans leurs valises. » | « À 2-3 bouteilles, oui. Combien vous en auraient pris 12 si c'était livrable ? Le service capture ce que la valise laisse sur la table, et évite la franchise douanière dépassée. » |
-| O-14 | « Je n'ai pas le temps de m'occuper de ça. » | « Votre part : saisir la commande (3 minutes, ou un formulaire email) et remettre le carton au transporteur. Tout le reste (documents, douane, suivi, SAV, litiges), c'est nous. Vos saisonniers sont formés en 30 minutes. » (annexe Y, fiche 16) |
+## Politique
 
-## Habitudes, produit et réglementation, process et paiement (O-15 → O-26)
+- Vins et spiritueux européens taxés à 15 % aux États-Unis depuis le 7 août 2025 (FEVS, communiqué du 01/08/2025, S20). Conséquence : aucun taux ne se cite comme acquis, le simulateur applique le barème du jour (annexe A, fiche 5).
+- Arrêt de la Cour suprême du 20/02/2026 annulant les droits fondés sur l'IEEPA, puis droit additionnel de 10 % dès le 24/02/2026 (Hillebrand Gori, note du 26/02/2026, S25). Conséquence : la volatilité douanière plaide pour le DDP « tout réglé à la commande ».
+- Exports vers les États-Unis en recul de 21 % en 2025, à environ 3 Md€, mais toujours premier marché (FEVS, bilan 2025). Conséquence : les USA restent le scénario prioritaire, jamais l'unique ; ouvrir UK, Europe et Japon.
 
-| # | Objection | Réponse (clarification puis preuve) |
-|---|---|---|
-| O-15 | « Mon équipe ne parle pas anglais / n'est pas à l'aise avec l'informatique. » | « L'order form papier existe en anglais, votre client le remplit lui-même avec sa CB ; la saisie peut passer par formulaire email ; suivi et SAV, c'est notre équipe qui écrit à votre client, en anglais. » |
-| O-16 | « Je préfère que le client commande sur mon e-shop. » | « Compatible : plusieurs adhérents connectent leur boutique par l'API, la commande nous est notifiée et déclenche l'expédition. Planet Aura devient une option de livraison de votre site (exemples au chap. 04). » |
-| O-17 | « Vous livrez [État américain X] ? » | « Je vérifie sur la carte plutôt que de répondre de tête : quasi-totalité des États en groupage, 18 États et DC en direct ; dans les 5 États à codes postaux limités, vendez, nous prenons le relais. Les vrais exclus sont six États pour le vin, avec une liste distincte pour les spiritueux : je vérifie la bonne carte. » (annexe Y, fiche 3 ; annexe L) |
-| O-18 | « Mon client veut 60 bouteilles pour les USA. » | « La limite est de 36 par personne et par envoi, pas par client : au-delà, plusieurs envois ou des destinataires distincts et réels, chacun recevant ses bouteilles. Aucune limite de vente. » (annexe Y, fiche 3) |
-| O-19 | « Le Canada ? On m'a dit que c'était impossible. » | « Encadré, oui : Alberta, Colombie-Britannique, Ontario, Québec en DAP, 45 L par personne sur 90 jours, un POA FedEx à faire signer par votre client, le ticket de caisse, les accises réglées au liquor board à l'arrivée. On briefe votre client à l'avance. » (annexe Y, fiche 4) |
-| O-20 | « Je vends aussi du whisky / de la fine à plus de 21°. » | « Depuis 2026, spiritueux B2C vers les USA en groupage DDP : 6 litres par personne et par envoi, taxes estimées 10,3 % + 3 €/bouteille. Hors USA, pas de solution spiritueux à ce jour. » (annexe Y, fiche 6) |
-| O-21 | « Mes bouteilles sont en caisse bois, c'est mon image. » | « En colis express, la caisse bois est interdite (CGS art. 6) et fait perdre l'assurance : on reconditionne en carton homologué, la caisse voyageant à plat dans le colis ; en grosse expédition, caisse bois sur palette, sur devis. Votre image arrive intacte. » |
-| O-22 | « Ce POA avec numéro de sécurité sociale, mes clients vont refuser. » | « Exigence de la douane américaine dès 2 100 $ de valeur déclarée, pas de nous : email automatique, formulaire court, vos clients connaissent le mécanisme. Préparé en amont, le POA est une formalité normale, pas un obstacle. » (annexe Y, fiche 4) |
-| O-23 | « Je ne veux pas avancer l'argent du transport. » | « Vous n'avancez rien : votre client paie le transport au comptoir, avec son vin, et vous nous le réglez ensuite par prélèvement SEPA, sans avance de trésorerie. Si vous préférez ne rien encaisser, il règle directement par CB, order form ou lien de paiement. » |
-| O-24 | « Et si mon client se trompe d'adresse ou est absent ? » | « Cas prévus et tarifés : modification d'adresse 9 € (18 € aux USA), nouvelle date possible, retour après tentatives à la charge de celui qui est à l'origine de l'échec. Notre équipe contacte le destinataire en direct. » |
-| O-25 | « Vos tarifs vont augmenter l'an prochain ? » | « Valables pour l'année civile, publiés sur Planet'Connect et révisés chaque année (CGS art. 7.1) : vous re-signez en connaissance de cause. En cours d'année, seuls barèmes douaniers, taxes locales ou coût du transport international peuvent les faire bouger. » |
-| O-26 | « Pourquoi signer maintenant ? » | « La valeur est saisonnière : chaque semaine sans solution, des ventes perdues définitivement. Sans abonnement ni minimum, la mise en route tient en une semaine (signature, cartons, formation caveau) : signer aujourd'hui, c'est être prêt pour [la saison / Noël US]. » |
+## Économique
 
-> 📌 **À RETENIR :** L'ordre suit l'expérience terrain ; il sera hiérarchisé sur les motifs de perte CRM à la version de novembre 2026 (chap. 18). Les cinq plus fréquentes (O-1, O-6, O-9, O-12, O-14) forment le top 5 du chap. 13, avec leur preuve unique : celles-là s'apprennent par cœur, les vingt et une autres se préparent ici, avant chaque rendez-vous, selon le persona en face.
+- 14,3 Md€ d'exports français de vins et spiritueux en 2025 (−7,9 %), après 15,6 Md€ en 2024, 3e excédent commercial de la France (FEVS, bilan 2025). Conséquence : le marché se contracte en valeur, pas le besoin d'une expédition fiable.
+- Le monde boit moins, mais mieux : 208 Mhl en 2025 (−2,7 %), prix moyen du vin exporté à 3,56 €/l, historiquement élevé (OIV, 2026). Conséquence : nous transportons de la valeur plus que du volume, là où l'obligation de résultat se vend.
+- 53 % du CA des wineries américaines par le caveau et le club, 68 % en vente directe (SVB 2026), à transposer avec prudence. Conséquence : la vente directe est le circuit le plus margé du vigneron, le réachat à distance la prolonge.
+
+## Socioculturel
+
+- 12 M d'œnotouristes en 2023 (+20 % depuis 2016), dont 5,4 M d'étrangers (Atout France). Conséquence : le caveau devient un canal international ; le service transforme 2 bouteilles « souvenir » en commande de 12 ou 36.
+- Une réservation au domaine génère 207 €, dont 60 % d'achat de vin (Winalist, données 2025). Conséquence : le visiteur reparti les mains vides est une vente manquée que l'expédition récupère (annexe A, fiche 9).
+- 51 % des Français regardent presque toujours les labels environnementaux avant d'acheter (SOWINE/Dynata, 2025). Conséquence : la sensibilité carbone existe, mais la preuve passe avant le storytelling.
+
+## Technologique
+
+- 39 % des 18-65 ans achètent du vin en ligne, +5 points en un an (SOWINE/Dynata, 2026). Conséquence : l'expédition doit se brancher sur l'e-shop ou la caisse : Planet'Connect et son API gratuite (annexe A, fiche 11).
+- Plateformes, API, e-shop et caisse se généralisent dans les domaines (chap. 01, PESTEL 2026). Conséquence : demander « où manquez-vous de visibilité ? » et démontrer sur le compte démo.
+- Trimaran-cargo VELA : 67 m, 600 palettes EU, transatlantique en moins de 15 jours, annoncé pour 2027 avec DHL Global Forwarding (VELA, CP du 22/06/2026, S09). Conséquence : une option au conditionnel, jamais au catalogue ni sans validation direction (annexe A, fiche 14).
+
+## Environnemental
+
+- Scope 3, EU ETS, attentes RSE : la donnée carbone est demandée au producteur (chap. 01, PESTEL 2026). Conséquence : poser « quelle donnée carbone vous est demandée ? » et répondre par une méthode attribuée.
+- L'ACV Carbone 4 citée par VELA annonce jusqu'à −90 % de CO2 par rapport au fret maritime conteneurisé (VELA, CP du 22/06/2026, S09). Conséquence : seule allégation autorisée, mot pour mot et attribuée (annexe A, fiche 14).
+- VELA annonce parmi ses clients des grands crus, des maisons de Champagne et de Cognac et un commissionnaire spécialiste vins (S09). Conséquence : le fret à faibles émissions s'installe dans la filière premium ; l'option reste conditionnelle, jamais exclusive.
+
+## Légal
+
+- Le commissionnaire agit en son nom propre et répond de l'arrivée, des avaries et des pertes (Code de commerce, art. L132-1 à L132-9, S23). Conséquence : notre obligation de résultat est un statut légal, pas un slogan (annexe A, fiche 10).
+- Three-tier system et accises fédérales, environ 1,07 $ par gallon de vin contre 13,50 $ par proof-gallon de spiritueux (TTB, S07) ; POA dès 2 100 $, 36 bouteilles par personne et par envoi (annexe A, fiches 3 et 4). Conséquence : cette complexité est notre barrière à l'entrée, à clarifier dès la qualification.
+- Documents DA et EMCS, capsules représentatives de droits (DGDDI, S11) ; certificat d'origine du Comité Champagne obligatoire hors UE (CIVC, S10). Conséquence : la checklist conformité (annexe O) et le service Champagne (annexe A, fiche 7) lèvent ces frictions.
+- Prospection B2B : message lié à la fonction, information préalable, opposition simple et gratuite (CNIL, 10/06/2026, S21) ; pixel de suivi marketing soumis à consentement (CNIL, recommandation du 12/03/2026, S22). Conséquence : nos séquences suivent ce cadre, les pixels s'évaluent séparément (annexe O).
+
+> 📌 **À RETENIR :** Les lignes « Politique » et « Légal » sont des freins pour le producteur et notre raison d'exister ; « Économique » et « Socioculturel » disent que le vin qui voyage garde son prix et que le caveau devient un canal international. Un signal de marché ne vaut que s'il change la conversation avec le prospect.
