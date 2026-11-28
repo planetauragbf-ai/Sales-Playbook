@@ -7,6 +7,7 @@
 | Planet'Connect (plateforme adhérents & admin) | app.planet-aura.com |
 | Demande d'adhésion en ligne (formulaire prospect → adhérent) | app.planet-aura.com/demande_adhesion.php |
 | Espace documents Planet'Connect (documentation officielle à jour) | app.planet-aura.com/document/ |
+| Vidéo « Le parcours adhérent » (de l'adhésion au premier envoi) | canva.com/design/DAHbLzkDCy4/9VxBpIBLXCQnGWy773EJOw/watch |
 | Site public & avis Google | planet-aura.com |
 | Pack adhérent 2026 complet (dossier officiel) | drive.google.com/drive/folders/1NvrGALc4EUiJn_UAGs5pAc2XlSsGO78C |
 | Conditions Générales de Services 2026 (annexe L) | drive.google.com/file/d/1udHs7oESvTWcF7LOY9Ra9vwpnDoykchT |

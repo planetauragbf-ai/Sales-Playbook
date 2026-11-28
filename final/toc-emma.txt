@@ -4401,14 +4401,14 @@ Le répertoire des ressources
  /expeditions-grand-export,                                                planet-aura.com            Emma · validé
                                           tous, découverte
  /simulateur-de-couts, /faq
+                                          « Comment ça se passe ?
+                                                                           Existant · lien en
+ Vidéo « Le parcours adhérent »           » · post-RDV, nurture,                                      Emma
+                                                                           annexe X, p. 151
+                                          formation caveau
                                           « Montrez-moi » ·                                           Emma + Halt
  Vidéo démo Planet'Connect (3 min)        évaluateurs, post-RDV,           À créer                    Solutions · à
                                           nurture                                                     créer
-                                          Cas d'usage + checklist
- One-pager par ICP (domaine,                                                                          Emma + Adam ·
-                                          par cible · curieux →            À créer
- Champagne, caviste, distillerie)                                                                     chantier M1
-                                          évaluateur
 
 
 
@@ -4420,6 +4420,11 @@ PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX    
                                                   Usage · problématique ·                                          Responsable ·
  Ressource                                                                             Emplacement
                                                   cible et moment                                                  statut
+                                                  Cas d'usage + checklist
+ One-pager par ICP (domaine,                                                                                       Emma + Adam ·
+                                                  par cible · curieux →                À créer
+ Champagne, caviste, distillerie)                                                                                  chantier M1
+                                                  évaluateur
  2-3 études de cas chiffrées                      Preuve autorisée par                 À créer (programme
                                                                                                                    Adam · à créer
  autorisées + témoignages écrits                  segment · proposition                témoignages)
@@ -4690,8 +4695,9 @@ moment de vérité.
 
 
 Le parcours d'onboarding adhérent (J0 → J30)
-La ligne J+5 est le contenu de référence de la formation caveau ; cible d'activation (≥ 70 %) et parade «
-pas le temps » : annexe A, p. 78, fiche 16.
+La vidéo « Le parcours adhérent » (lien en annexe X, p. 151) s'envoie dès la signature, avant la formation
+caveau. La ligne J+5 est le contenu de référence de la formation caveau ; cible d'activation (≥ 70 %) et
+parade « pas le temps » : annexe A, p. 78, fiche 16.
  Jour         Action                                                                                       Responsable
               Signature électronique de la documentation 2026 (CGS + grilles) + mandat SEPA si             Adhérent +
  J0
@@ -4735,7 +4741,6 @@ Rituels de suivi, moments de vérité, croissance du compte
  Certificat CIVC géré                         Adhérent champagne qui fait encore ses demandes
  USA direct                                   Clients pressés, cadeaux, États direct-only
  Réachat client final                         Fichier clients export constitué, campagne avant mi-novembre
-
 
 
 
@@ -6522,7 +6527,8 @@ Modèle de compte-rendu de RDV (CRM)
 
 Documents officiels à envoyer (pack adhérent 2026)
 Source unique des fichiers : l'espace documents Planet'Connect (app.planet-aura.com/document/) ;
-l'adhésion se demande en ligne sur app.planet-aura.com/demande_adhesion.php.
+l'adhésion se demande en ligne sur app.planet-aura.com/demande_adhesion.php ; la vidéo « Le
+parcours adhérent » (annexe X, p. 151) accompagne l'envoi du pack.
 Le pack de bienvenue réunit les six documents officiels 2026 de l'annexe M, p. 130 (usage,
 emplacement Drive, moment d'envoi et règles de diffusion), les CGS 2026 signées électroniquement
 (synthèse et texte en annexe L, p. 127) et le manuel utilisateur adhérent (annexe T, p. 144).
@@ -6560,9 +6566,7 @@ LE COMPTE FICTIF ET SON SIGNAL
  Compte
                   étranger récurrent, cuvée à valeur, décideuse accessible)
  Contact          Claire, gérante (décideuse et utilisatrice caveau)
- Clientèle
-                  ~2 000 visiteurs étrangers par an, pic estival
- étrangère
+
 
 
 PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                        88
@@ -6571,6 +6575,9 @@ PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX    
 
 
  Élément          Donnée
+ Clientèle
+                  ~2 000 visiteurs étrangers par an, pic estival
+ étrangère
  Signal           Lancement de la cuvée « Les Restanques » + présence annoncée au salon des Vignerons
  déclencheur      Indépendants
                   Compte P1 qualifié (score PA-FIT ≥ 75, base légale vérifiée, pas d'opportunité ouverte) → ajouté à
@@ -6648,9 +6655,6 @@ dans votre semaine ? »
 J11 · APPEL 2 : OBJECTION ET TIMING (+ MESSAGE VOCAL)
 Accroche : « Bonjour Claire, Adam de Planet Aura. Je vous ai écrit au sujet de vos visiteurs étrangers.
 Vous avez 30 secondes ? »
-
-
-
 PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                                 89
 ANNEXE B · FICHE RÉFLEXE COMPTOIR, CHECKLISTS ET MODÈLES          SALES PLAYBOOK 2026 · INTERNE · ↩SOMMAIRE
 
@@ -9830,68 +9834,70 @@ ANNEXES · DOCUMENTS COMPLÉMENTAIRES
 
 
 
-Annexe X                                                  Liens utiles
+Annexe X                                                   Liens utiles
 L'index de tous les documents et ressources du playbook : chaque document officiel
 a son annexe, chaque lien est permanent. Ne jamais envoyer un document non listé
 ici sans validation.
 
-↩ CITÉE DANS LE TEXTE : chap. 04 · chap. 15 · annexe L · annexe M · annexe V
+↩ CITÉE DANS LE TEXTE : chap. 04 · chap. 14 · chap. 15 · chap. 16 · annexe B · annexe L · annexe M · annexe V
 
 
- Ressource                                             Où la trouver
+ Ressource                                              Où la trouver
  Planet'Connect (plateforme adhérents &
-                                                       app.planet-aura.com
+                                                        app.planet-aura.com
  admin)
  Demande d'adhésion en ligne (formulaire
-                                                       app.planet-aura.com/demande_adhesion.php
+                                                        app.planet-aura.com/demande_adhesion.php
  prospect → adhérent)
  Espace documents Planet'Connect
-                                                       app.planet-aura.com/document/
+                                                        app.planet-aura.com/document/
  (documentation officielle à jour)
- Site public & avis Google                             planet-aura.com
- Pack adhérent 2026 complet (dossier                   drive.google.com/drive/folders/
- officiel)                                             1NvrGALc4EUiJn_UAGs5pAc2XlSsGO78C
- Conditions Générales de Services 2026                 drive.google.com/file/d/
- (annexe L, p. 127)                                    1udHs7oESvTWcF7LOY9Ra9vwpnDoykchT
+ Vidéo « Le parcours adhérent » (de                     canva.com/design/
+ l'adhésion au premier envoi)                           DAHbLzkDCy4/9VxBpIBLXCQnGWy773EJOw/watch
+ Site public & avis Google                              planet-aura.com
+ Pack adhérent 2026 complet (dossier                    drive.google.com/drive/folders/
+ officiel)                                              1NvrGALc4EUiJn_UAGs5pAc2XlSsGO78C
+ Conditions Générales de Services 2026                  drive.google.com/file/d/
+ (annexe L, p. 127)                                     1udHs7oESvTWcF7LOY9Ra9vwpnDoykchT
  Grille tarifaire shipping 2026 (annexe H, p.
-                                                       drive.google.com/file/d/19LkZlRSpZX0iz0kbDwBXIe08KyQufqob
+                                                        drive.google.com/file/d/19LkZlRSpZX0iz0kbDwBXIe08KyQufqob
  119)
  Grille stockage & picking 2026 (annexe I, p.
-                                                       drive.google.com/file/d/1xFTEfOtT9wgRahi2azwqoLtnTuAurzXa
+                                                        drive.google.com/file/d/1xFTEfOtT9wgRahi2azwqoLtnTuAurzXa
  122)
- Order Form 2026 (annexe J, p. 125)                    drive.google.com/file/d/1Lx_P4hkVv7ydqC7kD9EkdLQ57Xt_u1dc
+ Order Form 2026 (annexe J, p. 125)                     drive.google.com/file/d/1Lx_P4hkVv7ydqC7kD9EkdLQ57Xt_u1dc
  Mandat de prélèvement SEPA (annexe K, p.
-                                                       drive.google.com/file/d/1ofdzYYs_NLZYnLLfVKxhi5J-x6xY-T3T
+                                                        drive.google.com/file/d/1ofdzYYs_NLZYnLLfVKxhi5J-x6xY-T3T
  126)
  Mode d'emploi Planet'Connect, 37 pages
-                                                       drive.google.com/file/d/1EZhHDdzdbYrLIBJaDj_mLAG9wwJpTjb6
+                                                        drive.google.com/file/d/1EZhHDdzdbYrLIBJaDj_mLAG9wwJpTjb6
  (annexe S, p. 142)
- Vidéo de démonstration Planet'Stock                   canva.com/design/DAHZI7tHQ3g/xozDtKghg1pVSv3hlOsMuA/
- (annexe V, p. 147)                                    watch
-                                                       drive.google.com/file/d/1LDVgBTtuW9ZPWJ-
+ Vidéo de démonstration Planet'Stock                    canva.com/design/DAHZI7tHQ3g/xozDtKghg1pVSv3hlOsMuA/
+ (annexe V, p. 147)                                     watch
+                                                        drive.google.com/file/d/1LDVgBTtuW9ZPWJ-
  Manuel utilisateur 2026 (annexe T, p. 144)
-                                                       c35HWxNaPyEMxPbUY
+                                                        c35HWxNaPyEMxPbUY
  Formulaire de shipping par email, tableur
-                                                       drive.google.com/file/d/1qseseA4vCgayD5FIv9_gtVXsOy-CBLZR
+                                                        drive.google.com/file/d/1qseseA4vCgayD5FIv9_gtVXsOy-CBLZR
  (annexe U, p. 145)
  Codes postaux desservis par État : RI, OK,
-                                                       Liens directs en annexe P, p. 137
+                                                        Liens directs en annexe P, p. 137
  NJ, IL, DE (annexe P, p. 137)
  Procédures internes (sinistres, cotations, UE
-                                                       Drive interne → Nouveaux process 2026
+                                                        Drive interne → Nouveaux process 2026
  & pays tiers, USA, first/last miles)
  Matrice de compétences « Missions Planet
-                                                       Drive interne → Nouveaux process 2026 → Informations internes
+                                                        Drive interne → Nouveaux process 2026 → Informations internes
  Aura »
- Boutiques adhérentes connectées à l'API               terre-mistral.com · shop.beaupre.fr · domaine-pieracci.com/wine-
- (démonstrations en rendez-vous)                       shipping · dynamiccellars.com · domainenais.fr/boutique
- Suivi des sinistres & dashboards admin                Planet'Connect → Administration (accès direction/exploitation)
- Retours et corrections sur ce playbook                emma@planet-aura.com
+ Boutiques adhérentes connectées à l'API                terre-mistral.com · shop.beaupre.fr · domaine-pieracci.com/wine-
+ (démonstrations en rendez-vous)                        shipping · dynamiccellars.com · domainenais.fr/boutique
+ Suivi des sinistres & dashboards admin                 Planet'Connect → Administration (accès direction/exploitation)
+ Retours et corrections sur ce playbook                 emma@planet-aura.com
 
 
 
 
-PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                              151
+PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                               151
 ANNEXE Y · TRANSPARENCE IA : MÉTHODE ET PRINCIPAUX PROMPTS            SALES PLAYBOOK 2026 · INTERNE · ↩SOMMAIRE
 
 

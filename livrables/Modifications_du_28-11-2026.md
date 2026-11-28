@@ -58,7 +58,7 @@ Les renvois « annexe Y, fiche n » deviennent « annexe A, p. 78, fiche n ». P
 
 - Chapitre 02, carte d'identité : la photo du site est remplacée par la photo réelle du bâtiment du 185 avenue de Roquecourbe avec la nouvelle enseigne (recadrée en bandeau, même format que l'ancienne).
 - Annexe X (liens utiles) : deux lignes ajoutées, le formulaire de demande d'adhésion en ligne (app.planet-aura.com/demande_adhesion.php) et l'espace documents Planet'Connect (app.planet-aura.com/document/). Le formulaire est aussi cité à l'étape « Proposition » du chapitre 11 et dans le pack adhérent de l'annexe B ; l'espace documents est cité en tête des six documents officiels (annexe M) et dans l'annexe B.
-- Le lien vidéo Canva n'est pas ajouté : son contenu n'a pas pu être vérifié (page inaccessible hors navigateur connecté). Dites ce qu'elle montre et où la placer.
+- Vidéo « Le parcours adhérent » (Canva) : ajoutée aux liens utiles (annexe X), au répertoire des ressources du chapitre 14 (ressource existante, usage post-RDV, nurture, formation caveau), à l'onboarding du chapitre 16 (envoi dès la signature, avant la formation caveau) et au pack adhérent de l'annexe B.
 
 ## « Guichet unique » retiré
 
