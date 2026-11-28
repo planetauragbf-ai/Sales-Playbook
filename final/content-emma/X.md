@@ -1,8 +1,8 @@
 # Annexe X · Sources de la recherche : enquêtes, entretiens et données
 
-*Les pièces que le lecteur ne peut pas consulter ailleurs : trois questionnaires et leurs résultats agrégés, le guide des entretiens VELA, la méthode de validation des personas et deux captures des tableaux de bord cités dans le playbook.*
+*Les pièces que le lecteur ne peut pas consulter ailleurs : deux questionnaires et leurs résultats agrégés, le guide des entretiens VELA et la méthode de validation des personas.*
 
-Les chiffres d'enquête des chap. 04, 07 et 17 et des annexes A et C reposent sur des sources internes que le jury ne peut pas ouvrir : formulaires Google Forms et fichiers de réponses de Planet Aura (Drive), étude de marché Bloc 1 (référence complète en X.4), back-office Planet'Connect. Elles sont reproduites ici sous forme anonymisée : rien qui permette de reconnaître un répondant, réponses ouvertes résumées par thème (seules les annexes A et C citent nommément quelques adhérents répondants, ce que permet la diffusion strictement interne de ce document). Les questions sont reprises mot pour mot des en-têtes des fichiers de réponses, le type de réponse est déduit des réponses enregistrées ; les pourcentages portent sur le nombre de répondants, une question à choix multiples pouvant dépasser 100 %. Tous les résultats de X.1 à X.3 ont été recalculés en octobre 2026 à partir des fichiers de réponses d'origine, d'où les écarts avec l'étude Bloc 1 signalés en X.2. Le projet VELA, objet de X.2 à X.4, reste en développement et se présente au conditionnel (annexe Y, fiche 14).
+Les chiffres d'enquête des chap. 04, 07 et 17 et des annexes A et C reposent sur des sources internes que le jury ne peut pas ouvrir : formulaires Google Forms et fichiers de réponses de Planet Aura (Drive), étude de marché Bloc 1 (référence complète en X.3) ; les chiffres d'activité des tableaux de bord Planet'Connect ont leur table officielle en annexe C. Les enquêtes sont reproduites ici sous forme anonymisée : rien qui permette de reconnaître un répondant, réponses ouvertes résumées par thème (seules les annexes A et C citent nommément quelques adhérents répondants, ce que permet la diffusion strictement interne de ce document). Les questions sont reprises mot pour mot des en-têtes des fichiers de réponses, le type de réponse est déduit des réponses enregistrées ; les pourcentages portent sur le nombre de répondants, une question à choix multiples pouvant dépasser 100 %. Tous les résultats de X.1 et X.2 ont été recalculés en octobre 2026 à partir des fichiers de réponses d'origine, d'où les écarts avec l'étude Bloc 1 signalés en X.2 ; la troisième enquête de 2025, menée auprès de 4 prospects sur le voilier-cargo, n'est pas reproduite (échantillon indicatif, sans valeur statistique). Le projet VELA, objet de X.2 et X.3, reste en développement et se présente au conditionnel (annexe Y, fiche 14).
 
 > **REPÈRE :** Ces enquêtes sont des études internes documentées : preuve de **niveau 3** dans la hiérarchie de l'annexe C. Leur règle de citation (base et date : « 23 adhérents, janv.-févr. 2025 » ; avis Google public préféré dans une proposition écrite) y est fixée.
 
@@ -69,7 +69,7 @@ Réponses ouvertes (Q9, Q13 à Q18), en nombre de répondants sur 23. **Points f
 |---|---|
 | Outil | Google Forms « Questionnaire (Clients actuels) : Évolution vers un transport écologique avec Planet Aura » (créé le 19/03/2025), 17 questions hors identification |
 | Canal | E-mailing aux clients actifs à partir du 26/03/2025 (taux d'ouverture 59 %, selon l'étude Bloc 1) |
-| Population sollicitée | 140 clients : les 160 clients actifs recensés par l'étude Bloc 1, moins les 20 « ambassadeurs » réservés aux entretiens (X.4) |
+| Population sollicitée | 140 clients : les 160 clients actifs recensés par l'étude Bloc 1, moins les 20 « ambassadeurs » réservés aux entretiens (X.3) |
 | Collecte | Du 26/03/2025 au 03/06/2025 : 17 réponses du 26/03 au 13/04, 3 réponses les 2 et 3/06 |
 | Répondants · taux | 20 répondants, soit un taux de réponse de 14 % |
 
@@ -93,45 +93,11 @@ Réponses ouvertes (Q9, Q13 à Q18), en nombre de répondants sur 23. **Points f
 | Q16 Seriez-vous prêt à mutualiser vos expéditions avec d'autres producteurs pour réduire les coûts ? | Oui 12 (60 %), à étudier selon les conditions 5 (25 %), non 3 (15 %) |
 | Q17 Seriez-vous volontaire pour participer à un projet pilote de Planet Aura autour du transport par voilier cargo ? | Oui, à recontacter 4 (20 %) ; potentiellement, selon les détails 12 (60 %) ; non 4 (20 %) |
 
-*Lecture : choix unique sauf mention. La limite « 2 réponses maximum » n'était pas bloquante (jusqu'à 7 forces cochées), d'où des totaux supérieurs à 200 % en Q5 (300 %) et Q13 (210 %). Le questionnaire clients ne comportait pas de question sur le délai acceptable : le « délai ≤ 4 semaines » du chap. 04 vient des seuls prospects (X.3).*
+*Lecture : choix unique sauf mention. La limite « 2 réponses maximum » n'était pas bloquante (jusqu'à 7 forces cochées), d'où des totaux supérieurs à 200 % en Q5 (300 %) et Q13 (210 %). Le questionnaire clients ne comportait pas de question sur le délai acceptable : le « délai ≤ 4 semaines » du chap. 04 vient des seuls prospects de l'enquête voilier-cargo 2025 (4 répondants, échantillon indicatif).*
 
 > ⚠️ **LE POINT DE VIGILANCE :** L'étude de marché Bloc 1 (2025) présentait cette enquête avec 40 réponses et 70 % d'intérêt. Le recalcul ligne par ligne du fichier de réponses horodaté donne **20 réponses (26/03-03/06/2025) et 60 % d'intérêt** : ce sont les chiffres retenus par le playbook.
 
-## X.3 Enquête « voilier-cargo » auprès des prospects (2025, échantillon indicatif)
-
-| Fiche technique | Détail |
-|---|---|
-| Outil | Google Forms « Questionnaire prospect : Étude sur l'intérêt pour le transport écologique par voilier cargo » (créé le 19/03/2025), 18 questions hors identification |
-| Canal | Lien e-mail adressé aux prospects (publipostage « Vela » du 26/03 au 04/04/2025) |
-| Collecte | 1 réponse le 28/03/2025, 3 réponses le 02/06/2025 |
-| Répondants · taux | 4 répondants, dont 1 client ayant aussi répondu à X.2 : échantillon indicatif, sans valeur statistique ; taux de réponse non calculable |
-
-*Lecture : choix unique sauf mention ; avec n = 4, résultats en effectifs, sans pourcentage ni verbatim.*
-
-| Question (libellé du formulaire) | Réponses (n = 4) |
-|---|---|
-| Q1 Quelle est la nature de votre activité principale ? | Négociant 2, producteur de vin/champagne 1, entreprise (autre activité) 1 |
-| Q2 Quelle est la taille de votre structure ? | 6 à 20 salariés 3, 51 salariés et plus 1 |
-| Q3 Quelles sont vos principales zones d'exportation ? (plusieurs réponses possibles) *(cases à cocher)* | Europe 4, États-Unis 1 |
-| Q4 Quels modes de transport utilisez-vous principalement pour l'exportation ? *(cases à cocher)* | Routier 2, maritime (conteneurs) 2, aérien 1 |
-| Q5 Quelle est la fréquence de vos expéditions à l'export ? | 2 à 5 fois par mois 2, toutes les semaines 2 |
-| Q6 Par qui [sic] faites-vous appel pour l'organisation logistique ? | Commissionnaire de transport 2, transporteur direct 2 |
-| Q7 Votre entreprise est-elle engagée dans une démarche RSE ? (définition de la RSE rappelée sous la question) | Oui 2, en cours de réflexion 2 |
-| Q8 Vos produits bénéficient-ils d'un ou plusieurs labels environnementaux ? *(oui / non)* | Oui 2, non 2 |
-| Q9 Dans quelle mesure vos clients (importateurs, consommateurs) expriment-ils une attente en matière de transport durable ? | Modérément 2, faiblement 1, ne sait pas 1 |
-| Q10 Connaissiez-vous le transport par voilier cargo avant ce questionnaire ? *(oui / non)* | Oui 2, non 2 |
-| Q11 Seriez-vous intéressé(e) par une offre de transport de vos vins par voilier cargo (faible empreinte carbone) ? | Oui, tout à fait 2 ; oui, pourquoi pas 2 |
-| Q12 À vos yeux, quels sont les avantages de ce type de transport ? (max. 2 choix) *(cases à cocher)* | Image de marque / storytelling 3, respect des valeurs environnementales 3, différenciation commerciale / marketing 2, réduction des émissions de CO2 2 |
-| Q13 Quels seraient les inconvénients majeurs selon vous ? (max. 2 choix) *(cases à cocher)* | Coût plus élevé 3, délai de livraison trop long 2, incertitude sur la fiabilité 1 |
-| Q14 Quel surcoût maximum seriez-vous prêt à accepter pour une expédition en voilier cargo ? | Jusqu'à +10 % 3, aucun 1 |
-| Q15 Quelle fréquence d'utilisation imagineriez-vous pour ce type de transport ? | Plusieurs fois par an (série limitée / marché spécifique) 4 |
-| Q16 Quel délai de livraison maximum seriez-vous prêt à accepter pour ce type de transport ? | Jusqu'à 4 semaines 3, jusqu'à 2 semaines 1 |
-| Q17 Selon vous, le transport écologique peut-il être un argument commercial auprès de vos clients ? | Oui, clairement 3 ; oui, partiellement 1 |
-| Q18 Seriez-vous volontaire pour participer à un projet pilote de Planet Aura autour du transport par voilier cargo ? | Oui, à recontacter 2 ; potentiellement, selon les détails 1 ; non 1 |
-
-> **REPÈRE :** Les « contacts chauds » du chap. 04 additionnent les réponses « oui, à recontacter » des deux enquêtes : 4 clients (X.2) et 2 prospects (X.3), soit 6 réponses mais **5 contacts distincts**, un même répondant ayant rempli les deux questionnaires.
-
-## X.4 Entretiens et échanges
+## X.3 Entretiens et échanges
 
 ### Les entretiens semi-directifs VELA (2025)
 
@@ -164,16 +130,4 @@ Synthèse rédigée dans l'étude : un accueil favorable au principe (innovant, 
 
 ### La validation des personas : des échanges écrits, pas des entretiens
 
-Les portraits de l'annexe A (« Synthèse des échanges écrits 2024-2026 ») ne reposent sur **aucun entretien formel**. Ils consolident des échanges écrits réels de 2024 à 2026 (fils e-mail, demandes de devis, SAV, formations), les 47 réponses aux trois enquêtes X.1 à X.3 et des avis Google publics, croisés avec les contacts professionnels dont le rôle est connu (effectifs et méthode de l'étude de validation : annexe A). Les formulations reprises « dans les mots des intéressés » viennent de ces écrits et de ces avis. Des entretiens dédiés avec chaque persona sont prévus au T1 2027 (chap. 18).
-
-## X.5 Extraction des tableaux de bord Planet'Connect du 31/10/2026
-
-Extraction unique des tableaux de bord d'administration de Planet'Connect (Gestion, Commercial, Logistique) du 31/10/2026 : table officielle et source S14 en annexe C, statut de chaque chiffre en annexe Y, fiche 12. Ces écrans n'étant pas accessibles au lecteur, deux captures contrôlées complètent les vues du corps : ni nom d'adhérent ou de client final, ni e-mail, ni numéro d'expédition, ni adresse d'administration.
-
-### Assurance ad valorem souscrite, 31/10/2025 · 31/10/2026
-
-L'option est souscrite sur 88,9 % des expéditions en 12 mois glissants, pour un objectif ≥ 90 % (chap. 17) ; les conditions de l'option sont en annexe Y, fiche 1.
-
-### CA, shippings et bouteilles par mois, janvier-octobre 2026
-
-La saisonnalité 2026 : janvier-février sous 40 k€, montée de mars à juin, repli dès juillet et creux en août (103 k€), reprise en septembre et octobre ; pics de mai-juin (160-170 k€) et de septembre-octobre (plus de 200 k€, octobre record à 214 438 €), les plus hauts de l'historique (lecture commerciale au chap. 01, courbe pluriannuelle au chap. 02).
+Les portraits de l'annexe A (étude de validation et fiches personas) ne reposent sur **aucun entretien formel**. Ils consolident des échanges écrits réels de 2024 à 2026 (fils e-mail, demandes de devis, SAV, formations), les 47 réponses aux trois enquêtes de 2025 (X.1, X.2 et l'enquête voilier-cargo auprès des prospects, non reproduite) et des avis Google publics, croisés avec les contacts professionnels dont le rôle est connu (effectifs et méthode de l'étude de validation : annexe A). Les formulations reprises « dans les mots des intéressés » viennent de ces écrits et de ces avis. Des entretiens dédiés avec chaque persona sont prévus au T1 2027 (chap. 18).

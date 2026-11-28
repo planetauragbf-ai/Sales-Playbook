@@ -1042,7 +1042,7 @@ function tocChildren() {
   }));
   paras.push(new Paragraph({
     spacing: { after: 260 },
-    children: [new TextRun({ text: 'Consultation par besoin ou par étape du cycle commercial - chaque entrée est cliquable. Les annexes regroupent les outils réutilisables séparément.', italics: true, size: 18, color: GRAY, font: SERIF })]
+    children: [new TextRun({ text: 'Consultation par besoin ou par étape du cycle commercial : chaque entrée est cliquable. Les annexes regroupent les outils réutilisables séparément.', italics: true, size: 18, color: GRAY, font: SERIF })]
   }));
 
   // libellés raccourcis au sommaire pour éviter le folio orphelin en 2e ligne

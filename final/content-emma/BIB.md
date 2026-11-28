@@ -1,7 +1,5 @@
 # Bibliographie et sources
 
-*Toutes les références de la recherche documentaire, par catégorie puis par auteur : le code [Sxx] renvoie aux chiffres clés de l'annexe C ; enquêtes, entretiens et tableaux de bord sont reproduits en annexe X, la documentation officielle en annexes F à J et O à Q, les procédures internes [S15] résumées aux chap. 11 et 16. Outil de terrain, le glossaire est placé juste avant cette bibliographie.*
-
 ## Ouvrages
 
 - CHRISTENSEN Clayton M., HALL Taddy, DILLON Karen, DUNCAN David S. (2016). *Competing Against Luck: The Story of Innovation and Customer Choice* [ouvrage]. Harper Business, New York, 2016. Approche Jobs-to-be-Done des personas (chap. 07).
@@ -59,8 +57,8 @@
 
 - PLANET AURA (2025). *Questionnaire de satisfaction 2024* [enquête Google Forms auprès des adhérents, 23 répondants, du 22/01 au 14/02/2025]. Document interne, Castres. Questionnaire et résultats agrégés en annexe X.1.
 - PLANET AURA (2025). *Évolution vers un transport écologique avec Planet Aura* [enquête Google Forms auprès des clients, 20 répondants, du 26/03 au 03/06/2025]. Document interne, Castres. Annexe X.2.
-- PLANET AURA (2025). *Étude sur l'intérêt pour le transport écologique par voilier cargo* [enquête Google Forms auprès des prospects, 4 répondants, mars-juin 2025, échantillon indicatif]. Document interne, Castres. Annexe X.3.
-- PLANET AURA (2026). *Dashboards d'administration Planet'Connect (Gestion, Commercial, Logistique)* [extraction de données internes du 31/10/2026]. Planet'Connect, Castres, accès interne. Table officielle en annexe C, captures en annexe X.5. [S14]
+- PLANET AURA (2025). *Étude sur l'intérêt pour le transport écologique par voilier cargo* [enquête Google Forms auprès des prospects, 4 répondants, mars-juin 2025, échantillon indicatif]. Document interne, Castres.
+- PLANET AURA (2026). *Dashboards d'administration Planet'Connect (Gestion, Commercial, Logistique)* [extraction de données internes du 31/10/2026]. Planet'Connect, Castres, accès interne. Table officielle en annexe C. [S14]
 - PLANET AURA (2026). *Documentation officielle 2026* : conditions générales de services, grilles tarifaires shipping et stockage & picking, Order Form, mode d'emploi Planet'Connect et manuel utilisateur [documents contractuels et commerciaux]. Planet Aura, Castres. Annexes F à J et O à Q.
 - PLANET AURA (2026). *Procédures internes 2026* : gestion des sinistres transport, process cotation, process UE & pays tiers, process USA, matrice « Missions Planet Aura » [procédures écrites]. Drive interne, dossier « Nouveaux process 2026 », Castres. [S15]
-- SOARES BRITSCHGY Emma (2025). *Élaboration de la stratégie commerciale et marketing, partie 1 : étude de marché et intelligence économique* [livrable individuel, Bloc 1, document confidentiel, dont 10 entretiens semi-directifs VELA]. Euridis Business School, 2025. Guide d'entretien et synthèse repris en annexe X.4.
+- SOARES BRITSCHGY Emma (2025). *Élaboration de la stratégie commerciale et marketing, partie 1 : étude de marché et intelligence économique* [livrable individuel, Bloc 1, document confidentiel, dont 10 entretiens semi-directifs VELA]. Euridis Business School, 2025. Guide d'entretien et synthèse repris en annexe X.3.

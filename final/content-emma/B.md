@@ -1,5 +1,4 @@
 # Annexe B · Fiche réflexe comptoir, checklists et modèles
-*Tout ce qui se dégaine en 30 secondes : la fiche à plastifier pour le comptoir, les checklists du commercial et les modèles du pack adhérent 2026.*
 
 ## Fiche réflexe comptoir (à plastifier pour les adhérents)
 

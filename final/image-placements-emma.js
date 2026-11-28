@@ -123,10 +123,7 @@ module.exports['P'] = [
 ];
 
 // Annexe X : sources de la recherche : captures datées des tableaux de bord (sans donnée nominative)
-module.exports['X'] = [
-  { after: '^Assurance ad valorem souscrite', img: 'pics/dash_assurance.png', w: 260, caption: 'Assurance ad valorem souscrite sur 12 mois glissants : 88,9 % des expéditions (dashboard Planet\u2019Connect, 31/10/2026)' },
-  { after: '^CA, shippings et bouteilles', img: 'pics/dash_ca_graph.png', w: 470, caption: 'CA, shippings et bouteilles par mois, janvier-octobre 2026 (dashboard gestion Planet\u2019Connect, 31/10/2026)' },
-];
+module.exports['X'] = [];
 
 // Annexe J : CGS 2026 : texte intégral (document officiel, 10 pages)
 module.exports['J'] = (module.exports['J'] || []);

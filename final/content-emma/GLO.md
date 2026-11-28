@@ -60,7 +60,9 @@
 
 | Terme | Définition |
 |---|---|
+| **ACV** | Analyse du cycle de vie : évaluation des impacts environnementaux d'un produit ; seule l'ACV citée par VELA s'allègue, au conditionnel (annexe Y, fiche 14) |
 | **FEVS / OIV** | Fédération des Exportateurs de Vins & Spiritueux / Organisation Internationale de la Vigne et du Vin : nos sources marché (annexe C) |
+| **HVE** | Haute Valeur Environnementale : certification environnementale des exploitations agricoles (chap. 07) |
 | **Œnotourisme** | Tourisme des vignobles : le caveau devient un canal international (chap. 01) |
 | **Vedette / parité / bruit** | Les quatre statuts d'un argument : vedette (ouvrir et prouver), parité utile (rassurer), innovation (piloter), bruit (retirer) ; chap. 05 |
 
@@ -114,10 +116,13 @@
 | **Cost-to-serve** | Coût complet pour servir un client (transport, incidents, temps passé), à comparer à la valeur qu'il génère |
 | **CSAT** | Customer Satisfaction : note recueillie après chaque livraison (enquête automatique FR/EN après le statut LIVRÉ) |
 | **Forecast** | Prévision de CA qui suit l'étape de l'opportunité, jamais saisie à la main (chap. 17) |
+| **North Star** | L'indicateur unique de valeur créée pour l'adhérent, celui que tous les autres KPI doivent faire progresser (chap. 17) |
+| **OTIF** | On time, in full : part des livraisons complètes et à l'heure convenue, suivie par l'exploitation (chap. 17) |
 | **SLA** | Délai maximal convenu pour agir : répondre, relancer, transmettre (annexe Y, fiche 15) |
 | **Ticketing (à venir)** | Chaque sinistre deviendrait un ticket Planet'Connect ; en attendant, email et photos (annexe Y, fiche 2) |
 | **Tiers A/B/C** | Potentiel annuel d'envois : fixe le rythme de suivi, jamais la priorité (PA-FIT) ; chap. 06 |
 | **Win rate** | Part des propositions transformées en signatures ; le win/loss analyse ce qui a fait la différence (chap. 17) |
+| **YoY** | Year over year : comparaison avec la même période de l'année précédente (chap. 17) |
 
 ## FAQ express (réponses en une phrase)
 
