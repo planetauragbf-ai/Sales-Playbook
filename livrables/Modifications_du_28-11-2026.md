@@ -54,6 +54,12 @@ Nouvel ordre, par usage, du plus consulté au plus documentaire ; toutes les let
 
 Les renvois « annexe Y, fiche n » deviennent « annexe A, p. 78, fiche n ». Pagination inchangée.
 
+## Photo du site et liens Planet'Connect (28/11, troisième message)
+
+- Chapitre 02, carte d'identité : la photo du site est remplacée par la photo réelle du bâtiment du 185 avenue de Roquecourbe avec la nouvelle enseigne (recadrée en bandeau, même format que l'ancienne).
+- Annexe X (liens utiles) : deux lignes ajoutées, le formulaire de demande d'adhésion en ligne (app.planet-aura.com/demande_adhesion.php) et l'espace documents Planet'Connect (app.planet-aura.com/document/). Le formulaire est aussi cité à l'étape « Proposition » du chapitre 11 et dans le pack adhérent de l'annexe B ; l'espace documents est cité en tête des six documents officiels (annexe M) et dans l'annexe B.
+- Le lien vidéo Canva n'est pas ajouté : son contenu n'a pas pu être vérifié (page inaccessible hors navigateur connecté). Dites ce qu'elle montre et où la placer.
+
 ## « Guichet unique » retiré
 
 Validé le 28/11 : le résumé exécutif dit désormais « Un seul responsable, de bout en bout » ; la seule mention restante de « guichet unique » est celle de la liste des interdits (annexe Y, fiche 10).

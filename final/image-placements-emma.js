@@ -9,7 +9,7 @@ module.exports = {
     { after: '^Destinations demandées', img: 'pics/dash_pays.png', w: 320, caption: 'Répartition réelle des shippings par pays sur 12 mois : USA 64,3 %, France 18,7 %' },
   ],
   '02': [
-    { after: '^Carte d’identité|^Carte d.identité', img: 'pics/site_castres.png', w: 400, caption: 'Le site Planet Aura à Castres (Tarn) : bureaux et entrepôt en propre' },
+    { after: '^Carte d’identité|^Carte d.identité', img: 'pics/site_castres_2026.png', w: 400, caption: 'Le site Planet Aura, 185 avenue de Roquecourbe à Castres : bureaux et entrepôt, enseigne 2026' },
     { after: '^La filiale américaine', img: 'pics/ny_site.png', w: 282, caption: 'Planet Aura Inc., 95 Inip Dr, Inwood (New York)' },
     { after: '^Chiffres clés et trajectoire', img: 'pics/dash_histo_ca.png', w: 406, caption: 'Historique du CA mensuel 2021-2026, d’après le dashboard gestion Planet’Connect (31/10/2026)' },
     { after: '^Le triangle', img: 'diagrams/d01_triangle.png', w: 420, caption: 'Le triangle : le point de vente vend, Planet Aura expédie, le client final reçoit' },

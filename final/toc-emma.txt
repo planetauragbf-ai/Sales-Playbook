@@ -951,7 +951,7 @@ Carte d'identité
 
 
 
-                             Le site Planet Aura à Castres (Tarn) : bureaux et entrepôt en propre
+               Le site Planet Aura, 185 avenue de Roquecourbe à Castres : bureaux et entrepôt, enseigne 2026
 
  Élément                Détail
  Raison sociale         SARL Planet Aura, capital 1 000 €, créée le 6 mai 2019
@@ -983,6 +983,8 @@ LE TRIANGLE : L'ADHÉRENT, PLANET AURA, LE CLIENT FINAL
 
 
                         Le triangle : le point de vente vend, Planet Aura expédie, le client final reçoit
+
+
 
 PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                                        10
 02 · DIAGNOSTIC DE L'ENTREPRISE                                         SALES PLAYBOOK 2026 · INTERNE · ↩SOMMAIRE
@@ -3665,7 +3667,8 @@ Email de proposition sous 24 h :
  2. Documentation 2026 : CGS + grille shipping + grille stockage & picking si pertinent + manuel
      utilisateur + mode d'emploi Planet'Connect (pack adhérent 2026 : liste des pièces en annexe B, p.
      86, documents en annexe M, p. 130).
- 3. Lien de création/connexion Planet'Connect + procédure de signature électronique.
+ 3. Lien de demande d'adhésion en ligne (app.planet-aura.com/demande_adhesion.php) ou de
+     connexion Planet'Connect + procédure de signature électronique.
  4. Formulaire de mandat SEPA si le magasin paie.
  5. Deux créneaux de formation caveau.
 Compte rendu CRM sous 24 h : modèle champ par champ en annexe B. Relances : J+3 téléphone, J+7
@@ -3713,8 +3716,6 @@ Le détail des étapes 4 à 6 du pipeline (chap. 09), entre commercial et exploi
  d'action            MAP partagé : décision, responsable, livrable, échéance
  mutuel
  3 · Signature       Documentation signée : version, inclus/exclus, mode de paiement
-
-
 
 PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                      48
 11 · QUALIFICATION ET PROCESSUS DE VENTE                                 SALES PLAYBOOK 2026 · INTERNE · ↩SOMMAIRE
@@ -6520,6 +6521,8 @@ Modèle de compte-rendu de RDV (CRM)
 
 
 Documents officiels à envoyer (pack adhérent 2026)
+Source unique des fichiers : l'espace documents Planet'Connect (app.planet-aura.com/document/) ;
+l'adhésion se demande en ligne sur app.planet-aura.com/demande_adhesion.php.
 Le pack de bienvenue réunit les six documents officiels 2026 de l'annexe M, p. 130 (usage,
 emplacement Drive, moment d'envoi et règles de diffusion), les CGS 2026 signées électroniquement
 (synthèse et texte en annexe L, p. 127) et le manuel utilisateur adhérent (annexe T, p. 144).
@@ -6560,8 +6563,6 @@ LE COMPTE FICTIF ET SON SIGNAL
  Clientèle
                   ~2 000 visiteurs étrangers par an, pic estival
  étrangère
- Signal           Lancement de la cuvée « Les Restanques » + présence annoncée au salon des Vignerons
- déclencheur      Indépendants
 
 
 PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                        88
@@ -6570,6 +6571,8 @@ PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX    
 
 
  Élément          Donnée
+ Signal           Lancement de la cuvée « Les Restanques » + présence annoncée au salon des Vignerons
+ déclencheur      Indépendants
                   Compte P1 qualifié (score PA-FIT ≥ 75, base légale vérifiée, pas d'opportunité ouverte) → ajouté à
  Statut           la liste de cadence HubSpot, emails envoyés par Brevo, appels et LinkedIn créés en tâches
                   humaines
@@ -6645,8 +6648,6 @@ dans votre semaine ? »
 J11 · APPEL 2 : OBJECTION ET TIMING (+ MESSAGE VOCAL)
 Accroche : « Bonjour Claire, Adam de Planet Aura. Je vous ai écrit au sujet de vos visiteurs étrangers.
 Vous avez 30 secondes ? »
-Question · le frein : « Sur ces ventes au caveau, le principal frein est-il le temps au comptoir, la douane,
-le coût pour le client ou simplement le timing de votre saison ? »
 
 
 
@@ -6654,6 +6655,8 @@ PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX    
 ANNEXE B · FICHE RÉFLEXE COMPTOIR, CHECKLISTS ET MODÈLES          SALES PLAYBOOK 2026 · INTERNE · ↩SOMMAIRE
 
 
+Question · le frein : « Sur ces ventes au caveau, le principal frein est-il le temps au comptoir, la douane,
+le coût pour le client ou simplement le timing de votre saison ? »
 Proposition de créneau : « Si le sujet est réel, 25 minutes suffisent, et sinon, dites-le moi et je clos le
 dossier. Plutôt mardi matin ou jeudi après-midi ? »
 Si « ce n'est pas le moment » : « Je comprends, la saison approche. C'est précisément le moment où
@@ -8939,6 +8942,8 @@ l'administration encaisse, et la filiale new-yorkaise porte les licences améric
 délégation détaillées (qui décide quoi, quand escalader) sont au chapitre 03.
 
 Les six documents officiels 2026
+La version à jour de chaque document est dans l'espace documents de Planet'Connect (app.planet-
+aura.com/document/) : c'est là que le commercial les prend, jamais dans un ancien email.
 Ils accompagnent la vente et l'activation d'un adhérent. Drive interne « $DOCUMENTS PLANET AURA
 ADHERENT 2026 » (sous-dossiers nouveau client, client actif au 1/04, version Corse ; liens permanents
 en annexe X, p. 151) ; les tarifs sont par ailleurs publiés sur Planet'Connect et valables pour l'année
@@ -8973,17 +8978,25 @@ playbook, lui, reste strictement interne.
                         modules), support de référence de la prise en             Annexe S
  Planet'Connect                                                                               pack de bienvenue
                         main adhérent (chap. 16)
-                        Alternative Excel normalisée à la saisie sur la
- Formulaire de                                                                                Aux adhérents qui préfèrent
-                        plateforme ; tout formulaire incomplet est
- shipping par                                                                     Annexe U    l'email, à retourner à
-                        retourné, d'où la fiche réflexe des 4 données
- email                                                                                        contact@planet-aura.com
-                        (annexe B, p. 86)
+
+
 
 
 PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                               130
-ANNEXE M · ORGANIGRAMME ET DOCUMENTS OFFICIELS                   SALES PLAYBOOK 2026 · INTERNE · ↩SOMMAIRE
+ANNEXE M · ORGANIGRAMME ET DOCUMENTS OFFICIELS                         SALES PLAYBOOK 2026 · INTERNE · ↩SOMMAIRE
+
+
+
+                                                                          Où le
+ Document            À quoi il sert                                                   Quand l'envoyer
+                                                                          trouver
+                     Alternative Excel normalisée à la saisie sur la
+ Formulaire de                                                                        Aux adhérents qui préfèrent
+                     plateforme ; tout formulaire incomplet est
+ shipping par                                                             Annexe U    l'email, à retourner à
+                     retourné, d'où la fiche réflexe des 4 données
+ email                                                                                contact@planet-aura.com
+                     (annexe B, p. 86)
 
 
 Le Rate Schedule 2026 est la version anglaise de la grille shipping, remise aux clients finaux : il reprend
@@ -9007,7 +9020,7 @@ bouteilles USA en groupage : 360 €, jamais moins).
 
 
 
-PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                   131
+PLANET AURA · COMMISSIONNAIRE DE TRANSPORT · CHAMPAGNES, VINS & SPIRITUEUX                                     131
 ANNEXE N · FLYER DE PROSPECTION                                     SALES PLAYBOOK 2026 · INTERNE · ↩SOMMAIRE
 
 
@@ -9829,6 +9842,12 @@ ici sans validation.
  Planet'Connect (plateforme adhérents &
                                                        app.planet-aura.com
  admin)
+ Demande d'adhésion en ligne (formulaire
+                                                       app.planet-aura.com/demande_adhesion.php
+ prospect → adhérent)
+ Espace documents Planet'Connect
+                                                       app.planet-aura.com/document/
+ (documentation officielle à jour)
  Site public & avis Google                             planet-aura.com
  Pack adhérent 2026 complet (dossier                   drive.google.com/drive/folders/
  officiel)                                             1NvrGALc4EUiJn_UAGs5pAc2XlSsGO78C

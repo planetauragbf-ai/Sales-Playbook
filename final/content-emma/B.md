@@ -92,6 +92,8 @@ Quand le temps manque (salon, appel entrant, relance) : une réponse courte, pui
 
 ## Documents officiels à envoyer (pack adhérent 2026)
 
+Source unique des fichiers : l'espace documents Planet'Connect (app.planet-aura.com/document/) ; l'adhésion se demande en ligne sur app.planet-aura.com/demande_adhesion.php.
+
 Le pack de bienvenue réunit les six documents officiels 2026 de l'annexe M (usage, emplacement Drive, moment d'envoi et règles de diffusion), les CGS 2026 signées électroniquement (synthèse et texte en annexe L) et le manuel utilisateur adhérent (annexe T).
 
 ### Zoom sur trois documents clés du kit

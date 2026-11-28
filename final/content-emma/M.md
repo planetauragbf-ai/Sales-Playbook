@@ -7,6 +7,8 @@ Qui fait quoi, et à qui parler : la direction arbitre, le commerce développe, 
 
 ## Les six documents officiels 2026
 
+La version à jour de chaque document est dans l'espace documents de Planet'Connect (app.planet-aura.com/document/) : c'est là que le commercial les prend, jamais dans un ancien email.
+
 Ils accompagnent la vente et l'activation d'un adhérent. Drive interne « $DOCUMENTS PLANET AURA ADHERENT 2026 » (sous-dossiers nouveau client, client actif au 1/04, version Corse ; liens permanents en annexe X) ; les tarifs sont par ailleurs publiés sur Planet'Connect et valables pour l'année civile en cours (CGS art. 7.1). Avec les devis et simulations Planet'Connect et les supports validés par la direction (liste en ouverture, « Confidentialité »), ce sont les seuls supports de diffusion externe : le playbook, lui, reste strictement interne.
 
 | Document | À quoi il sert | Où le trouver | Quand l'envoyer |
